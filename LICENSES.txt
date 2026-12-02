@@ -1,0 +1,25 @@
+Checkpoint Comet - licenses and credits
+=======================================
+
+Game code, graphics, sound effects and music: original works made for
+Checkpoint Comet by fecklesspleb (2026). Graphics are drawn by the game's own
+code at startup; sounds and music were rendered offline from code
+(tools/gen_audio.py) into the OGG/MP3 files in audio/. No third-party art,
+sound, music, font or sample is included. Text uses the device's system font.
+
+All car, team, track, town and sponsor names (e.g. "Comet Cola", "Sunset Inn",
+"Turbo Tacos", "Radio 88.8", "Donut Stop", "Surf & Turf", "Coast Highway 9")
+are fictional.
+
+Third-party software (only in some builds):
+
+* Playgama build only: Playgama Bridge SDK, @playgama/bridge 2.5.0,
+  (c) Playgama, GNU LGPL-3.0-or-later. Shipped unmodified as
+  playgama-bridge.js; see NOTICE.txt, LGPL-3.0.txt and GPL-3.0.txt.
+  Source: https://github.com/Playgama/bridge
+
+* CrazyGames build only: the CrazyGames HTML5 SDK v3 is loaded at runtime
+  from CrazyGames' servers under the CrazyGames developer terms. It is not
+  included in the archive.
+
+* Web build: no third-party software.

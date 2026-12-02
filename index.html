@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Checkpoint Comet</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:#0b0a1a;color:#fff;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#app{position:fixed;inset:0}
+#c{position:absolute;inset:0;width:100%;height:100%;display:block;image-rendering:auto}
+.hidden{display:none!important}
+.scr{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:16px;text-align:center}
+.dim{background:rgba(8,6,24,.62)}
+h1{font-weight:900;font-style:italic;letter-spacing:2px;font-size:clamp(34px,9vh,84px);line-height:.95;color:#ffd23a;text-shadow:0 4px 0 #b0306a,0 8px 22px rgba(0,0,0,.6)}
+h1 span{display:block;color:#7ff0ff;text-shadow:0 4px 0 #2a3a9a,0 8px 22px rgba(0,0,0,.6)}
+h2{font-size:clamp(26px,6vh,44px);font-weight:900;font-style:italic;color:#ffd23a;text-shadow:0 3px 0 #b0306a}
+.tag{font-weight:800;color:#ffe9f0;font-size:clamp(13px,2.6vh,18px);text-shadow:0 2px 6px #000}
+.btn{font:inherit;font-weight:900;font-size:clamp(16px,3.4vh,24px);padding:.55em 1.6em;border-radius:12px;border:0;cursor:pointer;color:#1a0a2a;background:linear-gradient(#ffe27a,#f0a030);box-shadow:0 5px 0 #9a5010;letter-spacing:1px}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #9a5010}
+.btn:focus-visible{outline:3px solid #7ff0ff;outline-offset:3px}
+.btn.big{font-size:clamp(22px,5vh,34px)}
+.btn.alt{background:linear-gradient(#d8f4ff,#8ac8e8);box-shadow:0 5px 0 #3a6a9a}
+.btn.sm{font-size:clamp(12px,2.4vh,16px);padding:.45em 1em;background:rgba(255,255,255,.14);color:#fff;box-shadow:0 4px 0 rgba(0,0,0,.4)}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.panel{background:rgba(16,10,40,.86);border:3px solid #7a4ab0;border-radius:16px;padding:16px 20px;max-width:min(94vw,620px);max-height:92vh;overflow:auto}
+.panel p,.panel li{font-size:clamp(13px,2.6vh,17px);line-height:1.45;text-align:left;margin:4px 0}
+.panel ul{padding-left:18px}
+#records{font-size:clamp(12px,2.4vh,16px);color:#d8d0ff;text-shadow:0 2px 4px #000}
+#records b{color:#fff}
+.gold{color:#ffd23a;font-weight:900}
+.big{font-size:clamp(26px,6vh,40px);font-weight:900}
+.big small{font-size:.5em}
+.laps{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;color:#d8d0ff;margin:6px 0}
+#resBody>div,#qualBody{margin:4px 0;font-size:clamp(14px,2.8vh,18px)}
+.brand{position:absolute;bottom:8px;left:12px;font-size:12px;opacity:.75}
+#ver{position:absolute;bottom:8px;right:12px;font-size:11px;opacity:.6}
+#pauseBtn{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);left:calc(env(safe-area-inset-left,0px) + max(150px,15vw));width:44px;height:44px;border-radius:10px;border:0;background:rgba(0,0,0,.45);color:#fff;font-weight:900;font-size:18px;cursor:pointer}
+#touch{position:absolute;inset:0;pointer-events:none}
+#touch button{position:absolute;pointer-events:auto;border:3px solid rgba(255,255,255,.55);background:rgba(20,10,40,.38);color:#fff;font:inherit;font-weight:900;border-radius:18px;touch-action:none;font-size:clamp(14px,3.4vh,22px)}
+#touch button.on{background:rgba(255,210,58,.55);border-color:#ffd23a}
+#touch [data-t=left]{left:calc(env(safe-area-inset-left,0px) + 14px);bottom:16px;width:min(17vw,130px);height:min(30vh,140px);font-size:clamp(26px,7vh,44px)}
+#touch [data-t=right]{left:calc(env(safe-area-inset-left,0px) + 26px + min(17vw,130px));bottom:16px;width:min(17vw,130px);height:min(30vh,140px);font-size:clamp(26px,7vh,44px)}
+#touch [data-t=gas]{right:calc(env(safe-area-inset-right,0px) + 14px);bottom:16px;width:min(19vw,150px);height:min(34vh,160px)}
+#touch [data-t=brake]{right:calc(env(safe-area-inset-right,0px) + 26px + min(19vw,150px));bottom:16px;width:min(14vw,110px);height:min(22vh,100px)}
+#gearBtn{right:calc(env(safe-area-inset-right,0px) + 26px + min(19vw,150px));bottom:calc(28px + min(22vh,100px));width:min(14vw,110px);height:min(14vh,64px)}
+#rotate{position:absolute;inset:0;background:#0b0a1a;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;font-weight:900;font-size:22px;text-align:center;padding:20px;z-index:10}
+#loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#0b0a1a;font-weight:900;font-size:22px;color:#ffd23a;z-index:20}
+#adWait{position:absolute;inset:0;background:rgba(0,0,0,.6);z-index:15}
+</style>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+  <div id="touch" class="hidden">
+    <button data-t="left" aria-label="Steer left">◀</button>
+    <button data-t="right" aria-label="Steer right">▶</button>
+    <button data-t="brake">BRAKE</button>
+    <button data-t="gas">GAS</button>
+    <button data-t="gear" id="gearBtn">GEAR</button>
+  </div>
+  <button id="pauseBtn" class="hidden" aria-label="Pause">II</button>
+
+  <div id="title" class="scr hidden">
+    <h1>CHECKPOINT<span>COMET</span></h1>
+    <div class="tag">Time trial. Race the pack. Beat the clock.</div>
+    <div class="row"><button class="btn big" id="startBtn">START</button></div>
+    <div class="row"><button class="btn sm" id="howBtn">How to play</button><button class="btn sm" id="optSfx">Sound: On</button><button class="btn sm" id="optMusic">Music: On</button><button class="btn sm" id="optGears">Gears: Auto</button><button class="btn sm" id="credBtn">Credits</button></div>
+    <div id="records"></div>
+    <div class="brand">fecklesspleb</div>
+    <div id="ver"></div>
+  </div>
+
+  <div id="howto" class="scr dim hidden">
+    <div class="panel">
+      <h2>How to play</h2>
+      <ul>
+        <li><b>Time trial:</b> drive one lap. Your lap time picks your slot on the 8-car grid.</li>
+        <li><b>Race:</b> 3 laps against the clock. Each <b>checkpoint</b> and lap line adds time. Run out and it's over.</li>
+        <li>Pass cars for points. Hit a sign, tree or another car at speed and you crash.</li>
+        <li><b>Keyboard:</b> ◀ ▶ / A D steer · ▲ / W gas · ▼ / S brake · Space or Shift = gear (Manual mode) · P pause · M mute</li>
+        <li><b>Touch:</b> steer on the left, GAS and BRAKE on the right. Play in landscape.</li>
+        <li><b>Gamepad:</b> stick or d-pad steer, RT/A gas, LT/B brake, X/Y gear.</li>
+        <li><b>Gears (Manual):</b> LO pulls hard but tops out early; shift to HI when you see SHIFT.</li>
+      </ul>
+      <div class="row" style="margin-top:10px"><button class="btn" id="howBack">Back</button></div>
+    </div>
+  </div>
+
+  <div id="credits" class="scr dim hidden">
+    <div class="panel">
+      <h2>Credits</h2>
+      <p><b>Checkpoint Comet</b> by fecklesspleb. Code, art, sound and music are original, made for this game (drawn in code / rendered offline from code). Car, track and sponsor names are fictional.</p>
+      <p><b>Third-party software in this build:</b></p>
+      <ul id="credList"></ul>
+      <p>Full license texts ship next to the game files (see LICENSES.txt).</p>
+      <div class="row" style="margin-top:10px"><button class="btn" id="credBack">Back</button></div>
+    </div>
+  </div>
+
+  <div id="qual" class="scr dim hidden">
+    <h2 id="qualTitle">GRID SET!</h2>
+    <div id="qualBody"></div>
+    <div class="row"><button class="btn big" id="raceBtn">RACE!</button></div>
+  </div>
+
+  <div id="results" class="scr dim hidden">
+    <h2 id="resTitle">RESULTS</h2>
+    <div id="resBody"></div>
+    <div class="row"><button class="btn big" id="againBtn">RACE AGAIN</button><button class="btn alt" id="menuBtn">MENU</button></div>
+  </div>
+
+  <div id="pause" class="scr dim hidden">
+    <h2>PAUSED</h2>
+    <div class="row"><button class="btn big" id="resumeBtn">RESUME</button><button class="btn alt" id="quitBtn">QUIT TO MENU</button></div>
+  </div>
+
+  <div id="rotate" class="hidden"><div>⟲</div><div>Turn your device sideways to race</div></div>
+  <div id="adWait" class="hidden"></div>
+  <div id="loading">Loading…</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
