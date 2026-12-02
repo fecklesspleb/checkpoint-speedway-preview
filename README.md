@@ -1,11 +1,11 @@
 # Checkpoint Speedway - PREVIEW
 
-**PREVIEW build** of Checkpoint Speedway, a retro pseudo-3D arcade racer (v0.2.6). Work in progress; things will change.
+**PREVIEW build** of Checkpoint Speedway, a retro pseudo-3D arcade racer (v0.2.9). Work in progress; things will change.
 
-Play it in a desktop or phone browser (landscape on phones). Five fictional tracks: finish a race to unlock the next one. Qualify with a time-trial lap to set your grid slot, then race three laps against the clock; each checkpoint adds time.
+Play it in a desktop or phone browser (landscape on phones). Six fictional tracks: finish a race to unlock the next one. Qualify with a time-trial lap to set your grid slot, then race three laps against the clock; each checkpoint adds time.
 
 Controls: arrow keys / WASD to steer, accelerate and brake, Space or Shift for the gear (Manual mode), P to pause, M to mute. Touch: on-screen buttons. Gamepad: stick or d-pad, RT/A gas, LT/B brake.
 
 No ads, no tracking, no accounts. Your progress and settings are saved in your browser only.
 
-Code and graphics are original. Sound and music are recorded CC0 files; credits are in the in-game Credits screen and in `LICENSES.txt`.
+Graphics are drawn in code (cars, billboards, HUD, some props) plus CC0 photos, textures and tree sprites; sound and music are recorded CC0 files. Everything third-party is credited in the in-game Credits screen and in `LICENSES.txt`.
