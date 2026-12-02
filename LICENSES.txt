@@ -1,14 +1,14 @@
-Checkpoint Comet - licenses and credits
+Checkpoint Speedway - licenses and credits
 =======================================
 
-Game code and graphics: original works made for Checkpoint Comet by
+Game code and graphics: original works made for Checkpoint Speedway by
 fecklesspleb (2026). Graphics are drawn by the game's own code at startup.
 Text uses the device's system font.
 
 Sound and music are RECORDED third-party files (no runtime synthesis), all
-CC0 except one CC BY 3.0 loop. The files were trimmed, level-matched,
-loop-smoothed and encoded to OGG + MP3 (tools/prep_audio.py). Licence texts
-and page snapshots are in the source repository (assets/audio_src/licenses/).
+CC0 1.0. The files were trimmed, level-matched, loop-smoothed and encoded to
+OGG + MP3 (tools/prep_audio.py). Licence texts and page snapshots are in the
+source repository (assets/audio_src/licenses/).
 
   Music (music_menu): "Pure Raceway" by MintoDog, OpenGameArt.org - CC0 1.0
   Engine loop (engine): "racing car engine sound loops" by domasx2,
@@ -18,13 +18,15 @@ and page snapshots are in the source repository (assets/audio_src/licenses/).
   Click, countdown beep, GO, checkpoint (Interface Sounds), finish and
   time-up jingles (Music Jingles, Steel), bump (RPG Audio): Kenney,
   kenney.nl - CC0 1.0
-  Tyre squeal (skid): "Car tire squeal skid loop" by audible-edge (Tom Haigh),
-      https://opengameart.org/content/car-tire-squeal-skid-loop
-      Licensed CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
-      Changes: resampled to 44.1 kHz, level-matched, loop point smoothed.
+  Tyre squeal (skid): "Screeching Tires #1" by Dorian CLAIR,
+      https://bigsoundbank.com/screeching-tires-1-s2368.html
+      Licensed CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+      (page also links https://bigsoundbank.com/licenses.html).
+      Changes: sustained body extracted, mildly level-flattened, resampled to
+      44.1 kHz, peak-normalised, loop point smoothed.
 
-All car, team, track, town and sponsor names (e.g. "Comet Cola", "Sunset Inn",
-"Glimmer Bay", "Rustwind Mesa", "Whitepine Pass", "Comet Ridge", "Neon Noodles")
+All car, team, track, town and sponsor names (e.g. "Bolt Cola", "Sunset Inn",
+"Glimmer Bay", "Rustwind Mesa", "Whitepine Pass", "Cinder Crown", "Neon Noodles")
 are fictional.
 
 Third-party software (only in some builds):
