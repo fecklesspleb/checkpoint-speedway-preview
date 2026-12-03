@@ -60,6 +60,10 @@ h2{font-size:clamp(26px,6vh,44px);font-weight:900;font-style:italic;color:#ffd23
 #records{font-size:clamp(12px,2.4vh,16px);color:#d8d0ff;text-shadow:0 2px 4px #000}
 #records b{color:#fff}
 .gold{color:#ffd23a;font-weight:900}
+.medalLine{font-size:.9em;color:#c9c4ff}
+.goal{color:#c9c4ff}
+.medalRes{line-height:1.45}
+.card .medals{letter-spacing:2px;font-size:.8em}
 .win{font-size:1.4em;animation:winpulse .9s ease-in-out 3}@keyframes winpulse{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
 .big{font-size:clamp(26px,6vh,40px);font-weight:900}
 .big small{font-size:.5em}
@@ -81,11 +85,31 @@ h2{font-size:clamp(26px,6vh,44px);font-weight:900;font-style:italic;color:#ffd23
 :root{--safe-area-inset-top:env(safe-area-inset-top,0px);--safe-area-inset-right:env(safe-area-inset-right,0px);--safe-area-inset-bottom:env(safe-area-inset-bottom,0px);--safe-area-inset-left:env(safe-area-inset-left,0px);--safe-bottom:var(--safe-area-inset-bottom);--pad-band:calc(var(--safe-bottom) + 16px + min(40vh,200px))}
 /* Short landscape phones: results / qual / levels / pause buttons sit above the pad band (CC-004). */
 @media (orientation:landscape) and (max-height:520px){
-  #results,#qual,#levels,#pause{justify-content:flex-start;padding-top:calc(8px + var(--safe-area-inset-top));padding-bottom:calc(var(--pad-band) + 12px);overflow:auto;gap:8px}
-  #resBody,#qualBody,#levelGrid{overflow:auto;min-height:0;flex:1 1 auto}
-  #results .row,#qual .row,#levels .row,#pause .row,#gameover .row{flex-shrink:0;margin-top:auto}
-  #results .btn,#qual .btn,#gameover .btn{font-size:clamp(13px,3.2vh,20px);padding:.4em 1.1em}
-  #results h2,#qual h2,#levels h2,#pause h2{font-size:clamp(20px,5vh,36px)}
+  /* CC-024: garage scrolls inside #skinGrid; Back stays pinned. Garage does not reserve the play-pad band (pads are hidden here) so the grid is tall enough for a full paint card. */
+  #results,#qual,#levels,#pause{justify-content:flex-start;padding-top:calc(8px + var(--safe-area-inset-top));padding-bottom:calc(var(--pad-band) + 12px);overflow:hidden;gap:8px}
+  #garage{justify-content:flex-start;padding-top:calc(8px + var(--safe-area-inset-top));padding-bottom:calc(12px + var(--safe-area-inset-bottom));overflow:hidden;gap:8px}
+  #resBody,#qualBody,#levelGrid,#skinGrid{overflow:auto;min-height:0;flex:1 1 auto;touch-action:pan-y;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+  #results .row,#qual .row,#levels .row,#pause .row,#gameover .row,#garage .row{flex-shrink:0;margin-top:auto}
+  #results .btn,#qual .btn,#gameover .btn,#garage .btn{font-size:clamp(13px,3.2vh,20px);padding:.4em 1.1em}
+  #results h2,#qual h2,#levels h2,#pause h2,#garage h2{font-size:clamp(20px,5vh,36px)}
+  #garage p{display:none}
+  #skinGrid .card{min-height:72px;width:min(28vw,150px);padding:6px 8px;gap:2px}
+}
+/* v0.3.1: the medal block leads the results; on very short screens the minor rows (laps, best lap) give way to it */
+/* v0.3.2 CC-025: hide the detail rows too, and sit coin / NEW PAINT / unlock beside the medal so they stay on screen (or scroll in #resBody). */
+@media (orientation:landscape) and (max-height:430px){
+  #resBody .minor,#resBody .lvl,#resBody .detail{display:none}
+  #resBody{display:flex;flex-wrap:wrap;align-content:flex-start;justify-content:flex-start;gap:2px 16px;text-align:left}
+  #resBody .medalRes,#resBody .goal{flex:1 1 52%}
+  #resBody .reward{flex:1 1 40%}
+  #resBody>div,#qualBody{font-size:clamp(11px,3.4vh,15px);margin:2px 0}
+  #resBody .big{font-size:clamp(16px,5vh,22px)}
+  #resBody .win{font-size:1.1em;animation:none}
+}
+@media (orientation:landscape) and (max-height:360px){
+  #results{gap:4px;padding-top:calc(4px + var(--safe-area-inset-top))}
+  #results h2{font-size:clamp(16px,5vh,28px)}
+  #resBody>div{margin:0}
 }
 #adWait{position:absolute;inset:0;background:rgba(0,0,0,.6);z-index:15}
 body.touch .kbhint,body.touch #gameover .btn small{display:none}
@@ -98,7 +122,9 @@ body.touch #gameover .btn{min-height:52px;min-width:min(42vw,200px);padding:.5em
 #hintFocus{left:50%;top:22%;transform:translate(-50%,0);color:#7ff0ff;font-size:clamp(16px,3vh,22px)}
 #resetTip{left:50%;bottom:22%;transform:translate(-50%,0);background:rgba(16,10,40,.8);border:2px solid #ffd23a;border-radius:12px;padding:8px 14px;color:#ffd23a;font-size:clamp(14px,2.8vh,20px);box-shadow:0 0 18px rgba(255,210,58,.45)}
 #touch [data-t=reset]{right:calc(var(--safe-area-inset-right) + 12px);bottom:calc(var(--safe-bottom) + 16px + min(40vh,200px) + 8px);width:min(18vw,140px);height:min(12vh,64px);font-size:clamp(12px,2.4vh,16px)}
-#skinGrid{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;max-width:min(96vw,980px);max-height:64vh;overflow:auto}
+#skinGrid{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;max-width:min(96vw,980px);max-height:64vh;overflow:auto;min-height:0;flex:1 1 auto;touch-action:pan-y;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+#garage .row{flex-shrink:0}
+#resBody,#qualBody,#levelGrid{touch-action:pan-y;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
 #coinBal{font-weight:900;color:#ffd23a;text-shadow:0 0 10px #ff3fa0}
 </style>
 </head>
@@ -143,6 +169,8 @@ body.touch #gameover .btn{min-height:52px;min-width:min(42vw,200px);padding:.5em
         <li><b>Touch:</b> steer on the left, GAS and BRAKE on the right. Play in landscape.</li>
         <li><b>Gamepad:</b> stick or d-pad steer, RT/A gas, LT/B brake, X/Y gear.</li>
         <li><b>Levels:</b> finish a race to unlock the next level. Later levels have a tighter clock, sharper curves, more hazards and tougher rivals. Each finish pays coins (more on a first clear).</li>
+        <li><b>Medals:</b> every track has GOLD / SILVER / BRONZE race times. Your best finish counts, the HUD shows your projected pace, and each medal earns coins once. Collect medal points for two extra paints.</li>
+        <li><b>Time trial ghost:</b> in a time trial a translucent copy of your best trial lap drives with you. RACE AGAIN on the results screen skips the trial and uses the same grid slot; TIME TRIAL there sets a new one.</li>
         <li><b>Garage:</b> spend coins on car paints. Looks only — every car handles the same.</li>
         <li><b>Gears (Manual):</b> LO pulls hard but tops out early; shift to HI when you see SHIFT.</li>
       </ul>
@@ -188,7 +216,7 @@ body.touch #gameover .btn{min-height:52px;min-width:min(42vw,200px);padding:.5em
   <div id="results" class="scr dim hidden">
     <h2 id="resTitle">RESULTS</h2>
     <div id="resBody"></div>
-    <div class="row"><button class="btn big" id="nextBtn">NEXT LEVEL ▶</button><button class="btn" id="againBtn">RACE AGAIN</button><button class="btn alt" id="levelsBtn">LEVELS</button><button class="btn alt" id="menuBtn">MENU</button></div>
+    <div class="row"><button class="btn big" id="nextBtn">NEXT LEVEL ▶</button><button class="btn" id="againBtn">RACE AGAIN</button><button class="btn alt" id="trialBtn">TIME TRIAL</button><button class="btn alt" id="levelsBtn">LEVELS</button><button class="btn alt" id="menuBtn">MENU</button></div>
   </div>
 
   <div id="gameover" class="scr dim hidden">
