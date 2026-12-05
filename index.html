@@ -71,7 +71,7 @@ h2{font-size:clamp(26px,6vh,44px);font-weight:900;font-style:italic;color:#ffd23
 #resBody>div,#qualBody{margin:4px 0;font-size:clamp(14px,2.8vh,18px)}
 .brand{position:absolute;bottom:8px;left:12px;font-size:12px;opacity:.75}
 #ver{position:absolute;bottom:8px;right:12px;font-size:11px;opacity:.6}
-#pauseBtn{position:absolute;top:calc(var(--safe-area-inset-top) + 10px);left:calc(var(--safe-area-inset-left) + max(150px,15vw));width:56px;height:56px;border-radius:12px;border:0;background:rgba(0,0,0,.45);color:#fff;font-weight:900;font-size:22px;cursor:pointer}
+#pauseBtn{position:absolute;top:calc(var(--safe-area-inset-top) + 10px);left:calc(var(--safe-area-inset-left) + max(150px,15vw));width:56px;height:56px;border-radius:12px;border:0;background:rgba(0,0,0,.45);color:#fff;font-weight:900;font-size:22px;cursor:pointer;z-index:8}
 #touch{position:absolute;inset:0;pointer-events:none}
 #touch button{position:absolute;pointer-events:auto;border:3px solid rgba(255,255,255,.55);background:rgba(20,10,40,.38);color:#fff;font:inherit;font-weight:900;border-radius:18px;touch-action:none;font-size:clamp(16px,3.8vh,24px)}
 #touch button.on{background:rgba(255,210,58,.55);border-color:#ffd23a}
@@ -127,7 +127,7 @@ h2{font-size:clamp(26px,6vh,44px);font-weight:900;font-style:italic;color:#ffd23
 .stand td{padding:1px 8px;text-align:left}.stand td.n{text-align:right;color:#c9c4ff}.stand td.p{text-align:right;font-weight:900}.stand td.g{color:#7ff0ff;font-size:.85em}
 .stand tr.you td{color:#ffd23a;font-weight:900}
 .prog{color:#d8d0ff}.prog .bar{display:inline-block;vertical-align:middle;width:80px;height:8px;border-radius:4px;background:rgba(255,255,255,.18);margin:0 6px;overflow:hidden}.prog .bar i{display:block;height:100%;background:#ffd23a}
-#onboard{position:absolute;left:50%;top:50%;transform:translate(-50%,0);z-index:7;display:flex;flex-direction:column;align-items:center;gap:8px;background:rgba(16,10,40,.78);border:2px solid #7ff0ff;border-radius:14px;padding:10px 16px;box-shadow:0 0 20px rgba(127,240,255,.35);pointer-events:none;font-weight:900;font-size:clamp(13px,2.6vh,19px);text-shadow:0 2px 8px #000;max-width:94vw}
+#onboard{position:absolute;left:50%;top:15%;transform:translate(-50%,0);z-index:7;display:flex;flex-direction:column;align-items:center;gap:6px;background:rgba(16,10,40,.78);border:2px solid #7ff0ff;border-radius:14px;padding:8px 14px;box-shadow:0 0 20px rgba(127,240,255,.35);pointer-events:none;font-weight:900;font-size:clamp(13px,2.6vh,19px);text-shadow:0 2px 8px #000;max-width:min(72vw,520px)}
 #onboard .obKeys,#onboard .obTouch{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:center}
 #onboard .obTip{flex-basis:100%;text-align:center;color:#7ff0ff;font-size:.8em}
 #onboard[data-mode=keys] .obTouch,#onboard[data-mode=touch] .obKeys{display:none}
@@ -141,7 +141,19 @@ h2{font-size:clamp(26px,6vh,44px);font-weight:900;font-style:italic;color:#ffd23
   #champ .btn{font-size:clamp(13px,3.2vh,20px);padding:.4em 1.1em}
   #champ h2{font-size:clamp(18px,5vh,32px)}
   .podium div{height:auto!important;width:64px}
-  #onboard{top:44%;padding:6px 12px;gap:4px}
+  #onboard{top:8%;padding:4px 10px;gap:3px;font-size:clamp(11px,3.4vh,15px);max-width:min(56vw,420px)}
+  #onboard .obKeys,#onboard .obTouch{gap:8px}
+}
+@media (orientation:landscape) and (max-height:380px){
+  /* CC-030: sit the card below the HUD row and the START·FINISH text (~24vh)
+     so it clears #pauseBtn, the banner and the top progress bar. One compact
+     row so the countdown lights and RACE! stay readable. 844x390 is 390px
+     tall and stays on the 520px rule above. */
+  #onboard{top:calc(var(--safe-area-inset-top) + 24vh);padding:0 6px;gap:5px;font-size:10px;line-height:1.15;max-width:min(88vw,520px);flex-direction:row;flex-wrap:nowrap;justify-content:center;align-items:center;box-shadow:0 0 8px rgba(127,240,255,.3);border-width:1px}
+  #onboard .obKeys,#onboard .obTouch{gap:5px;flex-wrap:nowrap}
+  #onboard .obTip{flex-basis:auto;white-space:nowrap}
+  #onboard kbd{min-width:1.1em;padding:0 .2em;border-width:1px}
+  #onboard #obSkip{padding:0 .5em;font-size:10px;line-height:1.15;flex-shrink:0;box-shadow:0 2px 0 rgba(0,0,0,.4);min-height:22px}
 }
 body.touch .kbhint,body.touch #gameover .btn small{display:none}
 body.touch #gameover .btn{min-height:52px;min-width:min(42vw,200px);padding:.5em 1.4em;font-size:clamp(16px,4.2vh,24px)}
