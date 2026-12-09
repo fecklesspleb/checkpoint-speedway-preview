@@ -155,7 +155,7 @@ h2{font-size:clamp(26px,6vh,44px);font-weight:900;font-style:italic;color:#ffd23
   #onboard kbd{min-width:1.1em;padding:0 .2em;border-width:1px}
   #onboard #obSkip{padding:0 .5em;font-size:10px;line-height:1.15;flex-shrink:0;box-shadow:0 2px 0 rgba(0,0,0,.4);min-height:22px}
 }
-body.touch .kbhint,body.touch #gameover .btn small{display:none}
+body.touch .kbhint,body.touch #gameover .btn small,body.touch #results .btn small{display:none}
 body.touch #gameover .btn{min-height:52px;min-width:min(42vw,200px);padding:.5em 1.4em;font-size:clamp(16px,4.2vh,24px)}
 
 .card .coins{font-size:11px;color:#ffd23a;font-weight:800}
@@ -266,7 +266,7 @@ body.touch #gameover .btn{min-height:52px;min-width:min(42vw,200px);padding:.5em
   <div id="results" class="scr dim hidden">
     <h2 id="resTitle">RESULTS</h2>
     <div id="resBody"></div>
-    <div class="row"><button class="btn big" id="nextBtn">NEXT LEVEL ▶</button><button class="btn" id="againBtn">RACE AGAIN</button><button class="btn alt" id="trialBtn">TIME TRIAL</button><button class="btn alt" id="levelsBtn">LEVELS</button><button class="btn alt" id="menuBtn">MENU</button></div>
+    <div class="row"><button class="btn big" id="nextBtn">NEXT LEVEL ▶ <small>(N)</small></button><button class="btn" id="againBtn">RACE AGAIN <small>(R)</small></button><button class="btn alt" id="trialBtn">TIME TRIAL <small>(T)</small></button><button class="btn alt" id="champRes">CHAMPIONSHIP</button><button class="btn alt" id="levelsBtn">LEVELS</button><button class="btn alt" id="menuBtn">MENU</button></div>
   </div>
 
   <div id="champ" class="scr dim hidden">
@@ -284,7 +284,7 @@ body.touch #gameover .btn{min-height:52px;min-width:min(42vw,200px);padding:.5em
 
   <div id="pause" class="scr dim hidden">
     <h2>PAUSED</h2>
-    <div class="row"><button class="btn big" id="resumeBtn">RESUME</button><button class="btn alt" id="quitBtn">QUIT TO MENU</button></div>
+    <div class="row"><button class="btn big" id="resumeBtn">RESUME</button><button class="btn" id="restartBtn">RESTART RACE</button><button class="btn alt" id="quitBtn">QUIT TO MENU</button></div>
     <div class="row"><button class="btn sm" id="pauseSfx">Sound: On</button><button class="btn sm" id="pauseMusic">Music: On</button><button class="btn sm" id="pauseGears">Gears: Auto</button></div>
     <div class="row"><button class="btn sm fsToggle hidden" id="fsBtn2">Fullscreen</button></div>
   </div>
