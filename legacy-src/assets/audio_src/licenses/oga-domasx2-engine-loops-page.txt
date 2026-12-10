@@ -1,0 +1,6 @@
+Snapshot of the OpenGameArt.org page, retrieved 2026-12-01 (America/New_York) by Pixel.
+URL: https://opengameart.org/content/racing-car-engine-sound-loops
+Title: racing car engine sound loops | OpenGameArt.org
+Author: domasx2
+License shown on page: CC0
+Description: These are engine sound loops i made for www.banditracer.eu . Made by cutting out a piece from http://www.pdsounds.org/sounds/start_up_car_with_seat_belt_warning_beep (public domain), editing to loop semi-smoothly and adjusting pitch. Difference between the files is pitch only. Any improvement on these or better samples would be very welcome

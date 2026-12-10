@@ -1,0 +1,6 @@
+Snapshot of the OpenGameArt.org page, retrieved 2026-12-01 (America/New_York) by Pixel.
+URL: https://opengameart.org/content/crash-collision
+Title: Crash Collision | OpenGameArt.org
+Author: qubodup
+License shown on page: CC0
+Description: Stapler + Lock + Click = Collision for racing games? (Own recordings used only)

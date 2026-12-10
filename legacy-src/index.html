@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!--PLATFORM_HEAD-->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--MANIFEST-->
+<title>Checkpoint Speedway</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;height:100dvh;overflow:hidden;background:#0b0a1a;color:#fff;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#app{position:fixed;inset:0;height:100vh;height:100dvh}
+#c{position:absolute;inset:0;width:100%;height:100%;display:block;image-rendering:auto}
+.hidden{display:none!important}
+.scr{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:calc(16px + env(safe-area-inset-top,0px)) calc(16px + env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) calc(16px + env(safe-area-inset-left,0px));text-align:center}
+.dim{background:rgba(8,6,24,.62)}
+#title{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#3a1060 0%,#0b0a1a 55%)}
+#title::before{content:'';position:absolute;left:-10%;right:-10%;bottom:-8%;height:42%;background:
+  linear-gradient(transparent,rgba(90,20,80,.4)),
+  repeating-linear-gradient(90deg,transparent 0 42px,rgba(255,63,160,.2) 42px 43px),
+  repeating-linear-gradient(0deg,transparent 0 30px,rgba(127,240,255,.14) 30px 31px);
+  transform:perspective(420px) rotateX(62deg);transform-origin:bottom;pointer-events:none;z-index:0}
+#title>*{position:relative;z-index:1}
+h1{font-weight:900;font-style:italic;letter-spacing:3px;font-size:clamp(34px,9vh,84px);line-height:.95;color:#ffd23a;text-shadow:0 0 10px #ffd23a,0 0 28px #ff3fa0,0 4px 0 #b0306a,0 8px 22px rgba(0,0,0,.6);animation:titleGlow 2.8s ease-in-out infinite}
+h1 span{display:block;color:#7ff0ff;text-shadow:0 0 10px #7ff0ff,0 0 28px #2a8aff,0 4px 0 #2a3a9a,0 8px 22px rgba(0,0,0,.6)}
+@keyframes titleGlow{50%{filter:brightness(1.18)}}
+h2{font-size:clamp(26px,6vh,44px);font-weight:900;font-style:italic;color:#ffd23a;text-shadow:0 0 8px #ffd23a,0 0 20px #ff3fa0,0 3px 0 #b0306a}
+.tag{font-weight:800;color:#ffe9f0;font-size:clamp(13px,2.6vh,18px);text-shadow:0 2px 6px #000}
+.btn{font:inherit;font-weight:900;font-size:clamp(16px,3.4vh,24px);padding:.55em 1.6em;border-radius:12px;border:0;cursor:pointer;color:#1a0a2a;background:linear-gradient(#ffe27a,#f0a030);box-shadow:0 5px 0 #9a5010,0 0 16px rgba(255,210,58,.55),0 0 32px rgba(255,63,160,.35);letter-spacing:1px}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #9a5010}
+.btn:focus-visible{outline:3px solid #7ff0ff;outline-offset:3px}
+.btn.big{font-size:clamp(22px,5vh,34px)}
+.btn.alt{background:linear-gradient(#d8f4ff,#8ac8e8);box-shadow:0 5px 0 #3a6a9a,0 0 18px rgba(127,240,255,.45)}
+.btn.sm{font-size:clamp(12px,2.4vh,16px);padding:.45em 1em;background:rgba(255,255,255,.14);color:#fff;box-shadow:0 4px 0 rgba(0,0,0,.4)}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.panel{background:rgba(16,10,40,.86);border:3px solid #7a4ab0;border-radius:16px;padding:16px 20px;max-width:min(94vw,620px);max-height:92vh;overflow:auto}
+.panel p,.panel li{font-size:clamp(13px,2.6vh,17px);line-height:1.45;text-align:left;margin:4px 0}
+.panel ul{padding-left:18px}
+#lvlName{font-size:clamp(14px,3vh,20px);color:#ffe9f0;text-shadow:0 2px 6px #000;letter-spacing:1px}
+#lvlName b{color:#7ff0ff}
+.pips{color:#ffd23a;letter-spacing:2px;font-size:.85em}
+#levelGrid{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;max-width:min(96vw,980px);max-height:70vh;overflow:auto}
+.card{font:inherit;color:#fff;text-align:left;width:min(44vw,180px);min-height:120px;padding:10px;border-radius:12px;border:3px solid #7a4ab0;background:rgba(16,10,40,.86);cursor:pointer;display:flex;flex-direction:column;gap:4px}
+.card .n{font-weight:900;font-size:22px;color:#ffd23a}
+.card .t{font-weight:900;font-size:clamp(14px,2.8vh,18px)}
+.card .d{font-size:clamp(11px,2vh,13px);color:#d8d0ff;line-height:1.3}
+.card .r{font-size:12px;color:#7ff0ff;font-weight:800;margin-top:auto}
+.card.cur{border-color:#ffd23a}
+.card:focus-visible{outline:3px solid #7ff0ff;outline-offset:2px}
+.card.locked{opacity:.5;cursor:default;filter:grayscale(.7)}
+.lvl{color:#7ff0ff;font-weight:900;letter-spacing:1px}
+#records{font-size:clamp(12px,2.4vh,16px);color:#d8d0ff;text-shadow:0 2px 4px #000}
+#records b{color:#fff}
+.gold{color:#ffd23a;font-weight:900}
+.big{font-size:clamp(26px,6vh,40px);font-weight:900}
+.big small{font-size:.5em}
+.laps{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;color:#d8d0ff;margin:6px 0}
+#resBody>div,#qualBody{margin:4px 0;font-size:clamp(14px,2.8vh,18px)}
+.brand{position:absolute;bottom:8px;left:12px;font-size:12px;opacity:.75}
+#ver{position:absolute;bottom:8px;right:12px;font-size:11px;opacity:.6}
+#pauseBtn{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);left:calc(env(safe-area-inset-left,0px) + max(150px,15vw));width:56px;height:56px;border-radius:12px;border:0;background:rgba(0,0,0,.45);color:#fff;font-weight:900;font-size:22px;cursor:pointer}
+#touch{position:absolute;inset:0;pointer-events:none}
+#touch button{position:absolute;pointer-events:auto;border:3px solid rgba(255,255,255,.55);background:rgba(20,10,40,.38);color:#fff;font:inherit;font-weight:900;border-radius:18px;touch-action:none;font-size:clamp(16px,3.8vh,24px)}
+#touch button.on{background:rgba(255,210,58,.55);border-color:#ffd23a}
+#touch [data-t=left]{left:calc(env(safe-area-inset-left,0px) + 12px);bottom:calc(var(--safe-bottom) + 16px);width:min(22vw,168px);height:min(38vh,180px);font-size:clamp(28px,8vh,48px)}
+#touch [data-t=right]{left:calc(env(safe-area-inset-left,0px) + 24px + min(22vw,168px));bottom:calc(var(--safe-bottom) + 16px);width:min(22vw,168px);height:min(38vh,180px);font-size:clamp(28px,8vh,48px)}
+#touch [data-t=gas]{right:calc(env(safe-area-inset-right,0px) + 12px);bottom:calc(var(--safe-bottom) + 16px);width:min(24vw,190px);height:min(40vh,200px)}
+#touch [data-t=brake]{right:calc(env(safe-area-inset-right,0px) + 24px + min(24vw,190px));bottom:calc(var(--safe-bottom) + 16px);width:min(18vw,140px);height:min(26vh,130px)}
+#gearBtn{right:calc(env(safe-area-inset-right,0px) + 24px + min(24vw,190px));bottom:calc(var(--safe-bottom) + 26px + min(26vh,130px));width:min(18vw,140px);height:min(16vh,72px)}
+#rotate{position:absolute;inset:0;background:#0b0a1a;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;font-weight:900;font-size:22px;text-align:center;padding:20px;z-index:10}
+#loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#0b0a1a;font-weight:900;font-size:22px;color:#ffd23a;z-index:20}
+:root{--safe-bottom:env(safe-area-inset-bottom,0px);--pad-band:calc(var(--safe-bottom) + 16px + min(40vh,200px))}
+/* Short landscape phones: results / qual / levels / pause buttons sit above the pad band (CC-004). */
+@media (orientation:landscape) and (max-height:520px){
+  #results,#qual,#levels,#pause{justify-content:flex-start;padding-top:calc(8px + env(safe-area-inset-top,0px));padding-bottom:calc(var(--pad-band) + 12px);overflow:auto;gap:8px}
+  #resBody,#qualBody,#levelGrid{overflow:auto;min-height:0;flex:1 1 auto}
+  #results .row,#qual .row,#levels .row,#pause .row,#gameover .row{flex-shrink:0;margin-top:auto}
+  #results .btn,#qual .btn,#gameover .btn{font-size:clamp(13px,3.2vh,20px);padding:.4em 1.1em}
+  #results h2,#qual h2,#levels h2,#pause h2{font-size:clamp(20px,5vh,36px)}
+}
+#adWait{position:absolute;inset:0;background:rgba(0,0,0,.6);z-index:15}
+
+.card .coins{font-size:11px;color:#ffd23a;font-weight:800}
+#hintKeys,#resetTip,#hintFocus{position:absolute;pointer-events:none;z-index:6;text-align:center;font-weight:800;text-shadow:0 2px 8px #000}
+#hintKeys{left:50%;top:58%;transform:translate(-50%,0);background:rgba(16,10,40,.72);border:2px solid #7ff0ff;border-radius:14px;padding:10px 16px;color:#fff;font-size:clamp(13px,2.4vh,18px);box-shadow:0 0 20px rgba(127,240,255,.35)}
+#hintKeys kbd{display:inline-block;min-width:1.6em;padding:.1em .4em;margin:0 .1em;border-radius:6px;background:#1a0a2a;border:2px solid #ffd23a;color:#ffd23a;font-weight:900}
+#hintFocus{left:50%;top:22%;transform:translate(-50%,0);color:#7ff0ff;font-size:clamp(16px,3vh,22px)}
+#resetTip{left:50%;bottom:22%;transform:translate(-50%,0);background:rgba(16,10,40,.8);border:2px solid #ffd23a;border-radius:12px;padding:8px 14px;color:#ffd23a;font-size:clamp(14px,2.8vh,20px);box-shadow:0 0 18px rgba(255,210,58,.45)}
+#touch [data-t=reset]{right:calc(env(safe-area-inset-right,0px) + 12px);bottom:calc(var(--safe-bottom) + 16px + min(40vh,200px) + 8px);width:min(18vw,140px);height:min(12vh,64px);font-size:clamp(12px,2.4vh,16px)}
+#skinGrid{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;max-width:min(96vw,980px);max-height:64vh;overflow:auto}
+#coinBal{font-weight:900;color:#ffd23a;text-shadow:0 0 10px #ff3fa0}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="safeProbe" style="position:absolute;visibility:hidden;pointer-events:none;width:0;height:0;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)"></div>
+  <canvas id="c" tabindex="0"></canvas>
+  <div id="touch" class="hidden">
+    <button data-t="left" aria-label="Steer left">◀</button>
+    <button data-t="right" aria-label="Steer right">▶</button>
+    <button data-t="brake">BRAKE</button>
+    <button data-t="gas">GAS</button>
+    <button data-t="gear" id="gearBtn">GEAR</button>
+    <button data-t="reset" id="resetBtn">RESET</button>
+  </div>
+  <button id="pauseBtn" class="hidden" aria-label="Pause">II</button>
+  <div id="hintKeys" class="hidden"><kbd>↑</kbd> gas &nbsp; <kbd>←</kbd><kbd>→</kbd> steer &nbsp; <kbd>↓</kbd> brake<br><kbd>R</kbd> respawn &nbsp; <kbd>P</kbd> pause &nbsp; <kbd>Space</kbd> gear</div>
+  <div id="hintFocus" class="hidden">Click the game to play</div>
+  <div id="resetTip" class="hidden">Press R to respawn on the track</div>
+
+  <div id="title" class="scr hidden">
+    <h1>CHECKPOINT<span>SPEEDWAY</span></h1>
+    <!--PREVIEW_BADGE-->
+    <div class="tag">Time trial. Race the pack. Beat the clock.</div>
+    <div id="lvlName"></div>
+    <div class="row"><button class="btn big" id="startBtn">START</button><button class="btn alt" id="lvlBtn">LEVELS</button><button class="btn alt" id="garageBtn">GARAGE</button></div>
+    <div class="row"><button class="btn sm" id="howBtn">How to play</button><button class="btn sm" id="optSfx">Sound: On</button><button class="btn sm" id="optMusic">Music: On</button><button class="btn sm" id="optGears">Gears: Auto</button><button class="btn sm" id="credBtn">Credits</button><button class="btn sm fsToggle hidden" id="fsBtn">Fullscreen</button></div>
+    <div id="records"></div>
+    <div class="brand">fecklesspleb</div>
+    <div id="ver"></div>
+  </div>
+
+  <div id="howto" class="scr dim hidden">
+    <div class="panel">
+      <h2>How to play</h2>
+      <ul>
+        <li><b>Time trial:</b> drive one lap. A fast, clean lap earns a front-row slot on the 8-car grid. <b>Any wreck in the trial sends you to the back of the grid.</b> Your very first start skips the trial and puts you in a race at P4; later starts use the trial as usual.</li>
+        <li><b>Race:</b> 3 laps against the clock. Each <b>checkpoint</b> and lap line adds time. Run out and it's over.</li>
+        <li><b>Lives:</b> every wreck in the race costs one life (hearts, top left). Lose them all and a game-over screen asks you to Restart (same race, full lives) or Quit to the menu. It never restarts on its own.</li>
+        <li>Pass cars for points. Hit a sign, tree or another car at speed and you crash.</li>
+        <li><b>Keyboard:</b> ◀ ▶ / A D steer · ▲ / W gas · ▼ / S brake · Space or Shift = gear (Manual mode) · R reset onto the track (short cooldown) · P pause · M mute</li>
+        <li><b>Touch:</b> steer on the left, GAS and BRAKE on the right. Play in landscape.</li>
+        <li><b>Gamepad:</b> stick or d-pad steer, RT/A gas, LT/B brake, X/Y gear.</li>
+        <li><b>Levels:</b> finish a race to unlock the next level. Later levels have a tighter clock, sharper curves, more hazards and tougher rivals. Each finish pays coins (more on a first clear).</li>
+        <li><b>Garage:</b> spend coins on car paints. Looks only — every car handles the same.</li>
+        <li><b>Gears (Manual):</b> LO pulls hard but tops out early; shift to HI when you see SHIFT.</li>
+      </ul>
+      <div class="row" style="margin-top:10px"><button class="btn" id="howBack">Back</button></div>
+    </div>
+  </div>
+
+  <div id="credits" class="scr dim hidden">
+    <div class="panel">
+      <h2>Credits</h2>
+      <p><b id="credGameTitle">Checkpoint Speedway</b> by fecklesspleb. Code, cars, billboards, HUD and some props are original (drawn in code). Sky photos, road and ground textures, and roadside plant sprites are third-party CC0 works (credited below). Car, track and sponsor names are fictional.</p>
+      <p><b>Art (third-party, CC0):</b></p>
+      <ul id="credArt"></ul>
+      <p><b>Sound and music (recorded, third-party):</b></p>
+      <ul id="credAudio"></ul>
+      <p><b>Third-party software in this build:</b></p>
+      <ul id="credList"></ul>
+      <p>Full license texts ship next to the game files (see LICENSES.txt).</p>
+      <div class="row" style="margin-top:10px"><button class="btn" id="credBack">Back</button></div>
+    </div>
+  </div>
+
+  <div id="levels" class="scr dim hidden">
+    <h2>Choose a level</h2>
+    <div id="levelGrid"></div>
+    <div class="row"><button class="btn" id="lvlBack">Back</button></div>
+  </div>
+
+  <div id="garage" class="scr dim hidden">
+    <h2>GARAGE</h2>
+    <p style="max-width:32em">Car paints are looks only — every car handles the same.</p>
+    <div id="coinBal">Coins: 0</div>
+    <div id="skinGrid"></div>
+    <div class="row"><button class="btn" id="garageBack">Back</button></div>
+  </div>
+
+  <div id="qual" class="scr dim hidden">
+    <h2 id="qualTitle">GRID SET!</h2>
+    <div id="qualBody"></div>
+    <div class="row"><button class="btn big" id="raceBtn">RACE!</button></div>
+  </div>
+
+  <div id="results" class="scr dim hidden">
+    <h2 id="resTitle">RESULTS</h2>
+    <div id="resBody"></div>
+    <div class="row"><button class="btn big" id="nextBtn">NEXT LEVEL ▶</button><button class="btn" id="againBtn">RACE AGAIN</button><button class="btn alt" id="levelsBtn">LEVELS</button><button class="btn alt" id="menuBtn">MENU</button></div>
+  </div>
+
+  <div id="gameover" class="scr dim hidden">
+    <h2>OUT OF LIVES</h2>
+    <div id="goBody"></div>
+    <div class="row"><button class="btn big" id="goRestart">RESTART <small>(Enter / R)</small></button><button class="btn alt" id="goQuit">QUIT <small>(Esc / Q)</small></button></div>
+    <p class="hint" style="text-align:center;opacity:.8;margin:.4em 0 0">Arrows or d-pad to choose · Enter or A to confirm</p>
+  </div>
+
+  <div id="pause" class="scr dim hidden">
+    <h2>PAUSED</h2>
+    <div class="row"><button class="btn big" id="resumeBtn">RESUME</button><button class="btn alt" id="quitBtn">QUIT TO MENU</button></div>
+    <div class="row"><button class="btn sm" id="pauseSfx">Sound: On</button><button class="btn sm" id="pauseMusic">Music: On</button><button class="btn sm" id="pauseGears">Gears: Auto</button></div>
+    <div class="row"><button class="btn sm fsToggle hidden" id="fsBtn2">Fullscreen</button></div>
+  </div>
+
+  <div id="rotate" class="hidden"><div>⟲</div><div>Turn your device sideways to race</div></div>
+  <div id="adWait" class="hidden"></div>
+  <div id="loading">Loading…</div>
+</div>
+<script type="importmap">{"imports":{"@platform":"./src/platform/web.js"}}</script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

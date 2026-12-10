@@ -1,0 +1,4685 @@
+{
+ "chromium_web": {
+  "loadMs": 265,
+  "version": "0.2.4",
+  "freshSave": {
+   "unlocked": 1,
+   "v": 2
+  },
+  "escTitle": "title",
+  "howtoText": "How to play\nTime trial: drive one lap. A fast, clean lap earns a front-row slot on the 8-car grid. Any wreck in the trial sends you to the back of the grid.\nRace: 3 laps against the clock. Each checkpoint and lap line adds time. Run out and it's over.\nLives: every wreck in the race costs one life (hearts, top left). Lose them all and the race restarts from the start with full lives.\nPass cars for points. Hit a sign, tree or another car at speed and you crash.\nKeyboard: ◀ ▶ / A D steer · ▲ / W gas · ▼ / S brake · Space or Shift = gear (Manual mode) · P pause · M mute\nTouch: steer on the left, GAS and BRAKE on the right. Play in landscape.\nGamepad: stick or d-pad steer, RT/A gas, LT/B brake, X/Y gear.\nLevels: finish a race to unlock the next level. Later levels have a tighter clock, sharper curves, more hazards and tougher rivals.\nGears (Manual): LO pulls hard but tops out early; shift to HI when you see SHIFT.\nBack",
+  "escHowto": "howto",
+  "escPlay": "play",
+  "pauseP": "paused",
+  "pauseBtn": "paused",
+  "controlsOk": true,
+  "fpsChromiumHeadless1280x720": 60,
+  "gridEdgeAllLevels": [
+   {
+    "level": 1,
+    "par": 39.8,
+    "step": 0.045,
+    "edges": [
+     {
+      "k": 1,
+      "t": 39.8,
+      "at": 1,
+      "plus1ms": 2
+     },
+     {
+      "k": 2,
+      "t": 41.591,
+      "at": 2,
+      "plus1ms": 3
+     },
+     {
+      "k": 3,
+      "t": 43.382,
+      "at": 3,
+      "plus1ms": 4
+     },
+     {
+      "k": 4,
+      "t": 45.173,
+      "at": 4,
+      "plus1ms": 5
+     },
+     {
+      "k": 5,
+      "t": 46.964,
+      "at": 5,
+      "plus1ms": 6
+     },
+     {
+      "k": 6,
+      "t": 48.755,
+      "at": 6,
+      "plus1ms": 7
+     },
+     {
+      "k": 7,
+      "t": 50.546,
+      "at": 7,
+      "plus1ms": 8
+     }
+    ],
+    "none": 8,
+    "slow": 8
+   },
+   {
+    "level": 2,
+    "par": 40.1,
+    "step": 0.05,
+    "edges": [
+     {
+      "k": 1,
+      "t": 40.1,
+      "at": 1,
+      "plus1ms": 2
+     },
+     {
+      "k": 2,
+      "t": 42.105,
+      "at": 2,
+      "plus1ms": 3
+     },
+     {
+      "k": 3,
+      "t": 44.11,
+      "at": 3,
+      "plus1ms": 4
+     },
+     {
+      "k": 4,
+      "t": 46.115,
+      "at": 4,
+      "plus1ms": 5
+     },
+     {
+      "k": 5,
+      "t": 48.12,
+      "at": 5,
+      "plus1ms": 6
+     },
+     {
+      "k": 6,
+      "t": 50.125,
+      "at": 6,
+      "plus1ms": 7
+     },
+     {
+      "k": 7,
+      "t": 52.13,
+      "at": 7,
+      "plus1ms": 8
+     }
+    ],
+    "none": 8,
+    "slow": 8
+   },
+   {
+    "level": 3,
+    "par": 47.3,
+    "step": 0.055,
+    "edges": [
+     {
+      "k": 1,
+      "t": 47.3,
+      "at": 1,
+      "plus1ms": 2
+     },
+     {
+      "k": 2,
+      "t": 49.901,
+      "at": 2,
+      "plus1ms": 3
+     },
+     {
+      "k": 3,
+      "t": 52.503,
+      "at": 3,
+      "plus1ms": 4
+     },
+     {
+      "k": 4,
+      "t": 55.105,
+      "at": 4,
+      "plus1ms": 5
+     },
+     {
+      "k": 5,
+      "t": 57.706,
+      "at": 5,
+      "plus1ms": 6
+     },
+     {
+      "k": 6,
+      "t": 60.307,
+      "at": 6,
+      "plus1ms": 7
+     },
+     {
+      "k": 7,
+      "t": 62.909,
+      "at": 7,
+      "plus1ms": 8
+     }
+    ],
+    "none": 8,
+    "slow": 8
+   },
+   {
+    "level": 4,
+    "par": 50,
+    "step": 0.06,
+    "edges": [
+     {
+      "k": 1,
+      "t": 50,
+      "at": 1,
+      "plus1ms": 2
+     },
+     {
+      "k": 2,
+      "t": 53,
+      "at": 2,
+      "plus1ms": 3
+     },
+     {
+      "k": 3,
+      "t": 56,
+      "at": 3,
+      "plus1ms": 4
+     },
+     {
+      "k": 4,
+      "t": 59,
+      "at": 4,
+      "plus1ms": 5
+     },
+     {
+      "k": 5,
+      "t": 62,
+      "at": 5,
+      "plus1ms": 6
+     },
+     {
+      "k": 6,
+      "t": 65,
+      "at": 6,
+      "plus1ms": 7
+     },
+     {
+      "k": 7,
+      "t": 68,
+      "at": 7,
+      "plus1ms": 8
+     }
+    ],
+    "none": 8,
+    "slow": 8
+   },
+   {
+    "level": 5,
+    "par": 54.3,
+    "step": 0.065,
+    "edges": [
+     {
+      "k": 1,
+      "t": 54.3,
+      "at": 1,
+      "plus1ms": 2
+     },
+     {
+      "k": 2,
+      "t": 57.829,
+      "at": 2,
+      "plus1ms": 3
+     },
+     {
+      "k": 3,
+      "t": 61.359,
+      "at": 3,
+      "plus1ms": 4
+     },
+     {
+      "k": 4,
+      "t": 64.888,
+      "at": 4,
+      "plus1ms": 5
+     },
+     {
+      "k": 5,
+      "t": 68.418,
+      "at": 5,
+      "plus1ms": 6
+     },
+     {
+      "k": 6,
+      "t": 71.947,
+      "at": 6,
+      "plus1ms": 7
+     },
+     {
+      "k": 7,
+      "t": 75.477,
+      "at": 7,
+      "plus1ms": 8
+     }
+    ],
+    "none": 8,
+    "slow": 8
+   }
+  ],
+  "tuning": [
+   {
+    "level": 1,
+    "par": 39.8,
+    "step": 0.045,
+    "lives": 5
+   },
+   {
+    "level": 2,
+    "par": 40.1,
+    "step": 0.05,
+    "lives": 4
+   },
+   {
+    "level": 3,
+    "par": 47.3,
+    "step": 0.055,
+    "lives": 3
+   },
+   {
+    "level": 4,
+    "par": 50,
+    "step": 0.06,
+    "lives": 3
+   },
+   {
+    "level": 5,
+    "par": 54.3,
+    "step": 0.065,
+    "lives": 3
+   }
+  ],
+  "freshLevelCards": [
+   {
+    "locked": false,
+    "text": "1 | Sunset Coast | ★☆☆☆☆ | Palm-lined coast road. Gentle curves, wide margins. | Lap --:--.--"
+   },
+   {
+    "locked": true,
+    "text": "2 | LOCKED | ★★☆☆☆ | Finish the previous race to unlock"
+   },
+   {
+    "locked": true,
+    "text": "3 | LOCKED | ★★★☆☆ | Finish the previous race to unlock"
+   },
+   {
+    "locked": true,
+    "text": "4 | LOCKED | ★★★★☆ | Finish the previous race to unlock"
+   },
+   {
+    "locked": true,
+    "text": "5 | LOCKED | ★★★★★ | Finish the previous race to unlock"
+   }
+  ],
+  "level1": {
+   "level": 1,
+   "name": "LEVEL 1 · Sunset Coast ★☆☆☆☆",
+   "trial": {
+    "time": 38.66666666666559,
+    "grid": 1,
+    "dnq": false
+   },
+   "cp1": {
+    "timeLeft": 33.5,
+    "msg": "CHECKPOINT"
+   },
+   "crash": {
+    "kind": "palm",
+    "offset": -1.95,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   },
+   "recovered": true,
+   "race": {
+    "finished": true,
+    "pos": 1,
+    "raceTime": 115.9,
+    "crashes": 1,
+    "score": 35714,
+    "passes": 3
+   },
+   "unlockedAfter": 2,
+   "nextBtnVisible": true
+  },
+  "resultsText": "YOU WIN!\nLEVEL 1 · Sunset Coast\n35,714 pts NEW HIGH SCORE\nRace time 1:55.88 · started P1 · 3 passes · 1 crash\nLap 1: 0:42.07\nLap 2: 0:36.92\nLap 3: 0:36.90\nBest lap 0:36.90 NEW RECORD\nLEVEL 2 UNLOCKED: Glimmer Bay\nNEXT LEVEL ▶\nRACE AGAIN\nLEVELS\nMENU",
+  "afterNext": {
+   "screen": "play",
+   "level": 2
+  },
+  "savePersist": {
+   "ok": true,
+   "unlocked": 2,
+   "levelsKeys": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  "cardsAfter": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "creditsText": "Credits\n\nCheckpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n\nSound and music (recorded, third-party):\n\nMusic \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.\nEngine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.\nCrash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.\nInterface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.\nTyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n\nThird-party software in this build:\n\nNone in this build.\n\nFull license texts ship next to the game files (see LICENSES.txt).\n\nBack",
+  "docTitle": "Checkpoint Speedway",
+  "h1": "CHECKPOINTSPEEDWAY",
+  "audio": {
+   "loadState": "ready",
+   "loadFormat": "ogg",
+   "loadReason": null,
+   "ctxState": "running",
+   "buffers": 12,
+   "loops": []
+  },
+  "oscillatorsCreated": 0,
+  "errors": [],
+  "warnings": [
+   "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio",
+   "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio"
+  ],
+  "external": []
+ },
+ "v1_migration": {
+  "v": 2,
+  "unlocked": 2,
+  "l1": {
+   "bestLap": 61.25,
+   "bestQual": 44.4,
+   "highScore": 12345,
+   "bestPos": 3
+  },
+  "music": false,
+  "gears": true,
+  "unlockedCount": 2
+ },
+ "unlockall": 5,
+ "levels": [
+  {
+   "level": 1,
+   "name": "LEVEL 1 · Sunset Coast ★☆☆☆☆",
+   "trial": {
+    "time": 38.66666666666559,
+    "grid": 1,
+    "dnq": false
+   },
+   "cp1": {
+    "timeLeft": 33.6,
+    "msg": "CHECKPOINT"
+   },
+   "crash": {
+    "kind": "palm",
+    "offset": 2.25,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   },
+   "recovered": true,
+   "race": {
+    "finished": true,
+    "pos": 1,
+    "raceTime": 115.9,
+    "crashes": 1,
+    "score": 35713,
+    "passes": 3
+   },
+   "unlockedAfter": 2,
+   "nextBtnVisible": true,
+   "wallSec": 33
+  },
+  {
+   "level": 2,
+   "name": "LEVEL 2 · Glimmer Bay ★★☆☆☆",
+   "trial": {
+    "time": 39.13333333333223,
+    "grid": 1,
+    "dnq": false
+   },
+   "cp1": {
+    "timeLeft": 32.1,
+    "msg": "CHECKPOINT"
+   },
+   "crash": {
+    "kind": "bb_neon",
+    "offset": -1.5,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   },
+   "recovered": true,
+   "race": {
+    "finished": true,
+    "pos": 3,
+    "raceTime": 117.9,
+    "crashes": 1,
+    "score": 28208,
+    "passes": 2
+   },
+   "unlockedAfter": 3,
+   "nextBtnVisible": true,
+   "wallSec": 33
+  },
+  {
+   "level": 3,
+   "name": "LEVEL 3 · Rustwind Mesa ★★★☆☆",
+   "trial": {
+    "time": 46.34999999999849,
+    "grid": 1,
+    "dnq": false
+   },
+   "cp1": {
+    "timeLeft": 31.2,
+    "msg": "CHECKPOINT"
+   },
+   "crash": {
+    "kind": "cactus",
+    "offset": 2.43,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   },
+   "recovered": true,
+   "race": {
+    "finished": true,
+    "pos": 7,
+    "raceTime": 141.3,
+    "crashes": 1,
+    "score": 24159,
+    "passes": 0
+   },
+   "unlockedAfter": 4,
+   "nextBtnVisible": true,
+   "wallSec": 37
+  },
+  {
+   "level": 4,
+   "name": "LEVEL 4 · Whitepine Pass ★★★★☆",
+   "trial": {
+    "time": 49.26666666666499,
+    "grid": 1,
+    "dnq": false
+   },
+   "cp1": {
+    "timeLeft": 27.2,
+    "msg": "CHECKPOINT"
+   },
+   "crash": {
+    "kind": "pine",
+    "offset": 1.18,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   },
+   "recovered": true,
+   "race": {
+    "finished": true,
+    "pos": 8,
+    "raceTime": 147.1,
+    "crashes": 1,
+    "score": 22390,
+    "passes": 1
+   },
+   "unlockedAfter": 5,
+   "nextBtnVisible": true,
+   "wallSec": 38
+  },
+  {
+   "level": 5,
+   "name": "LEVEL 5 · Cinder Crown ★★★★★",
+   "trial": {
+    "time": 53.74999999999807,
+    "grid": 1,
+    "dnq": false
+   },
+   "cp1": {
+    "timeLeft": 26.4,
+    "msg": "CHECKPOINT"
+   },
+   "crash": {
+    "kind": "crystal",
+    "offset": -1.16,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   },
+   "recovered": true,
+   "race": {
+    "finished": true,
+    "pos": 8,
+    "raceTime": 160.2,
+    "crashes": 1,
+    "score": 21979,
+    "passes": 0
+   },
+   "unlockedAfter": 5,
+   "nextBtnVisible": false,
+   "wallSec": 40
+  }
+ ],
+ "levelsErrors": [],
+ "levelsExternal": [],
+ "chromium_mobile": {
+  "device": "Chromium emulating iPhone 13 landscape",
+  "touchVisible": true,
+  "buttons": {
+   "left": {
+    "x": 14,
+    "y": 223,
+    "w": 128,
+    "h": 103,
+    "inView": true
+   },
+   "right": {
+    "x": 154,
+    "y": 223,
+    "w": 128,
+    "h": 103,
+    "inView": true
+   },
+   "gas": {
+    "x": 594,
+    "y": 210,
+    "w": 143,
+    "h": 116,
+    "inView": true
+   },
+   "brake": {
+    "x": 477,
+    "y": 251,
+    "w": 105,
+    "h": 75,
+    "inView": true
+   }
+  },
+  "touchOk": true,
+  "pauseBtnInView": true,
+  "errors": [],
+  "external": [],
+  "portraitRotateHint": true
+ },
+ "playgama": {
+  "platform": "playgama",
+  "bridge": {
+   "ok": true,
+   "platform": "mock",
+   "version": "2.5.0",
+   "deviceType": "desktop"
+  },
+  "escPlay": "play",
+  "trialDone": true,
+  "race": {
+   "finished": true,
+   "pos": 1,
+   "unlocked": 2
+  },
+  "nextLevel": 2,
+  "credits": "\n    \n      Credits\n      Checkpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n      Sound and music (recorded, third-party):\n      Music \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.Engine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.Crash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.Interface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.Tyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n      Third-party software in this build:\n      Playgama Bridge SDK (@playgama/bridge 2.5.0): © Playgama, GNU LGPL-3.0-or-later, shipped unmodified as playgama-bridge.js. Source: github.com/Playgama/bridge. License texts: LGPL-3.0.txt, GPL-3.0.txt, NOTICE.txt.\n      Full license texts ship next to the game files (see LICENSES.txt).\n      Back\n    \n  ",
+  "audio": {
+   "loadState": "ready",
+   "loadFormat": "ogg",
+   "loadReason": null,
+   "ctxState": "running",
+   "buffers": 12,
+   "loops": []
+  },
+  "oscillatorsCreated": 0,
+  "errors": [],
+  "warnings": [
+   "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio"
+  ],
+  "external": []
+ },
+ "crazygames": {
+  "platform": "crazygames",
+  "cg": {
+   "sdk": true,
+   "env": "local"
+  },
+  "escPlay": "play",
+  "trialDone": true,
+  "race": {
+   "finished": true,
+   "pos": 1,
+   "unlocked": 2
+  },
+  "nextLevel": 2,
+  "credits": "\n    \n      Credits\n      Checkpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n      Sound and music (recorded, third-party):\n      Music \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.Engine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.Crash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.Interface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.Tyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n      Third-party software in this build:\n      CrazyGames HTML5 SDK v3: loaded from CrazyGames at runtime under the CrazyGames developer terms (not bundled with the game).\n      Full license texts ship next to the game files (see LICENSES.txt).\n      Back\n    \n  ",
+  "audio": {
+   "loadState": "ready",
+   "loadFormat": "ogg",
+   "loadReason": null,
+   "ctxState": "running",
+   "buffers": 12,
+   "loops": []
+  },
+  "oscillatorsCreated": 0,
+  "errors": [],
+  "warnings": [],
+  "external": [
+   "https://sdk.crazygames.com/crazygames-sdk-v3.js"
+  ]
+ },
+ "playgama_touch_gating": {
+  "desktop_mouse": {
+   "deviceType": "desktop",
+   "touchUiVisible": false
+  },
+  "desktop_with_touchscreen": {
+   "deviceType": "desktop",
+   "touchUiVisible": false
+  },
+  "iphone_landscape": {
+   "deviceType": "mobile",
+   "touchUiVisible": true
+  },
+  "forced_mobile": {
+   "deviceType": "mobile",
+   "touchUiVisible": true
+  },
+  "forced_tablet": {
+   "deviceType": "tablet",
+   "touchUiVisible": true
+  },
+  "forced_tv": {
+   "deviceType": "tv",
+   "touchUiVisible": false
+  }
+ },
+ "pages_preview": {
+  "badge": true,
+  "badgeText": "PREVIEW",
+  "title": "Checkpoint Speedway (PREVIEW)",
+  "platform": "web",
+  "hasNojekyll": true,
+  "boots": true,
+  "errors": [],
+  "external": []
+ },
+ "v022": {
+  "gear": {
+   "30Hz": {
+    "taps": 56,
+    "toggles": 56,
+    "queue": 0,
+    "flipsToOriginal": true
+   },
+   "60Hz": {
+    "taps": 56,
+    "toggles": 56,
+    "queue": 0,
+    "flipsToOriginal": true
+   },
+   "144Hz": {
+    "taps": 56,
+    "toggles": 56,
+    "queue": 0,
+    "flipsToOriginal": true
+   },
+   "240Hz": {
+    "taps": 56,
+    "toggles": 56,
+    "queue": 0,
+    "flipsToOriginal": true
+   },
+   "mixed 240/30/100ms/144/60": {
+    "taps": 56,
+    "toggles": 56,
+    "queue": 0,
+    "flipsToOriginal": true
+   },
+   "4ms (0 steps) then 100ms (6 steps)": {
+    "taps": 56,
+    "toggles": 56,
+    "queue": 0,
+    "flipsToOriginal": true
+   }
+  },
+  "gearHold": 1,
+  "gearPause": 0,
+  "boards": [
+   {
+    "key": "bb_cola",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "BOLT COLA",
+    "sub": "FIZZ AT FULL THROTTLE",
+    "lines": 1,
+    "mainPx": 46,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 31,
+     "x1": 292,
+     "y0": 31,
+     "y1": 122,
+     "n": 9567
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_motel",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "SUNSET INN",
+    "sub": "VACANCY • NEXT EXIT",
+    "lines": 1,
+    "mainPx": 44,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 21,
+     "x1": 297,
+     "y0": 33,
+     "y1": 122,
+     "n": 10857
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_tacos",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "TURBO TACOS",
+    "sub": "FAST FOOD, FASTER",
+    "lines": 1,
+    "mainPx": 39,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 21,
+     "x1": 297,
+     "y0": 35,
+     "y1": 124,
+     "n": 9497
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_faster",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "GO FASTER!",
+    "sub": "BRAKE LATER",
+    "lines": 1,
+    "mainPx": 46,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 27,
+     "x1": 292,
+     "y0": 31,
+     "y1": 122,
+     "n": 9907
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_title",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "CHECKPOINT",
+    "sub": "SPEEDWAY",
+    "lines": 1,
+    "mainPx": 42,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 20,
+     "x1": 300,
+     "y0": 34,
+     "y1": 122,
+     "n": 9822
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_surf",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "SURF & TURF",
+    "sub": "COAST HIGHWAY 9",
+    "lines": 1,
+    "mainPx": 43,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 20,
+     "x1": 299,
+     "y0": 34,
+     "y1": 122,
+     "n": 9658
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_radio",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "RADIO 88.8",
+    "sub": "ROCK THE COAST",
+    "lines": 1,
+    "mainPx": 46,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 29,
+     "x1": 292,
+     "y0": 31,
+     "y1": 122,
+     "n": 9879
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_donut",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "DONUT STOP",
+    "sub": "MILE 12",
+    "lines": 1,
+    "mainPx": 42,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 22,
+     "x1": 298,
+     "y0": 34,
+     "y1": 122,
+     "n": 8942
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_noodle",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "NEON NOODLES",
+    "sub": "OPEN ALL NIGHT",
+    "lines": 1,
+    "mainPx": 34,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 21,
+     "x1": 300,
+     "y0": 38,
+     "y1": 122,
+     "n": 8909
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_ferry",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "BAY FERRY",
+    "sub": "LAST BOAT 11:40",
+    "lines": 1,
+    "mainPx": 46,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 37,
+     "x1": 286,
+     "y0": 32,
+     "y1": 122,
+     "n": 9344
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_lotto",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "LUCKY LANTERN",
+    "sub": "SPIN TO WIN",
+    "lines": 1,
+    "mainPx": 33,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 21,
+     "x1": 298,
+     "y0": 37,
+     "y1": 122,
+     "n": 8474
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_harbor",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "HARBOR LIGHTS",
+    "sub": "PIER 7 · FRESH CATCH",
+    "lines": 1,
+    "mainPx": 33,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 23,
+     "x1": 298,
+     "y0": 37,
+     "y1": 122,
+     "n": 9059
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_neon",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "GLIMMER BAY",
+    "sub": "CITY OF LIGHTS",
+    "lines": 1,
+    "mainPx": 38,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 22,
+     "x1": 299,
+     "y0": 35,
+     "y1": 122,
+     "n": 9484
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_arcade",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "PIXEL PALACE",
+    "sub": "FREE PLAY TONIGHT",
+    "lines": 1,
+    "mainPx": 39,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 24,
+     "x1": 297,
+     "y0": 35,
+     "y1": 122,
+     "n": 9376
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_diner",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "DUSTY SPUR DINER",
+    "sub": "PIE · COFFEE · GAS",
+    "lines": 2,
+    "mainPx": 36,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 48,
+     "x1": 273,
+     "y0": 19,
+     "y1": 122,
+     "n": 10876
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_camp",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "CACTUS CAMP",
+    "sub": "SHADE 2 MILES",
+    "lines": 1,
+    "mainPx": 38,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 22,
+     "x1": 297,
+     "y0": 35,
+     "y1": 122,
+     "n": 9056
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_tours",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "CANYON JEEP TOURS",
+    "sub": "BOOK AT THE FORK",
+    "lines": 2,
+    "mainPx": 36,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 51,
+     "x1": 264,
+     "y0": 19,
+     "y1": 122,
+     "n": 11918
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_water",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "WATER 5 MILES",
+    "sub": "FILL UP · COOL DOWN",
+    "lines": 1,
+    "mainPx": 36,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 19,
+     "x1": 300,
+     "y0": 37,
+     "y1": 122,
+     "n": 9239
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_jerky",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "RIDGE RUNNER JERKY",
+    "sub": "SNACK AT SPEED",
+    "lines": 2,
+    "mainPx": 36,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 24,
+     "x1": 298,
+     "y0": 19,
+     "y1": 122,
+     "n": 12690
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_chalet",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "PINE LODGE",
+    "sub": "HOT SOUP · WARM BEDS",
+    "lines": 1,
+    "mainPx": 45,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 23,
+     "x1": 298,
+     "y0": 33,
+     "y1": 122,
+     "n": 10880
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_fuel",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "SNOWMELT FUEL",
+    "sub": "LAST STOP BEFORE THE PASS",
+    "lines": 1,
+    "mainPx": 32,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 20,
+     "x1": 299,
+     "y0": 38,
+     "y1": 122,
+     "n": 9444
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_cocoa",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "COCOA CORNER",
+    "sub": "EXTRA MARSHMALLOWS",
+    "lines": 1,
+    "mainPx": 34,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 23,
+     "x1": 299,
+     "y0": 38,
+     "y1": 122,
+     "n": 9294
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_chains",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "CHAINS REQUIRED",
+    "sub": "NEXT 12 MILES",
+    "lines": 2,
+    "mainPx": 36,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 66,
+     "x1": 254,
+     "y0": 19,
+     "y1": 122,
+     "n": 10961
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_lift",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "SKY LIFT",
+    "sub": "LIFT TICKETS 24H",
+    "lines": 1,
+    "mainPx": 46,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 59,
+     "x1": 261,
+     "y0": 31,
+     "y1": 122,
+     "n": 7430
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_finals",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "CROWN CUP FINALS",
+    "sub": "TONIGHT · CINDER",
+    "lines": 2,
+    "mainPx": 36,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 50,
+     "x1": 269,
+     "y0": 19,
+     "y1": 122,
+     "n": 11438
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_gas",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "LAST CHANCE GAS",
+    "sub": "NO STOPS AFTER THIS",
+    "lines": 1,
+    "mainPx": 30,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 21,
+     "x1": 300,
+     "y0": 39,
+     "y1": 122,
+     "n": 8586
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_moon",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "MOON MOTEL",
+    "sub": "ROOMS WITH A VIEW",
+    "lines": 1,
+    "mainPx": 39,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 21,
+     "x1": 300,
+     "y0": 35,
+     "y1": 122,
+     "n": 9848
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_charge",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "ZIP CHARGE",
+    "sub": "FAST POWER",
+    "lines": 1,
+    "mainPx": 45,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 22,
+     "x1": 297,
+     "y0": 33,
+     "y1": 122,
+     "n": 9950
+    },
+    "inside": true,
+    "insideSafe": true
+   },
+   {
+    "key": "bb_zap",
+    "scaleOk": true,
+    "scaleFail": [],
+    "text": "SPARK SODA",
+    "sub": "TASTE THE SPARK",
+    "lines": 1,
+    "mainPx": 43,
+    "subPx": 18,
+    "boxesOk": true,
+    "ink": {
+     "x0": 22,
+     "x1": 298,
+     "y0": 34,
+     "y1": 122,
+     "n": 9898
+    },
+    "inside": true,
+    "insideSafe": true
+   }
+  ],
+  "qualWreck": [
+   {
+    "level": 1,
+    "found": true,
+    "res": {
+     "mode": "qualify",
+     "qualTime": null,
+     "grid": 8,
+     "dnq": false,
+     "wrecked": true,
+     "score": 152
+    },
+    "title": "WRECKED!",
+    "body": "You wrecked in the time trial, so you start from the back of the grid: P8.\nLives in the race: 5.",
+    "grid": 8,
+    "lives": 0,
+    "bestQual": null
+   },
+   {
+    "level": 2,
+    "found": true,
+    "res": {
+     "mode": "qualify",
+     "qualTime": null,
+     "grid": 8,
+     "dnq": false,
+     "wrecked": true,
+     "score": 152
+    },
+    "title": "WRECKED!",
+    "body": "You wrecked in the time trial, so you start from the back of the grid: P8.\nLives in the race: 4.",
+    "grid": 8,
+    "lives": 0,
+    "bestQual": null
+   },
+   {
+    "level": 3,
+    "found": true,
+    "res": {
+     "mode": "qualify",
+     "qualTime": null,
+     "grid": 8,
+     "dnq": false,
+     "wrecked": true,
+     "score": 152
+    },
+    "title": "WRECKED!",
+    "body": "You wrecked in the time trial, so you start from the back of the grid: P8.\nLives in the race: 3.",
+    "grid": 8,
+    "lives": 0,
+    "bestQual": null
+   },
+   {
+    "level": 4,
+    "found": true,
+    "res": {
+     "mode": "qualify",
+     "qualTime": null,
+     "grid": 8,
+     "dnq": false,
+     "wrecked": true,
+     "score": 152
+    },
+    "title": "WRECKED!",
+    "body": "You wrecked in the time trial, so you start from the back of the grid: P8.\nLives in the race: 3.",
+    "grid": 8,
+    "lives": 0,
+    "bestQual": null
+   },
+   {
+    "level": 5,
+    "found": true,
+    "res": {
+     "mode": "qualify",
+     "qualTime": null,
+     "grid": 8,
+     "dnq": false,
+     "wrecked": true,
+     "score": 152
+    },
+    "title": "WRECKED!",
+    "body": "You wrecked in the time trial, so you start from the back of the grid: P8.\nLives in the race: 3.",
+    "grid": 8,
+    "lives": 0,
+    "bestQual": null
+   }
+  ],
+  "slowLap": {
+   "res": {
+    "mode": "qualify",
+    "qualTime": 44.54999999999859,
+    "grid": 4,
+    "dnq": false,
+    "wrecked": false,
+    "score": 5404
+   },
+   "crashes": 0
+  },
+  "cleanLap": {
+   "mode": "qualify",
+   "qualTime": 38.74999999999892,
+   "grid": 1,
+   "dnq": false,
+   "wrecked": false,
+   "score": 8005
+  },
+  "lives": [
+   {
+    "level": 1,
+    "info": {
+     "lives": 5,
+     "cfg": 5,
+     "grid": 3,
+     "level": 0,
+     "score": 0
+    },
+    "rec": [
+     {
+      "wreck": 1,
+      "before": 5,
+      "lives": 4,
+      "crashes": 1,
+      "restarts": 0,
+      "pending": false,
+      "msg": "WRECKED!"
+     },
+     {
+      "wreck": 2,
+      "before": 4,
+      "lives": 3,
+      "crashes": 2,
+      "restarts": 0,
+      "pending": false,
+      "msg": "WRECKED!"
+     },
+     {
+      "wreck": 3,
+      "before": 3,
+      "lives": 2,
+      "crashes": 3,
+      "restarts": 0,
+      "pending": false,
+      "msg": "WRECKED!"
+     },
+     {
+      "wreck": 4,
+      "before": 2,
+      "lives": 1,
+      "crashes": 4,
+      "restarts": 0,
+      "pending": false,
+      "msg": "WRECKED!"
+     },
+     {
+      "wreck": 5,
+      "before": 1,
+      "lives": 0,
+      "crashes": 5,
+      "restarts": 0,
+      "pending": true,
+      "msg": "OUT OF LIVES"
+     }
+    ],
+    "after": {
+     "restarts": 1,
+     "lives": 5,
+     "grid": 3,
+     "level": 0,
+     "mode": "race",
+     "phase": "countdown",
+     "raceDist": -1400,
+     "timeLeft": 32,
+     "raceStart": 32,
+     "crashes": 0,
+     "score": 0,
+     "msg": "RACE RESTART",
+     "screen": "play"
+    }
+   },
+   {
+    "level": 2,
+    "info": {
+     "lives": 4,
+     "cfg": 4,
+     "grid": 3,
+     "level": 1,
+     "score": 0
+    },
+    "rec": [
+     {
+      "wreck": 1,
+      "before": 4,
+      "lives": 3,
+      "crashes": 1,
+      "restarts": 0,
+      "pending": false,
+      "msg": "WRECKED!"
+     },
+     {
+      "wreck": 2,
+      "before": 3,
+      "lives": 2,
+      "crashes": 2,
+      "restarts": 0,
+      "pending": false,
+      "msg": "WRECKED!"
+     },
+     {
+      "wreck": 3,
+      "before": 2,
+      "lives": 1,
+      "crashes": 3,
+      "restarts": 0,
+      "pending": false,
+      "msg": "WRECKED!"
+     },
+     {
+      "wreck": 4,
+      "before": 1,
+      "lives": 0,
+      "crashes": 4,
+      "restarts": 0,
+      "pending": true,
+      "msg": "OUT OF LIVES"
+     }
+    ],
+    "after": {
+     "restarts": 1,
+     "lives": 4,
+     "grid": 3,
+     "level": 1,
+     "mode": "race",
+     "phase": "countdown",
+     "raceDist": -1400,
+     "timeLeft": 32,
+     "raceStart": 32,
+     "crashes": 0,
+     "score": 0,
+     "msg": "RACE RESTART",
+     "screen": "play"
+    }
+   },
+   {
+    "level": 3,
+    "info": {
+     "lives": 3,
+     "cfg": 3,
+     "grid": 3,
+     "level": 2,
+     "score": 0
+    },
+    "rec": [
+     {
+      "wreck": 1,
+      "before": 3,
+      "lives": 2,
+      "crashes": 1,
+      "restarts": 0,
+      "pending": false,
+      "msg": "WRECKED!"
+     },
+     {
+      "wreck": 2,
+      "before": 2,
+      "lives": 1,
+      "crashes": 2,
+      "restarts": 0,
+      "pending": false,
+      "msg": "WRECKED!"
+     },
+     {
+      "wreck": 3,
+      "before": 1,
+      "lives": 0,
+      "crashes": 3,
+      "restarts": 0,
+      "pending": true,
+      "msg": "OUT OF LIVES"
+     }
+    ],
+    "after": {
+     "restarts": 1,
+     "lives": 3,
+     "grid": 3,
+     "level": 2,
+     "mode": "race",
+     "phase": "countdown",
+     "raceDist": -1400,
+     "timeLeft": 32,
+     "raceStart": 32,
+     "crashes": 0,
+     "score": 0,
+     "msg": "RACE RESTART",
+     "screen": "play"
+    }
+   },
+   {
+    "level": 4,
+    "info": {
+     "lives": 3,
+     "cfg": 3,
+     "grid": 3,
+     "level": 3,
+     "score": 0
+    },
+    "rec": [
+     {
+      "wreck": 1,
+      "before": 3,
+      "lives": 2,
+      "crashes": 1,
+      "restarts": 0,
+      "pending": false,
+      "msg": "WRECKED!"
+     },
+     {
+      "wreck": 2,
+      "before": 2,
+      "lives": 1,
+      "crashes": 2,
+      "restarts": 0,
+      "pending": false,
+      "msg": "WRECKED!"
+     },
+     {
+      "wreck": 3,
+      "before": 1,
+      "lives": 0,
+      "crashes": 3,
+      "restarts": 0,
+      "pending": true,
+      "msg": "OUT OF LIVES"
+     }
+    ],
+    "after": {
+     "restarts": 1,
+     "lives": 3,
+     "grid": 3,
+     "level": 3,
+     "mode": "race",
+     "phase": "countdown",
+     "raceDist": -1400,
+     "timeLeft": 28,
+     "raceStart": 28,
+     "crashes": 0,
+     "score": 0,
+     "msg": "RACE RESTART",
+     "screen": "play"
+    }
+   },
+   {
+    "level": 5,
+    "info": {
+     "lives": 3,
+     "cfg": 3,
+     "grid": 3,
+     "level": 4,
+     "score": 0
+    },
+    "rec": [
+     {
+      "wreck": 1,
+      "before": 3,
+      "lives": 2,
+      "crashes": 1,
+      "restarts": 0,
+      "pending": false,
+      "msg": "WRECKED!"
+     },
+     {
+      "wreck": 2,
+      "before": 2,
+      "lives": 1,
+      "crashes": 2,
+      "restarts": 0,
+      "pending": false,
+      "msg": "WRECKED!"
+     },
+     {
+      "wreck": 3,
+      "before": 1,
+      "lives": 0,
+      "crashes": 3,
+      "restarts": 0,
+      "pending": true,
+      "msg": "OUT OF LIVES"
+     }
+    ],
+    "after": {
+     "restarts": 1,
+     "lives": 3,
+     "grid": 3,
+     "level": 4,
+     "mode": "race",
+     "phase": "countdown",
+     "raceDist": -1400,
+     "timeLeft": 28,
+     "raceStart": 28,
+     "crashes": 0,
+     "score": 0,
+     "msg": "RACE RESTART",
+     "screen": "play"
+    }
+   }
+  ],
+  "raceNoCrash": {
+   "finished": true,
+   "restarts": 0,
+   "lives": 5
+  },
+  "errors": [],
+  "external": []
+ },
+ "fullscreen": {
+  "firstTap": {
+   "s1": {
+    "req": [
+     "{\"navigationUI\":\"hide\"}"
+    ],
+    "lock": [
+     "landscape"
+    ],
+    "btnHidden": [
+     false,
+     false
+    ]
+   },
+   "s2": {
+    "req": [
+     "{\"navigationUI\":\"hide\"}"
+    ],
+    "lock": [
+     "landscape"
+    ],
+    "btnHidden": [
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "cc004": {
+  "851x393": {
+   "vp": "851x393",
+   "touchVisible": true,
+   "pads": {
+    "gas": {
+     "x": 687,
+     "y": 243.390625,
+     "width": 150,
+     "height": 133.609375
+    },
+    "brake": {
+     "x": 565,
+     "y": 290.546875,
+     "width": 110,
+     "height": 86.453125
+    },
+    "left": {
+     "x": 14,
+     "y": 259.109375,
+     "width": 130,
+     "height": 117.890625
+    },
+    "right": {
+     "x": 156,
+     "y": 259.109375,
+     "width": 130,
+     "height": 117.890625
+    }
+   },
+   "band": {
+    "y": 243.38,
+    "h": 149.62
+   },
+   "btns": [
+    {
+     "id": "nextBtn",
+     "x": 208.140625,
+     "y": 203.015625,
+     "w": 130.84375,
+     "h": 28.375,
+     "bottom": 231.390625,
+     "right": 338.984375,
+     "text": "NEXT LEVEL ▶"
+    },
+    {
+     "id": "againBtn",
+     "x": 348.984375,
+     "y": 203.015625,
+     "w": 120.328125,
+     "h": 28.375,
+     "bottom": 231.390625,
+     "right": 469.3125,
+     "text": "RACE AGAIN"
+    },
+    {
+     "id": "levelsBtn",
+     "x": 479.3125,
+     "y": 203.015625,
+     "w": 80.53125,
+     "h": 28.375,
+     "bottom": 231.390625,
+     "right": 559.84375,
+     "text": "LEVELS"
+    },
+    {
+     "id": "menuBtn",
+     "x": 569.84375,
+     "y": 203.015625,
+     "w": 73,
+     "h": 28.375,
+     "bottom": 231.390625,
+     "right": 642.84375,
+     "text": "MENU"
+    }
+   ],
+   "overlap": [],
+   "qualBtns": [
+    {
+     "id": "raceBtn",
+     "x": 390.03125,
+     "y": 203.015625,
+     "w": 70.921875,
+     "h": 28.375,
+     "bottom": 231.390625,
+     "right": 460.953125,
+     "text": "RACE!"
+    }
+   ],
+   "qualOverlap": [],
+   "heldImmediate": "results",
+   "heldLate": "results",
+   "fresh": {
+    "n": 15,
+    "bad": []
+   },
+   "afterLock": "play",
+   "errors": []
+  },
+  "740x360": {
+   "vp": "740x360",
+   "touchVisible": true,
+   "pads": {
+    "gas": {
+     "x": 585.40625,
+     "y": 221.609375,
+     "width": 140.59375,
+     "height": 122.390625
+    },
+    "brake": {
+     "x": 469.8125,
+     "y": 264.8125,
+     "width": 103.59375,
+     "height": 79.1875
+    },
+    "left": {
+     "x": 14,
+     "y": 236,
+     "width": 125.796875,
+     "height": 108
+    },
+    "right": {
+     "x": 151.796875,
+     "y": 236,
+     "width": 125.796875,
+     "height": 108
+    }
+   },
+   "band": {
+    "y": 221.6,
+    "h": 138.4
+   },
+   "btns": [
+    {
+     "id": "nextBtn",
+     "x": 152.640625,
+     "y": 181.234375,
+     "w": 130.84375,
+     "h": 28.375,
+     "bottom": 209.609375,
+     "right": 283.484375,
+     "text": "NEXT LEVEL ▶"
+    },
+    {
+     "id": "againBtn",
+     "x": 293.484375,
+     "y": 181.234375,
+     "w": 120.328125,
+     "h": 28.375,
+     "bottom": 209.609375,
+     "right": 413.8125,
+     "text": "RACE AGAIN"
+    },
+    {
+     "id": "levelsBtn",
+     "x": 423.8125,
+     "y": 181.234375,
+     "w": 80.53125,
+     "h": 28.375,
+     "bottom": 209.609375,
+     "right": 504.34375,
+     "text": "LEVELS"
+    },
+    {
+     "id": "menuBtn",
+     "x": 514.34375,
+     "y": 181.234375,
+     "w": 73,
+     "h": 28.375,
+     "bottom": 209.609375,
+     "right": 587.34375,
+     "text": "MENU"
+    }
+   ],
+   "overlap": [],
+   "qualBtns": [
+    {
+     "id": "raceBtn",
+     "x": 334.53125,
+     "y": 181.234375,
+     "w": 70.921875,
+     "h": 28.375,
+     "bottom": 209.609375,
+     "right": 405.453125,
+     "text": "RACE!"
+    }
+   ],
+   "qualOverlap": [],
+   "heldImmediate": "results",
+   "heldLate": "results",
+   "fresh": {
+    "n": 15,
+    "bad": []
+   },
+   "afterLock": "play",
+   "errors": []
+  },
+  "915x412": {
+   "vp": "915x412",
+   "touchVisible": true,
+   "pads": {
+    "gas": {
+     "x": 751,
+     "y": 255.921875,
+     "width": 150,
+     "height": 140.078125
+    },
+    "brake": {
+     "x": 629,
+     "y": 305.375,
+     "width": 110,
+     "height": 90.625
+    },
+    "left": {
+     "x": 14,
+     "y": 272.40625,
+     "width": 130,
+     "height": 123.59375
+    },
+    "right": {
+     "x": 156,
+     "y": 272.40625,
+     "width": 130,
+     "height": 123.59375
+    }
+   },
+   "band": {
+    "y": 255.92,
+    "h": 156.08
+   },
+   "btns": [
+    {
+     "id": "nextBtn",
+     "x": 237.6875,
+     "y": 215.390625,
+     "w": 132.3125,
+     "h": 28.53125,
+     "bottom": 243.921875,
+     "right": 370,
+     "text": "NEXT LEVEL ▶"
+    },
+    {
+     "id": "againBtn",
+     "x": 380,
+     "y": 215.390625,
+     "w": 121.8125,
+     "h": 28.53125,
+     "bottom": 243.921875,
+     "right": 501.8125,
+     "text": "RACE AGAIN"
+    },
+    {
+     "id": "levelsBtn",
+     "x": 511.8125,
+     "y": 215.390625,
+     "w": 81.546875,
+     "h": 28.53125,
+     "bottom": 243.921875,
+     "right": 593.359375,
+     "text": "LEVELS"
+    },
+    {
+     "id": "menuBtn",
+     "x": 603.359375,
+     "y": 215.390625,
+     "w": 73.9375,
+     "h": 28.53125,
+     "bottom": 243.921875,
+     "right": 677.296875,
+     "text": "MENU"
+    }
+   ],
+   "overlap": [],
+   "qualBtns": [
+    {
+     "id": "raceBtn",
+     "x": 421.578125,
+     "y": 215.390625,
+     "w": 71.828125,
+     "h": 28.53125,
+     "bottom": 243.921875,
+     "right": 493.40625,
+     "text": "RACE!"
+    }
+   ],
+   "qualOverlap": [],
+   "heldImmediate": "results",
+   "heldLate": "results",
+   "fresh": {
+    "n": 15,
+    "bad": []
+   },
+   "afterLock": "play",
+   "errors": []
+  }
+ },
+ "cc005": {
+  "mid": {
+   "crash": 1,
+   "gear": "LO"
+  },
+  "queued": {
+   "crash": 1,
+   "gear": "LO",
+   "q": 1,
+   "toggles": 0
+  },
+  "after": {
+   "crash": 0,
+   "gear": "HI",
+   "q": 0,
+   "toggles": 1
+  }
+ },
+ "cc006": {
+  "left": {
+   "x": 14,
+   "y": 238.109375,
+   "width": 130,
+   "height": 117.890625
+  },
+  "right": {
+   "x": 156,
+   "y": 238.109375,
+   "width": 130,
+   "height": 117.890625
+  },
+  "gas": {
+   "x": 687,
+   "y": 222.390625,
+   "width": 150,
+   "height": 133.609375
+  },
+  "brake": {
+   "x": 565,
+   "y": 269.546875,
+   "width": 110,
+   "height": 86.453125
+  }
+ },
+ "firefox": {
+  "drove": true,
+  "kmh": 178,
+  "fps": 59.6,
+  "audio": {
+   "loadState": "ready",
+   "loadFormat": "ogg",
+   "loadReason": null,
+   "ctxState": "running",
+   "buffers": 12,
+   "loops": [
+    "engine",
+    "skid",
+    "gravel"
+   ]
+  },
+  "errors": [],
+  "external": []
+ },
+ "webkit": {
+  "drove": true,
+  "kmh": 179,
+  "fps": 29,
+  "audio": {
+   "loadState": "silent",
+   "loadFormat": null,
+   "loadReason": "context-not-running",
+   "ctxState": "interrupted",
+   "buffers": 0,
+   "loops": []
+  },
+  "errors": [],
+  "external": []
+ },
+ "checks": [
+  {
+   "name": "Esc at title keeps title",
+   "ok": true
+  },
+  {
+   "name": "how-to does not mention Esc",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "Esc in how-to does nothing",
+   "ok": true
+  },
+  {
+   "name": "Esc in play does not pause",
+   "ok": true
+  },
+  {
+   "name": "P pauses",
+   "ok": true
+  },
+  {
+   "name": "Esc while paused does not resume",
+   "ok": true
+  },
+  {
+   "name": "P resumes",
+   "ok": true
+  },
+  {
+   "name": "II button pauses",
+   "ok": true,
+   "detail": "paused"
+  },
+  {
+   "name": "accelerate + steer",
+   "ok": true
+  },
+  {
+   "name": "grid edges exact on all levels and slots",
+   "ok": true,
+   "detail": [
+    {
+     "level": 1,
+     "par": 39.8,
+     "step": 0.045,
+     "edges": [
+      {
+       "k": 1,
+       "t": 39.8,
+       "at": 1,
+       "plus1ms": 2
+      },
+      {
+       "k": 2,
+       "t": 41.591,
+       "at": 2,
+       "plus1ms": 3
+      },
+      {
+       "k": 3,
+       "t": 43.382,
+       "at": 3,
+       "plus1ms": 4
+      },
+      {
+       "k": 4,
+       "t": 45.173,
+       "at": 4,
+       "plus1ms": 5
+      },
+      {
+       "k": 5,
+       "t": 46.964,
+       "at": 5,
+       "plus1ms": 6
+      },
+      {
+       "k": 6,
+       "t": 48.755,
+       "at": 6,
+       "plus1ms": 7
+      },
+      {
+       "k": 7,
+       "t": 50.546,
+       "at": 7,
+       "plus1ms": 8
+      }
+     ],
+     "none": 8,
+     "slow": 8
+    },
+    {
+     "level": 2,
+     "par": 40.1,
+     "step": 0.05,
+     "edges": [
+      {
+       "k": 1,
+       "t": 40.1,
+       "at": 1,
+       "plus1ms": 2
+      },
+      {
+       "k": 2,
+       "t": 42.105,
+       "at": 2,
+       "plus1ms": 3
+      },
+      {
+       "k": 3,
+       "t": 44.11,
+       "at": 3,
+       "plus1ms": 4
+      },
+      {
+       "k": 4,
+       "t": 46.115,
+       "at": 4,
+       "plus1ms": 5
+      },
+      {
+       "k": 5,
+       "t": 48.12,
+       "at": 5,
+       "plus1ms": 6
+      },
+      {
+       "k": 6,
+       "t": 50.125,
+       "at": 6,
+       "plus1ms": 7
+      },
+      {
+       "k": 7,
+       "t": 52.13,
+       "at": 7,
+       "plus1ms": 8
+      }
+     ],
+     "none": 8,
+     "slow": 8
+    },
+    {
+     "level": 3,
+     "par": 47.3,
+     "step": 0.055,
+     "edges": [
+      {
+       "k": 1,
+       "t": 47.3,
+       "at": 1,
+       "plus1ms": 2
+      },
+      {
+       "k": 2,
+       "t": 49.901,
+       "at": 2,
+       "plus1ms": 3
+      },
+      {
+       "k": 3,
+       "t": 52.503,
+       "at": 3,
+       "plus1ms": 4
+      },
+      {
+       "k": 4,
+       "t": 55.105,
+       "at": 4,
+       "plus1ms": 5
+      },
+      {
+       "k": 5,
+       "t": 57.706,
+       "at": 5,
+       "plus1ms": 6
+      },
+      {
+       "k": 6,
+       "t": 60.307,
+       "at": 6,
+       "plus1ms": 7
+      },
+      {
+       "k": 7,
+       "t": 62.909,
+       "at": 7,
+       "plus1ms": 8
+      }
+     ],
+     "none": 8,
+     "slow": 8
+    },
+    {
+     "level": 4,
+     "par": 50,
+     "step": 0.06,
+     "edges": [
+      {
+       "k": 1,
+       "t": 50,
+       "at": 1,
+       "plus1ms": 2
+      },
+      {
+       "k": 2,
+       "t": 53,
+       "at": 2,
+       "plus1ms": 3
+      },
+      {
+       "k": 3,
+       "t": 56,
+       "at": 3,
+       "plus1ms": 4
+      },
+      {
+       "k": 4,
+       "t": 59,
+       "at": 4,
+       "plus1ms": 5
+      },
+      {
+       "k": 5,
+       "t": 62,
+       "at": 5,
+       "plus1ms": 6
+      },
+      {
+       "k": 6,
+       "t": 65,
+       "at": 6,
+       "plus1ms": 7
+      },
+      {
+       "k": 7,
+       "t": 68,
+       "at": 7,
+       "plus1ms": 8
+      }
+     ],
+     "none": 8,
+     "slow": 8
+    },
+    {
+     "level": 5,
+     "par": 54.3,
+     "step": 0.065,
+     "edges": [
+      {
+       "k": 1,
+       "t": 54.3,
+       "at": 1,
+       "plus1ms": 2
+      },
+      {
+       "k": 2,
+       "t": 57.829,
+       "at": 2,
+       "plus1ms": 3
+      },
+      {
+       "k": 3,
+       "t": 61.359,
+       "at": 3,
+       "plus1ms": 4
+      },
+      {
+       "k": 4,
+       "t": 64.888,
+       "at": 4,
+       "plus1ms": 5
+      },
+      {
+       "k": 5,
+       "t": 68.418,
+       "at": 5,
+       "plus1ms": 6
+      },
+      {
+       "k": 6,
+       "t": 71.947,
+       "at": 6,
+       "plus1ms": 7
+      },
+      {
+       "k": 7,
+       "t": 75.477,
+       "at": 7,
+       "plus1ms": 8
+      }
+     ],
+     "none": 8,
+     "slow": 8
+    }
+   ]
+  },
+  {
+   "name": "qualifying is tighter than v0.2.1 on every level (lower P1 time)",
+   "ok": true,
+   "detail": [
+    {
+     "level": 1,
+     "par": 39.8,
+     "step": 0.045,
+     "lives": 5
+    },
+    {
+     "level": 2,
+     "par": 40.1,
+     "step": 0.05,
+     "lives": 4
+    },
+    {
+     "level": 3,
+     "par": 47.3,
+     "step": 0.055,
+     "lives": 3
+    },
+    {
+     "level": 4,
+     "par": 50,
+     "step": 0.06,
+     "lives": 3
+    },
+    {
+     "level": 5,
+     "par": 54.3,
+     "step": 0.065,
+     "lives": 3
+    }
+   ]
+  },
+  {
+   "name": "grid step is wider than v0.2.1 (4%) and ramps by level",
+   "ok": true,
+   "detail": [
+    {
+     "level": 1,
+     "par": 39.8,
+     "step": 0.045,
+     "lives": 5
+    },
+    {
+     "level": 2,
+     "par": 40.1,
+     "step": 0.05,
+     "lives": 4
+    },
+    {
+     "level": 3,
+     "par": 47.3,
+     "step": 0.055,
+     "lives": 3
+    },
+    {
+     "level": 4,
+     "par": 50,
+     "step": 0.06,
+     "lives": 3
+    },
+    {
+     "level": 5,
+     "par": 54.3,
+     "step": 0.065,
+     "lives": 3
+    }
+   ]
+  },
+  {
+   "name": "a clean lap 10% slower than P1 time is never P1 (any level)",
+   "ok": true
+  },
+  {
+   "name": "L1 stays approachable: a lap 15% slower than the autopilot (38.67 s) still earns P4 or better",
+   "ok": true
+  },
+  {
+   "name": "lives by level 5/4/3/3/3",
+   "ok": true,
+   "detail": [
+    {
+     "level": 1,
+     "par": 39.8,
+     "step": 0.045,
+     "lives": 5
+    },
+    {
+     "level": 2,
+     "par": 40.1,
+     "step": 0.05,
+     "lives": 4
+    },
+    {
+     "level": 3,
+     "par": 47.3,
+     "step": 0.055,
+     "lives": 3
+    },
+    {
+     "level": 4,
+     "par": 50,
+     "step": 0.06,
+     "lives": 3
+    },
+    {
+     "level": 5,
+     "par": 54.3,
+     "step": 0.065,
+     "lives": 3
+    }
+   ]
+  },
+  {
+   "name": "build version matches package.json",
+   "ok": true,
+   "detail": "0.2.4"
+  },
+  {
+   "name": "fresh save: 1 unlocked, 4 locked",
+   "ok": true,
+   "detail": [
+    {
+     "locked": false,
+     "text": "1 | Sunset Coast | ★☆☆☆☆ | Palm-lined coast road. Gentle curves, wide margins. | Lap --:--.--"
+    },
+    {
+     "locked": true,
+     "text": "2 | LOCKED | ★★☆☆☆ | Finish the previous race to unlock"
+    },
+    {
+     "locked": true,
+     "text": "3 | LOCKED | ★★★☆☆ | Finish the previous race to unlock"
+    },
+    {
+     "locked": true,
+     "text": "4 | LOCKED | ★★★★☆ | Finish the previous race to unlock"
+    },
+    {
+     "locked": true,
+     "text": "5 | LOCKED | ★★★★★ | Finish the previous race to unlock"
+    }
+   ]
+  },
+  {
+   "name": "L1 race finished",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 1,
+    "raceTime": 115.9,
+    "crashes": 1,
+    "score": 35714,
+    "passes": 3
+   }
+  },
+  {
+   "name": "L1 finish unlocks L2",
+   "ok": true,
+   "detail": {
+    "unlocked": 2,
+    "next": true
+   }
+  },
+  {
+   "name": "results shows unlock line",
+   "ok": true
+  },
+  {
+   "name": "NEXT LEVEL goes to level 2",
+   "ok": true,
+   "detail": {
+    "screen": "play",
+    "level": 2
+   }
+  },
+  {
+   "name": "save persists across reload",
+   "ok": true
+  },
+  {
+   "name": "after L1: L1+L2 open, rest locked",
+   "ok": true,
+   "detail": [
+    false,
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "credits lists every audio asset",
+   "ok": true,
+   "detail": "Credits\n\nCheckpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n\nSound and music (recorded, third-party):\n\nMusic \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.\nEngine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.\nCrash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.\nInterface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.\nTyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n\nThird-party software in this build:\n\nNone in this build.\n\nFull license texts ship next to the game files (see LICENSES.txt).\n\nBack"
+  },
+  {
+   "name": "credits do not require CC BY tyre squeal",
+   "ok": true,
+   "detail": "Credits\n\nCheckpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n\nSound and music (recorded, third-party):\n\nMusic \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.\nEngine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.\nCrash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.\nInterface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.\nTyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n\nThird-party software in this build:\n\nNone in this build.\n\nFull license texts ship next to the game files (see LICENSES.txt).\n\nBack"
+  },
+  {
+   "name": "credits and title screen use GAME_TITLE",
+   "ok": true,
+   "detail": {
+    "docTitle": "Checkpoint Speedway",
+    "h1": "CHECKPOINTSPEEDWAY",
+    "gameTitle": "Checkpoint Speedway"
+   }
+  },
+  {
+   "name": "level 5 is Cinder Crown",
+   "ok": true,
+   "detail": [
+    "Sunset Coast",
+    "Glimmer Bay",
+    "Rustwind Mesa",
+    "Whitepine Pass",
+    "Cinder Crown"
+   ]
+  },
+  {
+   "name": "no leftover in-world Comet Ridge / Cola / Cup names",
+   "ok": true,
+   "detail": {
+    "levelNames": [
+     "Sunset Coast",
+     "Glimmer Bay",
+     "Rustwind Mesa",
+     "Whitepine Pass",
+     "Cinder Crown"
+    ],
+    "credits": "Credits\n\nCheckpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n\nSound and music (recorded, third-party):\n\nMusic \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.\nEngine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.\nCrash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.\nInterface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.\nTyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n\nThird-party software in this build:\n\nNone in this build.\n\nFull license texts ship next to the game files (see LICENSES.txt).\n\nBack"
+   }
+  },
+  {
+   "name": "no oscillators created at runtime",
+   "ok": true
+  },
+  {
+   "name": "audio decoded (ready)",
+   "ok": true,
+   "detail": {
+    "loadState": "ready",
+    "loadFormat": "ogg",
+    "loadReason": null,
+    "ctxState": "running",
+    "buffers": 12,
+    "loops": []
+   }
+  },
+  {
+   "name": "web: no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "web: no external requests",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "v1 save migrates into level 1 stats",
+   "ok": true,
+   "detail": {
+    "v": 2,
+    "unlocked": 2,
+    "l1": {
+     "bestLap": 61.25,
+     "bestQual": 44.4,
+     "highScore": 12345,
+     "bestPos": 3
+    },
+    "music": false,
+    "gears": true,
+    "unlockedCount": 2
+   }
+  },
+  {
+   "name": "v1 save with a finished race unlocks L2",
+   "ok": true,
+   "detail": {
+    "v": 2,
+    "unlocked": 2,
+    "l1": {
+     "bestLap": 61.25,
+     "bestQual": 44.4,
+     "highScore": 12345,
+     "bestPos": 3
+    },
+    "music": false,
+    "gears": true,
+    "unlockedCount": 2
+   }
+  },
+  {
+   "name": "?unlockall=1 opens all 5 levels",
+   "ok": true
+  },
+  {
+   "name": "L1: trial lap completes",
+   "ok": true,
+   "detail": {
+    "time": 38.66666666666559,
+    "grid": 1,
+    "dnq": false
+   }
+  },
+  {
+   "name": "L1: clean autopilot lap is still P1 (P1 time is reachable)",
+   "ok": true,
+   "detail": {
+    "time": 38.66666666666559,
+    "grid": 1,
+    "dnq": false
+   }
+  },
+  {
+   "name": "L1: race starts, checkpoint reached",
+   "ok": true,
+   "detail": {
+    "timeLeft": 33.6,
+    "msg": "CHECKPOINT"
+   }
+  },
+  {
+   "name": "L1: forced crash registers + recovers",
+   "ok": true,
+   "detail": {
+    "kind": "palm",
+    "offset": 2.25,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   }
+  },
+  {
+   "name": "L1: autopilot finishes the race",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 1,
+    "raceTime": 115.9,
+    "crashes": 1,
+    "score": 35713,
+    "passes": 3
+   }
+  },
+  {
+   "name": "L2: trial lap completes",
+   "ok": true,
+   "detail": {
+    "time": 39.13333333333223,
+    "grid": 1,
+    "dnq": false
+   }
+  },
+  {
+   "name": "L2: clean autopilot lap is still P1 (P1 time is reachable)",
+   "ok": true,
+   "detail": {
+    "time": 39.13333333333223,
+    "grid": 1,
+    "dnq": false
+   }
+  },
+  {
+   "name": "L2: race starts, checkpoint reached",
+   "ok": true,
+   "detail": {
+    "timeLeft": 32.1,
+    "msg": "CHECKPOINT"
+   }
+  },
+  {
+   "name": "L2: forced crash registers + recovers",
+   "ok": true,
+   "detail": {
+    "kind": "bb_neon",
+    "offset": -1.5,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   }
+  },
+  {
+   "name": "L2: autopilot finishes the race",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 3,
+    "raceTime": 117.9,
+    "crashes": 1,
+    "score": 28208,
+    "passes": 2
+   }
+  },
+  {
+   "name": "L3: trial lap completes",
+   "ok": true,
+   "detail": {
+    "time": 46.34999999999849,
+    "grid": 1,
+    "dnq": false
+   }
+  },
+  {
+   "name": "L3: clean autopilot lap is still P1 (P1 time is reachable)",
+   "ok": true,
+   "detail": {
+    "time": 46.34999999999849,
+    "grid": 1,
+    "dnq": false
+   }
+  },
+  {
+   "name": "L3: race starts, checkpoint reached",
+   "ok": true,
+   "detail": {
+    "timeLeft": 31.2,
+    "msg": "CHECKPOINT"
+   }
+  },
+  {
+   "name": "L3: forced crash registers + recovers",
+   "ok": true,
+   "detail": {
+    "kind": "cactus",
+    "offset": 2.43,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   }
+  },
+  {
+   "name": "L3: autopilot finishes the race",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 7,
+    "raceTime": 141.3,
+    "crashes": 1,
+    "score": 24159,
+    "passes": 0
+   }
+  },
+  {
+   "name": "L4: trial lap completes",
+   "ok": true,
+   "detail": {
+    "time": 49.26666666666499,
+    "grid": 1,
+    "dnq": false
+   }
+  },
+  {
+   "name": "L4: clean autopilot lap is still P1 (P1 time is reachable)",
+   "ok": true,
+   "detail": {
+    "time": 49.26666666666499,
+    "grid": 1,
+    "dnq": false
+   }
+  },
+  {
+   "name": "L4: race starts, checkpoint reached",
+   "ok": true,
+   "detail": {
+    "timeLeft": 27.2,
+    "msg": "CHECKPOINT"
+   }
+  },
+  {
+   "name": "L4: forced crash registers + recovers",
+   "ok": true,
+   "detail": {
+    "kind": "pine",
+    "offset": 1.18,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   }
+  },
+  {
+   "name": "L4: autopilot finishes the race",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 8,
+    "raceTime": 147.1,
+    "crashes": 1,
+    "score": 22390,
+    "passes": 1
+   }
+  },
+  {
+   "name": "L5: trial lap completes",
+   "ok": true,
+   "detail": {
+    "time": 53.74999999999807,
+    "grid": 1,
+    "dnq": false
+   }
+  },
+  {
+   "name": "L5: clean autopilot lap is still P1 (P1 time is reachable)",
+   "ok": true,
+   "detail": {
+    "time": 53.74999999999807,
+    "grid": 1,
+    "dnq": false
+   }
+  },
+  {
+   "name": "L5: race starts, checkpoint reached",
+   "ok": true,
+   "detail": {
+    "timeLeft": 26.4,
+    "msg": "CHECKPOINT"
+   }
+  },
+  {
+   "name": "L5: forced crash registers + recovers",
+   "ok": true,
+   "detail": {
+    "kind": "crystal",
+    "offset": -1.16,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   }
+  },
+  {
+   "name": "L5: autopilot finishes the race",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 8,
+    "raceTime": 160.2,
+    "crashes": 1,
+    "score": 21979,
+    "passes": 0
+   }
+  },
+  {
+   "name": "levels: no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "web touch: gas + steer",
+   "ok": true
+  },
+  {
+   "name": "web touch: buttons in view",
+   "ok": true,
+   "detail": {
+    "left": {
+     "x": 14,
+     "y": 223,
+     "w": 128,
+     "h": 103,
+     "inView": true
+    },
+    "right": {
+     "x": 154,
+     "y": 223,
+     "w": 128,
+     "h": 103,
+     "inView": true
+    },
+    "gas": {
+     "x": 594,
+     "y": 210,
+     "w": 143,
+     "h": 116,
+     "inView": true
+    },
+    "brake": {
+     "x": 477,
+     "y": 251,
+     "w": 105,
+     "h": 75,
+     "inView": true
+    }
+   }
+  },
+  {
+   "name": "playgama: Esc does not pause",
+   "ok": true
+  },
+  {
+   "name": "playgama: L1 race finishes, L2 unlocked",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 1,
+    "unlocked": 2
+   }
+  },
+  {
+   "name": "playgama: NEXT LEVEL -> L2",
+   "ok": true,
+   "detail": 2
+  },
+  {
+   "name": "playgama: credits list audio + SDK",
+   "ok": true,
+   "detail": "\n    \n      Credits\n      Checkpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n      Sound and music (recorded, third-party):\n      Music \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.Engine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.Crash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.Interface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.Tyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n      Third-party software in this build:\n      Playgama Bridge SDK (@playgama/bridge 2.5.0): © Playgama, GNU LGPL-3.0-or-later, shipped unmodified as playgama-bridge.js. Source: github.com/Playgama/bridge. License texts: LGPL-3.0.txt, GPL-3.0.txt, NOTICE.txt.\n      Full license texts ship next to the game files (see LICENSES.txt).\n      Back\n    \n  "
+  },
+  {
+   "name": "playgama: no oscillators",
+   "ok": true
+  },
+  {
+   "name": "playgama: no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "playgama: no external requests",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "crazygames: Esc does not pause",
+   "ok": true
+  },
+  {
+   "name": "crazygames: L1 race finishes, L2 unlocked",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 1,
+    "unlocked": 2
+   }
+  },
+  {
+   "name": "crazygames: NEXT LEVEL -> L2",
+   "ok": true,
+   "detail": 2
+  },
+  {
+   "name": "crazygames: credits list audio + SDK",
+   "ok": true,
+   "detail": "\n    \n      Credits\n      Checkpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n      Sound and music (recorded, third-party):\n      Music \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.Engine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.Crash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.Interface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.Tyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n      Third-party software in this build:\n      CrazyGames HTML5 SDK v3: loaded from CrazyGames at runtime under the CrazyGames developer terms (not bundled with the game).\n      Full license texts ship next to the game files (see LICENSES.txt).\n      Back\n    \n  "
+  },
+  {
+   "name": "crazygames: no oscillators",
+   "ok": true
+  },
+  {
+   "name": "crazygames: no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "playgama: desktop mouse -> no touch UI",
+   "ok": true,
+   "detail": {
+    "deviceType": "desktop",
+    "touchUiVisible": false
+   }
+  },
+  {
+   "name": "playgama: desktop type + touchscreen -> no touch UI (gated by device.type)",
+   "ok": true,
+   "detail": {
+    "deviceType": "desktop",
+    "touchUiVisible": false
+   }
+  },
+  {
+   "name": "playgama: mobile/tablet device.type -> touch UI",
+   "ok": true,
+   "detail": {
+    "desktop_mouse": {
+     "deviceType": "desktop",
+     "touchUiVisible": false
+    },
+    "desktop_with_touchscreen": {
+     "deviceType": "desktop",
+     "touchUiVisible": false
+    },
+    "iphone_landscape": {
+     "deviceType": "mobile",
+     "touchUiVisible": true
+    },
+    "forced_mobile": {
+     "deviceType": "mobile",
+     "touchUiVisible": true
+    },
+    "forced_tablet": {
+     "deviceType": "tablet",
+     "touchUiVisible": true
+    },
+    "forced_tv": {
+     "deviceType": "tv",
+     "touchUiVisible": false
+    }
+   }
+  },
+  {
+   "name": "playgama: tv device.type -> no touch UI",
+   "ok": true,
+   "detail": {
+    "deviceType": "tv",
+    "touchUiVisible": false
+   }
+  },
+  {
+   "name": "pages-preview: PREVIEW label visible on title",
+   "ok": true,
+   "detail": {
+    "badge": true,
+    "badgeText": "PREVIEW",
+    "title": "Checkpoint Speedway (PREVIEW)",
+    "platform": "web",
+    "hasNojekyll": true,
+    "boots": true,
+    "errors": [],
+    "external": []
+   }
+  },
+  {
+   "name": "pages-preview: document title is GAME_TITLE (PREVIEW)",
+   "ok": true,
+   "detail": "Checkpoint Speedway (PREVIEW)"
+  },
+  {
+   "name": "pages-preview: web platform (no SDK)",
+   "ok": true
+  },
+  {
+   "name": "pages-preview: no errors / external requests",
+   "ok": true,
+   "detail": {
+    "errors": [],
+    "external": []
+   }
+  },
+  {
+   "name": "gear: 56 Space/Shift presses -> 56 toggles @ 30Hz",
+   "ok": true,
+   "detail": {
+    "taps": 56,
+    "toggles": 56,
+    "queue": 0,
+    "flipsToOriginal": true
+   }
+  },
+  {
+   "name": "gear: 56 Space/Shift presses -> 56 toggles @ 60Hz",
+   "ok": true,
+   "detail": {
+    "taps": 56,
+    "toggles": 56,
+    "queue": 0,
+    "flipsToOriginal": true
+   }
+  },
+  {
+   "name": "gear: 56 Space/Shift presses -> 56 toggles @ 144Hz",
+   "ok": true,
+   "detail": {
+    "taps": 56,
+    "toggles": 56,
+    "queue": 0,
+    "flipsToOriginal": true
+   }
+  },
+  {
+   "name": "gear: 56 Space/Shift presses -> 56 toggles @ 240Hz",
+   "ok": true,
+   "detail": {
+    "taps": 56,
+    "toggles": 56,
+    "queue": 0,
+    "flipsToOriginal": true
+   }
+  },
+  {
+   "name": "gear: 56 Space/Shift presses -> 56 toggles @ mixed 240/30/100ms/144/60",
+   "ok": true,
+   "detail": {
+    "taps": 56,
+    "toggles": 56,
+    "queue": 0,
+    "flipsToOriginal": true
+   }
+  },
+  {
+   "name": "gear: 56 Space/Shift presses -> 56 toggles @ 4ms (0 steps) then 100ms (6 steps)",
+   "ok": true,
+   "detail": {
+    "taps": 56,
+    "toggles": 56,
+    "queue": 0,
+    "flipsToOriginal": true
+   }
+  },
+  {
+   "name": "gear: holding Space (key repeat) = one toggle",
+   "ok": true,
+   "detail": 1
+  },
+  {
+   "name": "P pauses (manual frames)",
+   "ok": true
+  },
+  {
+   "name": "holding P (key repeat) does not resume",
+   "ok": true
+  },
+  {
+   "name": "gear: press while paused is not applied on resume",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "gear: Auto mode ignores Space/Shift and leaves nothing queued",
+   "ok": true
+  },
+  {
+   "name": "gas tap shorter than a frame still accelerates the car",
+   "ok": true,
+   "detail": 26.66666666666667
+  },
+  {
+   "name": "billboards: all 29 boards audited",
+   "ok": true,
+   "detail": 29
+  },
+  {
+   "name": "billboards: measured text boxes inside the safe band",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "billboards: text ink never leaves the lit panel",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "billboards: still inside at scales 0.1x-3.5x",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "billboards: shrink or wrap actually used (longest names)",
+   "ok": true
+  },
+  {
+   "name": "billboards: every sub line fits at >= 10 px",
+   "ok": true
+  },
+  {
+   "name": "L1: trial is running clean before the wreck",
+   "ok": true
+  },
+  {
+   "name": "L1: any wreck in qualifying -> last grid slot (P8), no lap time, WRECKED screen",
+   "ok": true,
+   "detail": {
+    "res": {
+     "mode": "qualify",
+     "qualTime": null,
+     "grid": 8,
+     "dnq": false,
+     "wrecked": true,
+     "score": 152
+    },
+    "title": "WRECKED!",
+    "body": "You wrecked in the time trial, so you start from the back of the grid: P8.\nLives in the race: 5.",
+    "grid": 8,
+    "lives": 0,
+    "bestQual": null
+   }
+  },
+  {
+   "name": "L1: qualifying wreck takes no lives and saves no best qualifying time",
+   "ok": true,
+   "detail": {
+    "res": {
+     "mode": "qualify",
+     "qualTime": null,
+     "grid": 8,
+     "dnq": false,
+     "wrecked": true,
+     "score": 152
+    },
+    "title": "WRECKED!",
+    "body": "You wrecked in the time trial, so you start from the back of the grid: P8.\nLives in the race: 5.",
+    "grid": 8,
+    "lives": 0,
+    "bestQual": null
+   }
+  },
+  {
+   "name": "L1: race after a qualifying wreck starts from P8",
+   "ok": true
+  },
+  {
+   "name": "L2: trial is running clean before the wreck",
+   "ok": true
+  },
+  {
+   "name": "L2: any wreck in qualifying -> last grid slot (P8), no lap time, WRECKED screen",
+   "ok": true,
+   "detail": {
+    "res": {
+     "mode": "qualify",
+     "qualTime": null,
+     "grid": 8,
+     "dnq": false,
+     "wrecked": true,
+     "score": 152
+    },
+    "title": "WRECKED!",
+    "body": "You wrecked in the time trial, so you start from the back of the grid: P8.\nLives in the race: 4.",
+    "grid": 8,
+    "lives": 0,
+    "bestQual": null
+   }
+  },
+  {
+   "name": "L2: qualifying wreck takes no lives and saves no best qualifying time",
+   "ok": true,
+   "detail": {
+    "res": {
+     "mode": "qualify",
+     "qualTime": null,
+     "grid": 8,
+     "dnq": false,
+     "wrecked": true,
+     "score": 152
+    },
+    "title": "WRECKED!",
+    "body": "You wrecked in the time trial, so you start from the back of the grid: P8.\nLives in the race: 4.",
+    "grid": 8,
+    "lives": 0,
+    "bestQual": null
+   }
+  },
+  {
+   "name": "L3: trial is running clean before the wreck",
+   "ok": true
+  },
+  {
+   "name": "L3: any wreck in qualifying -> last grid slot (P8), no lap time, WRECKED screen",
+   "ok": true,
+   "detail": {
+    "res": {
+     "mode": "qualify",
+     "qualTime": null,
+     "grid": 8,
+     "dnq": false,
+     "wrecked": true,
+     "score": 152
+    },
+    "title": "WRECKED!",
+    "body": "You wrecked in the time trial, so you start from the back of the grid: P8.\nLives in the race: 3.",
+    "grid": 8,
+    "lives": 0,
+    "bestQual": null
+   }
+  },
+  {
+   "name": "L3: qualifying wreck takes no lives and saves no best qualifying time",
+   "ok": true,
+   "detail": {
+    "res": {
+     "mode": "qualify",
+     "qualTime": null,
+     "grid": 8,
+     "dnq": false,
+     "wrecked": true,
+     "score": 152
+    },
+    "title": "WRECKED!",
+    "body": "You wrecked in the time trial, so you start from the back of the grid: P8.\nLives in the race: 3.",
+    "grid": 8,
+    "lives": 0,
+    "bestQual": null
+   }
+  },
+  {
+   "name": "L4: trial is running clean before the wreck",
+   "ok": true
+  },
+  {
+   "name": "L4: any wreck in qualifying -> last grid slot (P8), no lap time, WRECKED screen",
+   "ok": true,
+   "detail": {
+    "res": {
+     "mode": "qualify",
+     "qualTime": null,
+     "grid": 8,
+     "dnq": false,
+     "wrecked": true,
+     "score": 152
+    },
+    "title": "WRECKED!",
+    "body": "You wrecked in the time trial, so you start from the back of the grid: P8.\nLives in the race: 3.",
+    "grid": 8,
+    "lives": 0,
+    "bestQual": null
+   }
+  },
+  {
+   "name": "L4: qualifying wreck takes no lives and saves no best qualifying time",
+   "ok": true,
+   "detail": {
+    "res": {
+     "mode": "qualify",
+     "qualTime": null,
+     "grid": 8,
+     "dnq": false,
+     "wrecked": true,
+     "score": 152
+    },
+    "title": "WRECKED!",
+    "body": "You wrecked in the time trial, so you start from the back of the grid: P8.\nLives in the race: 3.",
+    "grid": 8,
+    "lives": 0,
+    "bestQual": null
+   }
+  },
+  {
+   "name": "L5: trial is running clean before the wreck",
+   "ok": true
+  },
+  {
+   "name": "L5: any wreck in qualifying -> last grid slot (P8), no lap time, WRECKED screen",
+   "ok": true,
+   "detail": {
+    "res": {
+     "mode": "qualify",
+     "qualTime": null,
+     "grid": 8,
+     "dnq": false,
+     "wrecked": true,
+     "score": 152
+    },
+    "title": "WRECKED!",
+    "body": "You wrecked in the time trial, so you start from the back of the grid: P8.\nLives in the race: 3.",
+    "grid": 8,
+    "lives": 0,
+    "bestQual": null
+   }
+  },
+  {
+   "name": "L5: qualifying wreck takes no lives and saves no best qualifying time",
+   "ok": true,
+   "detail": {
+    "res": {
+     "mode": "qualify",
+     "qualTime": null,
+     "grid": 8,
+     "dnq": false,
+     "wrecked": true,
+     "score": 152
+    },
+    "title": "WRECKED!",
+    "body": "You wrecked in the time trial, so you start from the back of the grid: P8.\nLives in the race: 3.",
+    "grid": 8,
+    "lives": 0,
+    "bestQual": null
+   }
+  },
+  {
+   "name": "clean slow lap (reduced top speed) finishes without a wreck and is not P1",
+   "ok": true,
+   "detail": {
+    "res": {
+     "mode": "qualify",
+     "qualTime": 44.54999999999859,
+     "grid": 4,
+     "dnq": false,
+     "wrecked": false,
+     "score": 5404
+    },
+    "crashes": 0
+   }
+  },
+  {
+   "name": "clean fast lap (autopilot) is still P1 on L1",
+   "ok": true,
+   "detail": {
+    "mode": "qualify",
+    "qualTime": 38.74999999999892,
+    "grid": 1,
+    "dnq": false,
+    "wrecked": false,
+    "score": 8005
+   }
+  },
+  {
+   "name": "L1: race starts with 5 lives",
+   "ok": true,
+   "detail": {
+    "lives": 5,
+    "cfg": 5,
+    "grid": 3,
+    "level": 0,
+    "score": 0
+   }
+  },
+  {
+   "name": "L1: wreck 1 costs exactly one life (5 -> 4), race continues",
+   "ok": true,
+   "detail": {
+    "wreck": 1,
+    "before": 5,
+    "lives": 4,
+    "crashes": 1,
+    "restarts": 0,
+    "pending": false,
+    "msg": "WRECKED!"
+   }
+  },
+  {
+   "name": "L1: wreck 2 costs exactly one life (4 -> 3), race continues",
+   "ok": true,
+   "detail": {
+    "wreck": 2,
+    "before": 4,
+    "lives": 3,
+    "crashes": 2,
+    "restarts": 0,
+    "pending": false,
+    "msg": "WRECKED!"
+   }
+  },
+  {
+   "name": "L1: wreck 3 costs exactly one life (3 -> 2), race continues",
+   "ok": true,
+   "detail": {
+    "wreck": 3,
+    "before": 3,
+    "lives": 2,
+    "crashes": 3,
+    "restarts": 0,
+    "pending": false,
+    "msg": "WRECKED!"
+   }
+  },
+  {
+   "name": "L1: wreck 4 costs exactly one life (2 -> 1), race continues",
+   "ok": true,
+   "detail": {
+    "wreck": 4,
+    "before": 2,
+    "lives": 1,
+    "crashes": 4,
+    "restarts": 0,
+    "pending": false,
+    "msg": "WRECKED!"
+   }
+  },
+  {
+   "name": "L1: wreck 5 (last life) schedules a restart with OUT OF LIVES",
+   "ok": true,
+   "detail": {
+    "wreck": 5,
+    "before": 1,
+    "lives": 0,
+    "crashes": 5,
+    "restarts": 0,
+    "pending": true,
+    "msg": "OUT OF LIVES"
+   }
+  },
+  {
+   "name": "L1: out of lives restarts the same race: lives reset, same level + grid, fresh clock, countdown",
+   "ok": true,
+   "detail": {
+    "restarts": 1,
+    "lives": 5,
+    "grid": 3,
+    "level": 0,
+    "mode": "race",
+    "phase": "countdown",
+    "raceDist": -1400,
+    "timeLeft": 32,
+    "raceStart": 32,
+    "crashes": 0,
+    "score": 0,
+    "msg": "RACE RESTART",
+    "screen": "play"
+   }
+  },
+  {
+   "name": "L2: race starts with 4 lives",
+   "ok": true,
+   "detail": {
+    "lives": 4,
+    "cfg": 4,
+    "grid": 3,
+    "level": 1,
+    "score": 0
+   }
+  },
+  {
+   "name": "L2: wreck 1 costs exactly one life (4 -> 3), race continues",
+   "ok": true,
+   "detail": {
+    "wreck": 1,
+    "before": 4,
+    "lives": 3,
+    "crashes": 1,
+    "restarts": 0,
+    "pending": false,
+    "msg": "WRECKED!"
+   }
+  },
+  {
+   "name": "L2: wreck 2 costs exactly one life (3 -> 2), race continues",
+   "ok": true,
+   "detail": {
+    "wreck": 2,
+    "before": 3,
+    "lives": 2,
+    "crashes": 2,
+    "restarts": 0,
+    "pending": false,
+    "msg": "WRECKED!"
+   }
+  },
+  {
+   "name": "L2: wreck 3 costs exactly one life (2 -> 1), race continues",
+   "ok": true,
+   "detail": {
+    "wreck": 3,
+    "before": 2,
+    "lives": 1,
+    "crashes": 3,
+    "restarts": 0,
+    "pending": false,
+    "msg": "WRECKED!"
+   }
+  },
+  {
+   "name": "L2: wreck 4 (last life) schedules a restart with OUT OF LIVES",
+   "ok": true,
+   "detail": {
+    "wreck": 4,
+    "before": 1,
+    "lives": 0,
+    "crashes": 4,
+    "restarts": 0,
+    "pending": true,
+    "msg": "OUT OF LIVES"
+   }
+  },
+  {
+   "name": "L2: out of lives restarts the same race: lives reset, same level + grid, fresh clock, countdown",
+   "ok": true,
+   "detail": {
+    "restarts": 1,
+    "lives": 4,
+    "grid": 3,
+    "level": 1,
+    "mode": "race",
+    "phase": "countdown",
+    "raceDist": -1400,
+    "timeLeft": 32,
+    "raceStart": 32,
+    "crashes": 0,
+    "score": 0,
+    "msg": "RACE RESTART",
+    "screen": "play"
+   }
+  },
+  {
+   "name": "L3: race starts with 3 lives",
+   "ok": true,
+   "detail": {
+    "lives": 3,
+    "cfg": 3,
+    "grid": 3,
+    "level": 2,
+    "score": 0
+   }
+  },
+  {
+   "name": "L3: wreck 1 costs exactly one life (3 -> 2), race continues",
+   "ok": true,
+   "detail": {
+    "wreck": 1,
+    "before": 3,
+    "lives": 2,
+    "crashes": 1,
+    "restarts": 0,
+    "pending": false,
+    "msg": "WRECKED!"
+   }
+  },
+  {
+   "name": "L3: wreck 2 costs exactly one life (2 -> 1), race continues",
+   "ok": true,
+   "detail": {
+    "wreck": 2,
+    "before": 2,
+    "lives": 1,
+    "crashes": 2,
+    "restarts": 0,
+    "pending": false,
+    "msg": "WRECKED!"
+   }
+  },
+  {
+   "name": "L3: wreck 3 (last life) schedules a restart with OUT OF LIVES",
+   "ok": true,
+   "detail": {
+    "wreck": 3,
+    "before": 1,
+    "lives": 0,
+    "crashes": 3,
+    "restarts": 0,
+    "pending": true,
+    "msg": "OUT OF LIVES"
+   }
+  },
+  {
+   "name": "L3: out of lives restarts the same race: lives reset, same level + grid, fresh clock, countdown",
+   "ok": true,
+   "detail": {
+    "restarts": 1,
+    "lives": 3,
+    "grid": 3,
+    "level": 2,
+    "mode": "race",
+    "phase": "countdown",
+    "raceDist": -1400,
+    "timeLeft": 32,
+    "raceStart": 32,
+    "crashes": 0,
+    "score": 0,
+    "msg": "RACE RESTART",
+    "screen": "play"
+   }
+  },
+  {
+   "name": "L4: race starts with 3 lives",
+   "ok": true,
+   "detail": {
+    "lives": 3,
+    "cfg": 3,
+    "grid": 3,
+    "level": 3,
+    "score": 0
+   }
+  },
+  {
+   "name": "L4: wreck 1 costs exactly one life (3 -> 2), race continues",
+   "ok": true,
+   "detail": {
+    "wreck": 1,
+    "before": 3,
+    "lives": 2,
+    "crashes": 1,
+    "restarts": 0,
+    "pending": false,
+    "msg": "WRECKED!"
+   }
+  },
+  {
+   "name": "L4: wreck 2 costs exactly one life (2 -> 1), race continues",
+   "ok": true,
+   "detail": {
+    "wreck": 2,
+    "before": 2,
+    "lives": 1,
+    "crashes": 2,
+    "restarts": 0,
+    "pending": false,
+    "msg": "WRECKED!"
+   }
+  },
+  {
+   "name": "L4: wreck 3 (last life) schedules a restart with OUT OF LIVES",
+   "ok": true,
+   "detail": {
+    "wreck": 3,
+    "before": 1,
+    "lives": 0,
+    "crashes": 3,
+    "restarts": 0,
+    "pending": true,
+    "msg": "OUT OF LIVES"
+   }
+  },
+  {
+   "name": "L4: out of lives restarts the same race: lives reset, same level + grid, fresh clock, countdown",
+   "ok": true,
+   "detail": {
+    "restarts": 1,
+    "lives": 3,
+    "grid": 3,
+    "level": 3,
+    "mode": "race",
+    "phase": "countdown",
+    "raceDist": -1400,
+    "timeLeft": 28,
+    "raceStart": 28,
+    "crashes": 0,
+    "score": 0,
+    "msg": "RACE RESTART",
+    "screen": "play"
+   }
+  },
+  {
+   "name": "L5: race starts with 3 lives",
+   "ok": true,
+   "detail": {
+    "lives": 3,
+    "cfg": 3,
+    "grid": 3,
+    "level": 4,
+    "score": 0
+   }
+  },
+  {
+   "name": "L5: wreck 1 costs exactly one life (3 -> 2), race continues",
+   "ok": true,
+   "detail": {
+    "wreck": 1,
+    "before": 3,
+    "lives": 2,
+    "crashes": 1,
+    "restarts": 0,
+    "pending": false,
+    "msg": "WRECKED!"
+   }
+  },
+  {
+   "name": "L5: wreck 2 costs exactly one life (2 -> 1), race continues",
+   "ok": true,
+   "detail": {
+    "wreck": 2,
+    "before": 2,
+    "lives": 1,
+    "crashes": 2,
+    "restarts": 0,
+    "pending": false,
+    "msg": "WRECKED!"
+   }
+  },
+  {
+   "name": "L5: wreck 3 (last life) schedules a restart with OUT OF LIVES",
+   "ok": true,
+   "detail": {
+    "wreck": 3,
+    "before": 1,
+    "lives": 0,
+    "crashes": 3,
+    "restarts": 0,
+    "pending": true,
+    "msg": "OUT OF LIVES"
+   }
+  },
+  {
+   "name": "L5: out of lives restarts the same race: lives reset, same level + grid, fresh clock, countdown",
+   "ok": true,
+   "detail": {
+    "restarts": 1,
+    "lives": 3,
+    "grid": 3,
+    "level": 4,
+    "mode": "race",
+    "phase": "countdown",
+    "raceDist": -1400,
+    "timeLeft": 28,
+    "raceStart": 28,
+    "crashes": 0,
+    "score": 0,
+    "msg": "RACE RESTART",
+    "screen": "play"
+   }
+  },
+  {
+   "name": "race: clean autopilot finish keeps all lives and never restarts",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "restarts": 0,
+    "lives": 5
+   }
+  },
+  {
+   "name": "v0.2.2 section: no page errors / external requests",
+   "ok": true,
+   "detail": {
+    "errors": [],
+    "external": []
+   }
+  },
+  {
+   "name": "fullscreen: nothing requested before any gesture",
+   "ok": true,
+   "detail": {
+    "req": [],
+    "lock": [],
+    "btnHidden": [
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "name": "fullscreen: toggle button visible on web (API available)",
+   "ok": true,
+   "detail": {
+    "req": [],
+    "lock": [],
+    "btnHidden": [
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "name": "fullscreen: first tap requests fullscreen once with navigationUI hide, then locks landscape once",
+   "ok": true,
+   "detail": {
+    "req": [
+     "{\"navigationUI\":\"hide\"}"
+    ],
+    "lock": [
+     "landscape"
+    ],
+    "btnHidden": [
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "name": "fullscreen: later taps (Play, pause) do not request again",
+   "ok": true,
+   "detail": {
+    "req": [
+     "{\"navigationUI\":\"hide\"}"
+    ],
+    "lock": [
+     "landscape"
+    ],
+    "btnHidden": [
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "name": "fullscreen: toggle button requests fullscreen on demand",
+   "ok": true,
+   "detail": {
+    "req": [
+     "{\"navigationUI\":\"hide\"}",
+     "{\"navigationUI\":\"hide\"}"
+    ],
+    "lock": [
+     "landscape",
+     "landscape"
+    ],
+    "btnHidden": [
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "name": "fullscreen: no page errors (touch)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "fullscreen: desktop mouse click does not auto-enter fullscreen (button only)",
+   "ok": true,
+   "detail": {
+    "req": [],
+    "lock": [],
+    "btnHidden": [
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "name": "fullscreen: skipped inside an iframe (no request, no lock, toggle hidden)",
+   "ok": true,
+   "detail": {
+    "req": 0,
+    "lock": 0,
+    "btnHidden": [
+     true,
+     true
+    ],
+    "framed": true
+   }
+  },
+  {
+   "name": "fullscreen: iframe case has no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "fullscreen: crazygames build skips auto fullscreen and orientation lock",
+   "ok": true,
+   "detail": {
+    "req": [],
+    "lock": [],
+    "btnHidden": [
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "name": "fullscreen: crazygames no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "fullscreen: playgama build skips auto fullscreen and orientation lock",
+   "ok": true,
+   "detail": {
+    "req": [],
+    "lock": [],
+    "btnHidden": [
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "name": "fullscreen: playgama no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "fullscreen: missing API -> no error, game starts, toggle hidden",
+   "ok": true,
+   "detail": {
+    "errors": [],
+    "s": {
+     "req": [],
+     "lock": [],
+     "btnHidden": [
+      true,
+      true
+     ]
+    }
+   }
+  },
+  {
+   "name": "manifest: display fullscreen, orientation landscape, named GAME_TITLE, 192 and 512 icons",
+   "ok": true,
+   "detail": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png",
+     "purpose": "any"
+    },
+    {
+     "src": "icon-512.png",
+     "sizes": "512x512",
+     "type": "image/png",
+     "purpose": "any"
+    }
+   ]
+  },
+  {
+   "name": "web index links apple-touch-icon",
+   "ok": true
+  },
+  {
+   "name": "CC-006: bottom pads use safe-area-inset-bottom (via --safe-bottom)",
+   "ok": true
+  },
+  {
+   "name": "web index links the manifest + viewport-fit=cover, no zoom lock",
+   "ok": true
+  },
+  {
+   "name": "web index uses 100dvh and safe-area insets",
+   "ok": true
+  },
+  {
+   "name": "portal builds do not ship the manifest",
+   "ok": true
+  },
+  {
+   "name": "single-file preview inlines the manifest (data: URL, fullscreen + landscape + icons)",
+   "ok": true,
+   "detail": [
+    "192x192",
+    "512x512"
+   ]
+  },
+  {
+   "name": "CC-007: single-file preview inlines favicon and apple-touch-icon as data URIs (no icon-*.png file href)",
+   "ok": true,
+   "detail": {
+    "favPrefix": "data:image/png;base64,iVBORw0KGg",
+    "applePrefix": "data:image/png;base64,iVBORw0KGg",
+    "favLen": 48602,
+    "appleLen": 48602
+   }
+  },
+  {
+   "name": "web and pages-preview still link packaged icon-192.png (files present)",
+   "ok": true
+  },
+  {
+   "name": "portal builds ship neither icon files nor icon links",
+   "ok": true
+  },
+  {
+   "name": "CC-004 851x393: touch pads visible in play",
+   "ok": true,
+   "detail": {
+    "gas": {
+     "x": 687,
+     "y": 243.390625,
+     "width": 150,
+     "height": 133.609375
+    },
+    "brake": {
+     "x": 565,
+     "y": 290.546875,
+     "width": 110,
+     "height": 86.453125
+    },
+    "left": {
+     "x": 14,
+     "y": 259.109375,
+     "width": 130,
+     "height": 117.890625
+    },
+    "right": {
+     "x": 156,
+     "y": 259.109375,
+     "width": 130,
+     "height": 117.890625
+    }
+   }
+  },
+  {
+   "name": "CC-004 851x393: results buttons sit above the pad band",
+   "ok": true,
+   "detail": {
+    "band": {
+     "y": 243.38,
+     "h": 149.62
+    },
+    "overlap": [],
+    "btns": [
+     {
+      "id": "nextBtn",
+      "x": 208.140625,
+      "y": 203.015625,
+      "w": 130.84375,
+      "h": 28.375,
+      "bottom": 231.390625,
+      "right": 338.984375,
+      "text": "NEXT LEVEL ▶"
+     },
+     {
+      "id": "againBtn",
+      "x": 348.984375,
+      "y": 203.015625,
+      "w": 120.328125,
+      "h": 28.375,
+      "bottom": 231.390625,
+      "right": 469.3125,
+      "text": "RACE AGAIN"
+     },
+     {
+      "id": "levelsBtn",
+      "x": 479.3125,
+      "y": 203.015625,
+      "w": 80.53125,
+      "h": 28.375,
+      "bottom": 231.390625,
+      "right": 559.84375,
+      "text": "LEVELS"
+     },
+     {
+      "id": "menuBtn",
+      "x": 569.84375,
+      "y": 203.015625,
+      "w": 73,
+      "h": 28.375,
+      "bottom": 231.390625,
+      "right": 642.84375,
+      "text": "MENU"
+     }
+    ]
+   }
+  },
+  {
+   "name": "CC-004 851x393: qual RACE button sits above the pad band",
+   "ok": true,
+   "detail": {
+    "overlap": [],
+    "btns": [
+     {
+      "id": "raceBtn",
+      "x": 390.03125,
+      "y": 203.015625,
+      "w": 70.921875,
+      "h": 28.375,
+      "bottom": 231.390625,
+      "right": 460.953125,
+      "text": "RACE!"
+     }
+    ]
+   }
+  },
+  {
+   "name": "CC-004 851x393: held GAS release when results appear does not click a button",
+   "ok": true,
+   "detail": {
+    "screen": "results",
+    "lockedNow": true
+   }
+  },
+  {
+   "name": "CC-004 851x393: held GAS release after the time lock still does not click (started before)",
+   "ok": true,
+   "detail": {
+    "screen": "results",
+    "lockExpired": false
+   }
+  },
+  {
+   "name": "CC-004 851x393: fresh taps 0-800ms (pads and buttons) do not activate",
+   "ok": true,
+   "detail": {
+    "n": 15,
+    "bad": []
+   }
+  },
+  {
+   "name": "CC-004 851x393: a fresh tap after the lock activates the button",
+   "ok": true,
+   "detail": "play"
+  },
+  {
+   "name": "CC-004 851x393: no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "CC-004 740x360: touch pads visible in play",
+   "ok": true,
+   "detail": {
+    "gas": {
+     "x": 585.40625,
+     "y": 221.609375,
+     "width": 140.59375,
+     "height": 122.390625
+    },
+    "brake": {
+     "x": 469.8125,
+     "y": 264.8125,
+     "width": 103.59375,
+     "height": 79.1875
+    },
+    "left": {
+     "x": 14,
+     "y": 236,
+     "width": 125.796875,
+     "height": 108
+    },
+    "right": {
+     "x": 151.796875,
+     "y": 236,
+     "width": 125.796875,
+     "height": 108
+    }
+   }
+  },
+  {
+   "name": "CC-004 740x360: results buttons sit above the pad band",
+   "ok": true,
+   "detail": {
+    "band": {
+     "y": 221.6,
+     "h": 138.4
+    },
+    "overlap": [],
+    "btns": [
+     {
+      "id": "nextBtn",
+      "x": 152.640625,
+      "y": 181.234375,
+      "w": 130.84375,
+      "h": 28.375,
+      "bottom": 209.609375,
+      "right": 283.484375,
+      "text": "NEXT LEVEL ▶"
+     },
+     {
+      "id": "againBtn",
+      "x": 293.484375,
+      "y": 181.234375,
+      "w": 120.328125,
+      "h": 28.375,
+      "bottom": 209.609375,
+      "right": 413.8125,
+      "text": "RACE AGAIN"
+     },
+     {
+      "id": "levelsBtn",
+      "x": 423.8125,
+      "y": 181.234375,
+      "w": 80.53125,
+      "h": 28.375,
+      "bottom": 209.609375,
+      "right": 504.34375,
+      "text": "LEVELS"
+     },
+     {
+      "id": "menuBtn",
+      "x": 514.34375,
+      "y": 181.234375,
+      "w": 73,
+      "h": 28.375,
+      "bottom": 209.609375,
+      "right": 587.34375,
+      "text": "MENU"
+     }
+    ]
+   }
+  },
+  {
+   "name": "CC-004 740x360: qual RACE button sits above the pad band",
+   "ok": true,
+   "detail": {
+    "overlap": [],
+    "btns": [
+     {
+      "id": "raceBtn",
+      "x": 334.53125,
+      "y": 181.234375,
+      "w": 70.921875,
+      "h": 28.375,
+      "bottom": 209.609375,
+      "right": 405.453125,
+      "text": "RACE!"
+     }
+    ]
+   }
+  },
+  {
+   "name": "CC-004 740x360: held GAS release when results appear does not click a button",
+   "ok": true,
+   "detail": {
+    "screen": "results",
+    "lockedNow": true
+   }
+  },
+  {
+   "name": "CC-004 740x360: held GAS release after the time lock still does not click (started before)",
+   "ok": true,
+   "detail": {
+    "screen": "results",
+    "lockExpired": false
+   }
+  },
+  {
+   "name": "CC-004 740x360: fresh taps 0-800ms (pads and buttons) do not activate",
+   "ok": true,
+   "detail": {
+    "n": 15,
+    "bad": []
+   }
+  },
+  {
+   "name": "CC-004 740x360: a fresh tap after the lock activates the button",
+   "ok": true,
+   "detail": "play"
+  },
+  {
+   "name": "CC-004 740x360: no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "CC-004 915x412: touch pads visible in play",
+   "ok": true,
+   "detail": {
+    "gas": {
+     "x": 751,
+     "y": 255.921875,
+     "width": 150,
+     "height": 140.078125
+    },
+    "brake": {
+     "x": 629,
+     "y": 305.375,
+     "width": 110,
+     "height": 90.625
+    },
+    "left": {
+     "x": 14,
+     "y": 272.40625,
+     "width": 130,
+     "height": 123.59375
+    },
+    "right": {
+     "x": 156,
+     "y": 272.40625,
+     "width": 130,
+     "height": 123.59375
+    }
+   }
+  },
+  {
+   "name": "CC-004 915x412: results buttons sit above the pad band",
+   "ok": true,
+   "detail": {
+    "band": {
+     "y": 255.92,
+     "h": 156.08
+    },
+    "overlap": [],
+    "btns": [
+     {
+      "id": "nextBtn",
+      "x": 237.6875,
+      "y": 215.390625,
+      "w": 132.3125,
+      "h": 28.53125,
+      "bottom": 243.921875,
+      "right": 370,
+      "text": "NEXT LEVEL ▶"
+     },
+     {
+      "id": "againBtn",
+      "x": 380,
+      "y": 215.390625,
+      "w": 121.8125,
+      "h": 28.53125,
+      "bottom": 243.921875,
+      "right": 501.8125,
+      "text": "RACE AGAIN"
+     },
+     {
+      "id": "levelsBtn",
+      "x": 511.8125,
+      "y": 215.390625,
+      "w": 81.546875,
+      "h": 28.53125,
+      "bottom": 243.921875,
+      "right": 593.359375,
+      "text": "LEVELS"
+     },
+     {
+      "id": "menuBtn",
+      "x": 603.359375,
+      "y": 215.390625,
+      "w": 73.9375,
+      "h": 28.53125,
+      "bottom": 243.921875,
+      "right": 677.296875,
+      "text": "MENU"
+     }
+    ]
+   }
+  },
+  {
+   "name": "CC-004 915x412: qual RACE button sits above the pad band",
+   "ok": true,
+   "detail": {
+    "overlap": [],
+    "btns": [
+     {
+      "id": "raceBtn",
+      "x": 421.578125,
+      "y": 215.390625,
+      "w": 71.828125,
+      "h": 28.53125,
+      "bottom": 243.921875,
+      "right": 493.40625,
+      "text": "RACE!"
+     }
+    ]
+   }
+  },
+  {
+   "name": "CC-004 915x412: held GAS release when results appear does not click a button",
+   "ok": true,
+   "detail": {
+    "screen": "results",
+    "lockedNow": true
+   }
+  },
+  {
+   "name": "CC-004 915x412: held GAS release after the time lock still does not click (started before)",
+   "ok": true,
+   "detail": {
+    "screen": "results",
+    "lockExpired": false
+   }
+  },
+  {
+   "name": "CC-004 915x412: fresh taps 0-800ms (pads and buttons) do not activate",
+   "ok": true,
+   "detail": {
+    "n": 15,
+    "bad": []
+   }
+  },
+  {
+   "name": "CC-004 915x412: a fresh tap after the lock activates the button",
+   "ok": true,
+   "detail": "play"
+  },
+  {
+   "name": "CC-004 915x412: no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "CC-005: press during wreck stays queued (no toggle mid-crash)",
+   "ok": true,
+   "detail": {
+    "mid": {
+     "crash": 1,
+     "gear": "LO"
+    },
+    "queued": {
+     "crash": 1,
+     "gear": "LO",
+     "q": 1,
+     "toggles": 0
+    },
+    "after": {
+     "crash": 0,
+     "gear": "HI",
+     "q": 0,
+     "toggles": 1
+    }
+   }
+  },
+  {
+   "name": "CC-005: queued press applies after recover (LO -> HI)",
+   "ok": true,
+   "detail": {
+    "mid": {
+     "crash": 1,
+     "gear": "LO"
+    },
+    "queued": {
+     "crash": 1,
+     "gear": "LO",
+     "q": 1,
+     "toggles": 0
+    },
+    "after": {
+     "crash": 0,
+     "gear": "HI",
+     "q": 0,
+     "toggles": 1
+    }
+   }
+  },
+  {
+   "name": "CC-005: no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "CC-006: with 21px bottom inset every pad stays out of the unsafe area",
+   "ok": true,
+   "detail": {
+    "left": {
+     "x": 14,
+     "y": 238.109375,
+     "width": 130,
+     "height": 117.890625
+    },
+    "right": {
+     "x": 156,
+     "y": 238.109375,
+     "width": 130,
+     "height": 117.890625
+    },
+    "gas": {
+     "x": 687,
+     "y": 222.390625,
+     "width": 150,
+     "height": 133.609375
+    },
+    "brake": {
+     "x": 565,
+     "y": 269.546875,
+     "width": 110,
+     "height": 86.453125
+    }
+   }
+  },
+  {
+   "name": "CC-006: no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "firefox: level 3 loads and drives",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "webkit: level 3 loads and drives",
+   "ok": true,
+   "detail": []
+  }
+ ],
+ "summary": {
+  "total": 205,
+  "passed": 205,
+  "failed": []
+ }
+}

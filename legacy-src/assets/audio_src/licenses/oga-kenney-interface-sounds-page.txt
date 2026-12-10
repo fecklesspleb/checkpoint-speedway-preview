@@ -1,0 +1,6 @@
+Snapshot of the OpenGameArt.org page, retrieved 2026-12-01 (America/New_York) by Pixel.
+URL: https://opengameart.org/content/interface-sounds
+Title: Interface Sounds | OpenGameArt.org
+Author: Kenney
+License shown on page: CC0
+Description: This package includes interface sounds like button clicks, snaps, minimize, maximize, confirmation sounds and more. Files: 100× separate OGG files Normalized volume Let me know if you have any questions or requests! --- Like to support the creation of free game assets? Consider a donation:

@@ -1,0 +1,58 @@
+Checkpoint Speedway - licenses and credits
+=======================================
+
+Game code and some graphics: original works made for Checkpoint Speedway by
+fecklesspleb (2026). Cars, billboards, HUD and some props are drawn in code
+at startup. Sky photos, road/ground textures and roadside plant sprites are
+third-party CC0 works (listed below). Text uses the device's system font.
+
+Sound and music are RECORDED third-party files (no runtime synthesis), all
+CC0 1.0. The files were trimmed, level-matched, loop-smoothed and encoded to
+OGG + MP3 (tools/prep_audio.py). Licence texts and page snapshots are in the
+source repository (assets/audio_src/licenses/).
+
+  Menu music (music_menu): "Pure Raceway" by MintoDog, OpenGameArt.org - CC0 1.0
+  Race music (music_race): "Neon sign Circuit [Remake]" by MintoDog,
+      OpenGameArt.org - CC0 1.0. Played during time trials and races.
+
+Art (CC0 1.0, sources in assets/art_src/):
+
+  Sky photos from Poly Haven (polyhaven.com), CC0 1.0, cropped to sky-only
+      strips: belfast_sunset_puresky (L1), qwantani_night_puresky (L2),
+      evening_road_01_puresky (L3), snow_field_puresky (L4),
+      the_sky_is_on_fire (L5, tight crop), autumn_field_puresky (L6).
+  Road and ground textures from ambientCG (ambientCG.com), CC0 1.0:
+      Asphalt025B, Grass001, Ground033, Ground054, Snow006, Rock020, Bark014.
+  2D Trees by Josh Maines (joshmaines.com), via OpenGameArt.org (uploaded by
+      Syrsly): CC0 1.0. Used for roadside trees and bushes; recolored per level.
+
+  Engine loop (engine): "racing car engine sound loops" by domasx2,
+      OpenGameArt.org - CC0 1.0. The off-road rumble (gravel) is made from the
+      same recording (low-pass + amplitude modulation).
+  Crash (crash): "Crash Collision" by qubodup, OpenGameArt.org - CC0 1.0
+  Click, countdown beep, GO, checkpoint (Interface Sounds), finish and
+  time-up jingles (Music Jingles, Steel), bump (RPG Audio): Kenney,
+  kenney.nl - CC0 1.0
+  Tyre squeal (skid): "Screeching Tires #1" by Dorian CLAIR,
+      https://bigsoundbank.com/screeching-tires-1-s2368.html
+      Licensed CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+      (page also links https://bigsoundbank.com/licenses.html).
+      Changes: sustained body extracted, mildly level-flattened, resampled to
+      44.1 kHz, peak-normalised, loop point smoothed.
+
+All car, team, track, town and sponsor names (e.g. "Bolt Cola", "Sunset Inn",
+"Glimmer Bay", "Rustwind Mesa", "Whitepine Pass", "Cinder Crown", "Neon Noodles")
+are fictional.
+
+Third-party software (only in some builds):
+
+* Playgama build only: Playgama Bridge SDK, @playgama/bridge 2.5.0,
+  (c) Playgama, GNU LGPL-3.0-or-later. Shipped unmodified as
+  playgama-bridge.js; see NOTICE.txt, LGPL-3.0.txt and GPL-3.0.txt.
+  Source: https://github.com/Playgama/bridge
+
+* CrazyGames build only: the CrazyGames HTML5 SDK v3 is loaded at runtime
+  from CrazyGames' servers under the CrazyGames developer terms. It is not
+  included in the archive.
+
+* Web build: no third-party software.

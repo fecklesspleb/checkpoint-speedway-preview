@@ -1,0 +1,12 @@
+This archive / game includes the Playgama Bridge SDK as a separate file
+(playgama-bridge.js), copied unmodified from @playgama/bridge@2.5.0.
+
+Playgama Bridge is Copyright (c) Playgama and is licensed under the
+GNU Lesser General Public License v3.0 or later.
+
+Copies of the GNU LGPL-3.0 and the GNU GPL-3.0 are included alongside this
+notice (LGPL-3.0.txt, GPL-3.0.txt). The Bridge source is available at
+https://github.com/Playgama/bridge.
+
+Because the SDK is shipped as a standalone script (not bundled into game.js),
+it can be replaced with a compatible modified version of the same library.

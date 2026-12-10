@@ -1,0 +1,22 @@
+Snapshot of the BigSoundBank licenses page, retrieved 2026-12-01 (America/New_York) by Pixel.
+URL: https://bigsoundbank.com/licenses.html
+Title: Royalty-Free Sound License (CC0-like)
+
+Key statements taken from the page text (scripts and chrome stripped):
+
+You are allowed to:
+- Share, copy, distribute and communicate the material by all means and in all formats.
+- Adapt, remix, transform and create from material.
+- Use, including for commercial purposes.
+- Without any restrictions.
+- Without asking permission.
+
+This is:
+- Creative Commons CC0 1.0 Universal
+- WTFPL license
+- Public Domain Dedication.
+
+Attribution is not required (the sound page FAQ says so explicitly). A donation or a credits link to https://BigSoundBank.com is appreciated but not mandatory.
+
+Visible-text excerpt (truncated) follows for provenance:
+You are allowed to: Share, copy, distribute and communicate the material by all means and in all formats. Adapt, remix, transform and create from material. Use, including for commercial purposes. Without any restrictions. Without asking permission. This is: Creative Commons CC0 1.0 Universal WTFPL license , which some summarize: Do what you want, I have NOTHING TO DO. Public Domain Dedication. Other personalized contract on request ( joseph.sardin@gmail.com ). 

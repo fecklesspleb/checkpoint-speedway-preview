@@ -1,0 +1,6 @@
+# Evidence snapshot: https://kenney.nl/assets/rpg-audio
+# Captured 2026-12-01 from the official Kenney.nl pack page.
+Title: RPG Audio · Kenney
+License link present: https://creativecommons.org/publicdomain/zero/1.0/
+Page marks the pack as CC0 License.
+og:description: Download this package (50 assets) for free, CC0 licensed!

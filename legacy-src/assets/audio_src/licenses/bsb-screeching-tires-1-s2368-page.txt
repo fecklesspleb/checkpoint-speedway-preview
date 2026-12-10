@@ -1,0 +1,13 @@
+Snapshot of the BigSoundBank sound page, retrieved 2026-12-01 (America/New_York) by Pixel.
+URL: https://bigsoundbank.com/screeching-tires-1-s2368.html
+(short URL: https://bigsoundbank.com/s2368.html)
+Title (page): Screeching Tires #1 — Free Download WAV & MP3 | BigSoundBank
+Description on page: "Squealing of 4 car tires."
+Author shown in Technical details: Dorian CLAIR (link: https://dorianclair.wixsite.com/sondier)
+License shown on page: "CC0 (public domain): Free and royalty-free" with a link to https://bigsoundbank.com/licenses.html
+FAQ on the same page: "I intentionally release it under the CC0 license (public-domain equivalent)."
+"What exactly is the license? These sounds are released under a public-domain equivalent license (CC0 / WTFPL / public domain)."
+Technical details on page: Length 00:03 (actual file is 2.152 s); UCS Category Vehicles / Skid (VEHSkid); Type: Alone sound; Channels: Monophonic; Conditions: Outdoor; Realism: Realistic; Sampling Rate: 48,000 Hz; Bit Depth: 24 bits; Sound number: 2,368.
+Official source file used: https://bigsoundbank.com/UPLOAD/bwf-en/2368.wav (24-bit PCM WAV / BWF, 313138 bytes, SHA-256 25758acdbf01343e6d0cbea4a386e9b85f950fb35d177061c91338d4da45381d).
+A lossless FLAC of the same recording is also published at https://bigsoundbank.com/UPLOAD/flac/2368.flac (SHA-256 b1eeeb80f18aa6722a7316d9f95ced2b179a0e53fb89177584f93db46e83efa6).
+The site footer names Joseph SARDIN as the library creator; JSON-LD on the page also lists author as Joseph Sardin. The visible Technical details field, which this log treats as the work's author, is Dorian CLAIR.

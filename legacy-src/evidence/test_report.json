@@ -1,0 +1,193 @@
+{
+ "chromium_web": {
+  "loadMs": 209,
+  "reachedGameplay": true,
+  "accel": {
+   "kmhAfter2s": 177,
+   "gear": "HI",
+   "steerLeftDx": -0.684,
+   "steerRightDx": 1.097,
+   "kmhAfterBrake": 58
+  },
+  "accelOk": true,
+  "pauseOk": true,
+  "fpsChromiumHeadless1280x720": 59.5,
+  "trial": {
+   "mode": "qualify",
+   "qualTime": 40.133333333332175,
+   "grid": 1,
+   "dnq": false,
+   "score": 8604
+  },
+  "firstCheckpoint": {
+   "timeLeft": 32.6,
+   "msg": "CHECKPOINT",
+   "pos": 1
+  },
+  "roadsideCrash": {
+   "kind": "palm",
+   "offset": -2.127373066917062,
+   "before": 0,
+   "crashedNow": 1
+  },
+  "recovered": {
+   "crash": 0,
+   "x": -0.18,
+   "invuln": true
+  },
+  "carCrash": {
+   "before": 1,
+   "after": 2
+  },
+  "bumpLowSpeed": {
+   "bumps": 1,
+   "crashes": 0
+  },
+  "race": {
+   "mode": "race",
+   "finished": true,
+   "pos": 1,
+   "laps": 3,
+   "lapTimes": [
+    48.94999999999834,
+    38.399999999997824,
+    36.91666666666457
+   ],
+   "bestLap": 36.91666666666457,
+   "raceTime": 124.2666666666609,
+   "score": 40877,
+   "passes": 15,
+   "distance": 3.090435201398326,
+   "crashes": 2,
+   "grid": 8
+  },
+  "audio": {
+   "loadState": "ready",
+   "loadFormat": "ogg",
+   "loadReason": null,
+   "ctxState": "running",
+   "buffers": 12,
+   "loops": []
+  },
+  "savePersist": {
+   "before": {
+    "bestLap": 36.91666666666457,
+    "hi": 40877
+   },
+   "after": {
+    "bestLap": 36.91666666666457,
+    "hi": 40877
+   },
+   "ok": true
+  },
+  "errors": [],
+  "warnings": [
+   "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio",
+   "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio"
+  ],
+  "external": []
+ },
+ "chromium_mobile": {
+  "device": "Chromium emulating iPhone 13 landscape",
+  "touchVisible": true,
+  "buttons": {
+   "left": {
+    "x": 14,
+    "y": 223,
+    "w": 128,
+    "h": 103,
+    "inView": true
+   },
+   "right": {
+    "x": 154,
+    "y": 223,
+    "w": 128,
+    "h": 103,
+    "inView": true
+   },
+   "gas": {
+    "x": 594,
+    "y": 210,
+    "w": 143,
+    "h": 116,
+    "inView": true
+   },
+   "brake": {
+    "x": 477,
+    "y": 251,
+    "w": 105,
+    "h": 75,
+    "inView": true
+   }
+  },
+  "touchGasKmh": 165,
+  "touchSteerRightDx": 0.761,
+  "touchOk": true,
+  "errors": [],
+  "external": [],
+  "portraitRotateHint": true
+ },
+ "playgama": {
+  "platform": "playgama",
+  "bridge": {
+   "ok": true,
+   "platform": "mock",
+   "version": "2.5.0"
+  },
+  "trialDone": true,
+  "credits": "Playgama Bridge SDK (@playgama/bridge 2.5.0): © Playgama, GNU LGPL-3.0-or-later, shipped unmodified as playgama-bridge.js. Source: github.com/Playgama/bridge. License texts: LGPL-3.0.txt, GPL-3.0.txt, NOTICE.txt.",
+  "errors": [],
+  "warnings": [
+   "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio"
+  ],
+  "external": []
+ },
+ "crazygames": {
+  "platform": "crazygames",
+  "cg": {
+   "sdk": true,
+   "env": "local"
+  },
+  "trialDone": true,
+  "credits": "CrazyGames HTML5 SDK v3: loaded from CrazyGames at runtime under the CrazyGames developer terms (not bundled with the game).",
+  "errors": [],
+  "warnings": [],
+  "external": [
+   "https://sdk.crazygames.com/crazygames-sdk-v3.js"
+  ]
+ },
+ "firefox": {
+  "drove": true,
+  "kmh": 178,
+  "fps": 59.9,
+  "audio": {
+   "loadState": "ready",
+   "loadFormat": "ogg",
+   "loadReason": null,
+   "ctxState": "running",
+   "buffers": 12,
+   "loops": [
+    "engine",
+    "skid",
+    "gravel"
+   ]
+  },
+  "errors": [],
+  "external": []
+ },
+ "webkit": {
+  "drove": true,
+  "kmh": 178,
+  "fps": 61,
+  "audio": {
+   "loadState": "silent",
+   "loadFormat": null,
+   "loadReason": "context-not-running",
+   "ctxState": "interrupted",
+   "buffers": 0,
+   "loops": []
+  },
+  "errors": [],
+  "external": []
+ }
+}

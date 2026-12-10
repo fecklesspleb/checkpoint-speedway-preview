@@ -1,0 +1,6 @@
+Snapshot of the OpenGameArt.org page, retrieved 2026-12-01 (America/New_York) by Pixel.
+URL: https://opengameart.org/content/pure-raceway
+Title: Pure Raceway | OpenGameArt.org
+Author: MintoDog
+License shown on page: CC0
+Description: Music for racing game. Assuming the first course. "Climax" is final lap music. This music is loopable. File formats are mp3 and ogg.

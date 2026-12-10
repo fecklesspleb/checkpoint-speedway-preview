@@ -1,0 +1,173 @@
+// Level definitions. Every track, name and sponsor is fictional.
+// layout pieces: [enter, hold, leave, curve, hill]  (segments; curve strength; hill height in segment lengths)
+const S = 25, M = 50, G = 100; // short / medium / long
+const E = 2, N = 4, H = 6, X = 7.5; // curve: easy / medium / hard / extreme
+const lo = 20, md = 40, hi = 60, ex = 90; // hills
+
+export const LEVELS = [
+  {
+    id: 1, name: 'Sunset Coast', blurb: 'Palm-lined coast road. Gentle curves, wide margins.', stars: 1,
+    layout: [
+      [M, M, M, 0, 0], [S, M, S, E, lo], [M, M, M, 0, -lo], [S, S, S, -N, 0], [S, S, S, 0, md], [M, M, M, N, -lo],
+      [S, M, S, -E, 0], [G, M, M, 0, hi], [S, S, S, H, -md], [S, S, S, 0, 0], [S, M, S, -N, -lo], [M, S, S, -E, lo],
+      [S, S, S, E, 0], [M, G, M, 0, -md], [S, M, S, N, lo], [S, S, S, -H, 0], [S, M, S, E, -lo],
+    ],
+    scenery: {
+      seed: 1, trees: ['palm'], treeP: 0.28, bush: 'bush', bushP: 0.08, rock: 'rock', rockP: 0.04,
+      boards: ['bb_cola', 'bb_motel', 'bb_tacos', 'bb_faster', 'bb_title', 'bb_surf', 'bb_radio', 'bb_donut'],
+      boardEvery: 120, boardOff: 1.75, lampEvery: 0,
+      rows: [{ from: 810, to: 1040, step: 4, kind: 'palm', off: 1.3 }],
+      hazards: null,
+    },
+    pal: {
+      fog: '#e07a8a', horizon: '#ffc46b', skyId: 1, ground: 'grass',
+      light: { road: '#5e5a66', grass: '#2f8f4a', rumble: '#f4f4f4', lane: '#f4f4f4' },
+      dark: { road: '#56525e', grass: '#287c40', rumble: '#e8323a', lane: null },
+      sky: [[0, '#141a4a'], [0.45, '#6a2c7a'], [0.75, '#f76b8a'], [1, '#ffc46b']],
+      stars: 120, clouds: 'rgba(255,170,190,.35)',
+      sun: { x: 0.5, y: 0.78, r: 150, c0: '#fff2a8', c1: '#ff6a3a', stripes: true },
+      ridge1: { style: 'mountains', color: '#4a2a6a' },
+      ridge2: { style: 'hills', color: '#2a1a44', city: true, windows: 'rgba(255,214,120,.8)', bld: '#22163a' },
+    },
+    cfg: { raceStartTime: 34, cpExtend: 17 }, // L1 eased v0.2.7; AI / qual / 5 lives stay at CFG defaults
+  },
+  {
+    id: 2, name: 'Glimmer Bay', blurb: 'Night run through a neon harbor town. Tighter clock, pushier rivals.', stars: 2,
+    layout: [
+      [M, M, M, 0, 0], [S, M, S, N, 0], [S, S, S, -N, lo], [M, M, M, 0, -lo], [S, S, S, H, 0], [S, M, S, -E, md],
+      [M, G, M, 0, 0], [S, S, S, -H, -md], [S, S, S, N, 0], [S, M, S, -N, lo], [M, S, S, E, -lo], [S, S, S, -H, 0],
+      [S, S, S, H, md], [M, M, M, 0, -md], [S, M, S, -N, 0], [S, S, S, N, lo], [S, M, S, -E, -lo],
+    ],
+    scenery: {
+      seed: 2, trees: ['palm', 'building'], treeP: 0.2, bush: 'bush', bushP: 0.04, rock: 'bollard', rockP: 0.05,
+      treeOff: [1.5, 1.8],
+      boards: ['bb_noodle', 'bb_ferry', 'bb_lotto', 'bb_harbor', 'bb_neon', 'bb_arcade'],
+      boardEvery: 66, boardOff: 1.5, lampEvery: 18, lampOff: 1.22,
+      rows: [{ from: 700, to: 880, step: 6, kind: 'building', off: 2.2 }],
+      hazards: { kinds: ['cone', 'barrel', 'bollard'], p: 0.05, off: [1.12, 0.25] },
+    },
+    pal: {
+      fog: '#4a2268', horizon: '#4a2268', skyId: 2, ground: 'dirt',
+      light: { road: '#3c3c4c', grass: '#1a2a44', rumble: '#f4f4f4', lane: '#ffe27a' },
+      dark: { road: '#363644', grass: '#15233b', rumble: '#ff3fa0', lane: null },
+      sky: [[0, '#04061a'], [0.5, '#15104c'], [0.8, '#4a1f78'], [1, '#4a2268']],
+      stars: 170, clouds: 'rgba(120,80,200,.25)',
+      sun: { x: 0.68, y: 0.7, r: 85, c0: '#f6f9ff', c1: '#b0c0ff', stripes: false },
+      ridge1: { style: 'towers', color: '#1d1845', windows: 'rgba(255,210,120,.85)' },
+      ridge2: { style: 'hills', color: '#120e30', city: true, windows: 'rgba(120,230,255,.8)', bld: '#181240' },
+    },
+    cfg: { aiBase: 0.92, aiSpread: 0.19, aiCurvePen: 0.052, aiBlock: 0.35, trafficCars: 6, raceStartTime: 34, cpExtend: 16, qualPar: 40.1, qualStep: 0.05, lives: 4, qualTime: 62 },
+  },
+  {
+    id: 3, name: 'Rustwind Mesa', blurb: 'Red-rock desert with blind crests and hairpins. Rivals defend their line.', stars: 3,
+    layout: [
+      [M, M, M, 0, 0], [S, S, S, N, md], [S, S, S, -H, -md], [S, M, S, E, lo], [M, S, S, -N, md], [S, S, S, X, -md],
+      [S, M, S, -N, 0], [G, M, M, 0, hi], [S, S, S, -H, -hi], [S, S, S, H, 0], [S, S, S, -N, md], [M, M, M, 0, -md],
+      [S, S, S, X, lo], [S, M, S, -E, -lo], [M, G, M, 0, md], [S, S, S, -H, -md], [S, S, S, N, 0], [S, M, S, H, lo],
+      [S, S, S, -N, -lo],
+    ],
+    scenery: {
+      seed: 3, trees: ['cactus', 'deadtree'], treeP: 0.22, bush: 'tumble', bushP: 0.05, rock: 'redrock', rockP: 0.1,
+      treeOff: [1.25, 1.5],
+      boards: ['bb_diner', 'bb_camp', 'bb_tours', 'bb_water', 'bb_jerky'],
+      boardEvery: 60, boardOff: 1.4, lampEvery: 0,
+      rows: [{ from: 900, to: 1100, step: 5, kind: 'redrock', off: 1.22 }],
+      hazards: { kinds: ['cone', 'barrel', 'roadsign', 'redrock'], p: 0.08, off: [1.1, 0.25] },
+    },
+    pal: {
+      fog: '#f0b890', horizon: '#f0b890', skyId: 3, ground: 'sand',
+      light: { road: '#6c645e', grass: '#d89850', rumble: '#f4ead8', lane: '#f4ead8' },
+      dark: { road: '#645c56', grass: '#cf8c46', rumble: '#c8442a', lane: null },
+      sky: [[0, '#2a64ae'], [0.5, '#e89a62'], [1, '#f0b890']],
+      stars: 0, clouds: 'rgba(255,255,255,.35)',
+      sun: { x: 0.35, y: 0.62, r: 100, c0: '#fff8d0', c1: '#ffb040', stripes: false },
+      ridge1: { style: 'mesas', color: '#b8602f' },
+      ridge2: { style: 'hills', color: '#8a4020' },
+    },
+    cfg: { aiBase: 0.935, aiSpread: 0.18, aiCurvePen: 0.05, aiBlock: 0.6, trafficCars: 7, raceStartTime: 32, cpExtend: 17, qualPar: 47.3, qualStep: 0.055, lives: 3, qualTime: 72 },
+  },
+  {
+    id: 4, name: 'Whitepine Pass', blurb: 'Icy mountain switchbacks. Steep hills, dense pines, little room for error.', stars: 4,
+    layout: [
+      [M, M, M, 0, 0], [S, S, S, N, hi], [S, S, S, -H, -md], [S, S, S, X, md], [S, M, S, -N, -lo], [S, S, S, H, hi],
+      [M, S, S, -X, -ex], [S, S, S, N, 0], [S, M, S, -H, md], [G, S, M, 0, hi], [S, S, S, X, -hi], [S, S, S, -X, 0],
+      [S, S, S, H, -md], [M, M, M, 0, ex], [S, S, S, -H, -ex], [S, S, S, N, md], [S, S, S, -X, -md], [S, M, S, H, lo],
+      [S, S, S, -N, -lo],
+    ],
+    scenery: {
+      seed: 4, trees: ['pine', 'pine', 'snowrock'], treeP: 0.34, bush: 'snowbush', bushP: 0.06, rock: 'snowrock', rockP: 0.08,
+      treeOff: [1.2, 1.2],
+      boards: ['bb_chalet', 'bb_fuel', 'bb_cocoa', 'bb_chains', 'bb_lift'],
+      boardEvery: 54, boardOff: 1.35, lampEvery: 0,
+      rows: [{ from: 500, to: 760, step: 3, kind: 'pine', off: 1.18 }],
+      hazards: { kinds: ['cone', 'barrel', 'roadsign', 'snowrock', 'pine'], p: 0.11, off: [1.08, 0.22] },
+    },
+    pal: {
+      fog: '#d8e8f5', horizon: '#d8e8f5', skyId: 4, ground: 'snow',
+      light: { road: '#5c6272', grass: '#f2f8ff', rumble: '#f4f4f4', lane: '#e8f4ff' },
+      dark: { road: '#545a6a', grass: '#e0ecf8', rumble: '#3a7ae8', lane: null },
+      sky: [[0, '#3a68b6'], [0.6, '#a8d0f0'], [1, '#d8e8f5']],
+      stars: 0, clouds: 'rgba(255,255,255,.6)',
+      sun: { x: 0.62, y: 0.55, r: 60, c0: '#ffffff', c1: '#fff0b0', stripes: false },
+      ridge1: { style: 'peaks', color: '#7a90b8', cap: '#ffffff' },
+      ridge2: { style: 'hills', color: '#506088' },
+    },
+    cfg: { aiBase: 0.945, aiSpread: 0.17, aiCurvePen: 0.047, aiBlock: 0.8, trafficCars: 8, raceStartTime: 30, cpExtend: 18, qualPar: 50, qualStep: 0.06, lives: 3, qualTime: 75 },
+  },
+  {
+    id: 5, name: 'Cinder Crown', blurb: 'A volcanic night ridge under the aurora. Everything, at full speed.', stars: 5,
+    layout: [
+      [M, M, M, 0, 0], [S, S, S, H, md], [S, S, S, -X, -md], [S, S, S, X, hi], [S, S, S, -H, -hi], [S, M, S, N, ex],
+      [S, S, S, -X, -ex], [S, S, S, H, md], [M, S, S, -N, 0], [G, S, M, 0, hi], [S, S, S, X, -hi], [S, S, S, -X, md],
+      [S, S, S, X, -md], [S, S, S, -H, ex], [S, S, S, X, -ex], [M, M, M, 0, hi], [S, S, S, -X, -hi], [S, S, S, H, md],
+      [S, S, S, -X, 0], [S, M, S, N, -md],
+    ],
+    scenery: {
+      seed: 5, trees: ['crystal', 'lavarock', 'deadtree'], treeP: 0.3, bush: 'crystal', bushP: 0.04, rock: 'lavarock', rockP: 0.1,
+      treeOff: [1.15, 1.3],
+      boards: ['bb_finals', 'bb_gas', 'bb_moon', 'bb_charge', 'bb_zap'],
+      boardEvery: 48, boardOff: 1.3, lampEvery: 0,
+      rows: [{ from: 650, to: 900, step: 4, kind: 'crystal', off: 1.16 }],
+      hazards: { kinds: ['cone', 'barrel', 'roadsign', 'lavarock', 'crystal', 'barrel'], p: 0.14, off: [1.06, 0.2] },
+    },
+    pal: {
+      fog: '#44183a', horizon: '#44183a', skyId: 5, ground: 'dirt',
+      light: { road: '#322e3e', grass: '#2c1222', rumble: '#ffb347', lane: '#ffd27a' },
+      dark: { road: '#2a2634', grass: '#240e1c', rumble: '#ff3a1a', lane: null },
+      sky: [[0, '#050416'], [0.45, '#2a0a4c'], [0.8, '#0f5a6e'], [1, '#44183a']],
+      stars: 200, clouds: 'rgba(80,255,200,.18)', aurora: ['rgba(80,255,190,.22)', 'rgba(150,90,255,.2)'],
+      sun: { x: 0.28, y: 0.5, r: 55, c0: '#ffffff', c1: '#7ff0ff', stripes: false },
+      ridge1: { style: 'peaks', color: '#3a1a4a', cap: '#ff5a1a' },
+      ridge2: { style: 'hills', color: '#1a0a22' },
+    },
+    cfg: { aiBase: 0.955, aiSpread: 0.16, aiCurvePen: 0.044, aiBlock: 1.0, trafficCars: 9, raceStartTime: 28, cpExtend: 19, qualPar: 54.3, qualStep: 0.065, lives: 3, qualTime: 80 },
+  },
+  {
+    id: 6, name: 'Beechfire Hollow', blurb: 'Misty autumn forest at dawn. Stacked hairpins, blind brows, log piles on the apex.', stars: 6,
+    layout: [
+      [M, M, M, 0, 0], [S, S, S, H, md], [S, S, S, -N, lo], [S, S, S, X, -md], [S, S, S, -X, 0], [S, S, S, H, hi],
+      [M, S, S, -H, -hi], [S, M, S, N, ex], [S, S, S, -X, -ex], [G, S, M, 0, md], [S, S, S, X, -md], [S, S, S, -H, lo],
+      [S, S, S, H, -lo], [S, S, S, -X, hi], [S, S, S, X, -ex], [M, M, M, 0, ex], [S, S, S, -X, -hi], [S, S, S, H, 0],
+      [S, S, S, -H, md], [S, S, S, X, -md], [S, M, S, -N, lo], [S, S, S, X, -lo],
+    ],
+    scenery: {
+      seed: 6, trees: ['maple', 'maple', 'birch', 'fir'], treeP: 0.34, bush: 'fern', bushP: 0.07, rock: 'mossrock', rockP: 0.08,
+      treeOff: [1.15, 1.25],
+      boards: ['bb_cider', 'bb_inn', 'bb_sawmill', 'bb_hay', 'bb_ranger', 'bb_maplecup'],
+      boardEvery: 48, boardOff: 1.3, lampEvery: 0,
+      rows: [{ from: 600, to: 840, step: 4, kind: 'maple', off: 1.16 }],
+      hazards: { kinds: ['cone', 'barrel', 'roadsign', 'logpile', 'mossrock', 'logpile'], p: 0.15, off: [1.05, 0.2] },
+    },
+    pal: {
+      fog: '#e9d3b4', horizon: '#e9d3b4', skyId: 6, ground: 'grass',
+      light: { road: '#58524e', grass: '#8a7a2c', rumble: '#f4ead8', lane: '#f6e9c0' },
+      dark: { road: '#504a46', grass: '#7a6c26', rumble: '#d8561e', lane: null },
+      sky: [[0, '#2a3a72'], [0.45, '#b8708a'], [0.8, '#f2b078'], [1, '#e9d3b4']],
+      stars: 40, clouds: 'rgba(255,230,200,.4)',
+      sun: { x: 0.72, y: 0.66, r: 90, c0: '#fff6d0', c1: '#ffa850', stripes: false },
+      ridge1: { style: 'mountains', color: '#9a5a3a' },
+      ridge2: { style: 'hills', color: '#5e3a22' },
+    },
+    cfg: { aiBase: 0.96, aiSpread: 0.16, aiCurvePen: 0.043, aiBlock: 1.0, trafficCars: 9, raceStartTime: 28, cpExtend: 20, qualPar: 59.4, qualStep: 0.07, lives: 3, qualTime: 87 },
+  },
+];

@@ -1,0 +1,55 @@
+{
+  "current": "Checkpoint Speedway",
+  "results": [
+    {
+      "viewport": "desktop",
+      "title": "Checkpoint Speedway",
+      "slug": "checkpoint-speedway",
+      "line1": "CHECKPOINT",
+      "line2": "SPEEDWAY",
+      "h1": "CHECKPOINT<span>SPEEDWAY</span>",
+      "files": [
+        "checkpoint-speedway-web-v0.2.1.zip",
+        "checkpoint-speedway-crazygames-v0.2.1.zip",
+        "checkpoint-speedway-playgama-v0.2.1.zip",
+        "checkpoint-speedway-preview-v0.2.1.html"
+      ],
+      "h1Text": "CHECKPOINTSPEEDWAY",
+      "line1TextWidth": 81,
+      "line2TextWidth": 349,
+      "paneW": 904,
+      "viewW": 1280,
+      "viewH": 720,
+      "billboardLine1Width": 303,
+      "billboardLine2Width": 95,
+      "h1Overflow": false,
+      "billboardLine1Overflow": true,
+      "billboardLine2Overflow": false
+    },
+    {
+      "viewport": "mobile-landscape",
+      "title": "Checkpoint Speedway",
+      "slug": "checkpoint-speedway",
+      "line1": "CHECKPOINT",
+      "line2": "SPEEDWAY",
+      "h1": "CHECKPOINT<span>SPEEDWAY</span>",
+      "files": [
+        "checkpoint-speedway-web-v0.2.1.zip",
+        "checkpoint-speedway-crazygames-v0.2.1.zip",
+        "checkpoint-speedway-playgama-v0.2.1.zip",
+        "checkpoint-speedway-preview-v0.2.1.html"
+      ],
+      "h1Text": "CHECKPOINTSPEEDWAY",
+      "line1TextWidth": 46,
+      "line2TextWidth": 196,
+      "paneW": 299,
+      "viewW": 844,
+      "viewH": 390,
+      "billboardLine1Width": 227,
+      "billboardLine2Width": 71,
+      "h1Overflow": false,
+      "billboardLine1Overflow": false,
+      "billboardLine2Overflow": false
+    }
+  ]
+}

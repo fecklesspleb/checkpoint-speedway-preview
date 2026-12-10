@@ -1,0 +1,29 @@
+{
+  "skies": [
+    "sky_1.jpg",
+    "sky_2.jpg",
+    "sky_3.jpg",
+    "sky_4.jpg",
+    "sky_5.jpg",
+    "sky_6.jpg"
+  ],
+  "textures": [
+    "tex_asphalt.jpg",
+    "tex_grass.jpg",
+    "tex_dirt.jpg",
+    "tex_sand.jpg",
+    "tex_snow.jpg",
+    "tex_rock.jpg",
+    "tex_bark.jpg"
+  ],
+  "sprites": [
+    "spr_tree_a.png",
+    "spr_tree_b.png",
+    "spr_tree_c.png",
+    "spr_tree_d.png",
+    "spr_dead.png",
+    "spr_bush_a.png",
+    "spr_bush_b.png",
+    "spr_bush_c.png"
+  ]
+}

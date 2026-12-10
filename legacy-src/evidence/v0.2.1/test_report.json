@@ -1,0 +1,1202 @@
+{
+ "chromium_web": {
+  "loadMs": 229,
+  "version": "0.2.1",
+  "freshSave": {
+   "unlocked": 1,
+   "v": 2
+  },
+  "escTitle": "title",
+  "howtoText": "How to play\nTime trial: drive one lap. Your lap time picks your slot on the 8-car grid.\nRace: 3 laps against the clock. Each checkpoint and lap line adds time. Run out and it's over.\nPass cars for points. Hit a sign, tree or another car at speed and you crash.\nKeyboard: ◀ ▶ / A D steer · ▲ / W gas · ▼ / S brake · Space or Shift = gear (Manual mode) · P pause · M mute\nTouch: steer on the left, GAS and BRAKE on the right. Play in landscape.\nGamepad: stick or d-pad steer, RT/A gas, LT/B brake, X/Y gear.\nLevels: finish a race to unlock the next level. Later levels have a tighter clock, sharper curves, more hazards and tougher rivals.\nGears (Manual): LO pulls hard but tops out early; shift to HI when you see SHIFT.\nBack",
+  "escHowto": "howto",
+  "escPlay": "play",
+  "pauseP": "paused",
+  "pauseBtn": "paused",
+  "controlsOk": true,
+  "fpsChromiumHeadless1280x720": 59.9,
+  "gridEdge": {
+   "at50_84": 7,
+   "at50_839": 7,
+   "at50_841": 8,
+   "at41": 1,
+   "at41_001": 2,
+   "slow": 8,
+   "none": 8
+  },
+  "gridEdgeAllLevels": [
+   {
+    "level": 1,
+    "par": 41,
+    "p7time": 50.84,
+    "grid": 7,
+    "gridPlus1ms": 8
+   },
+   {
+    "level": 2,
+    "par": 41.5,
+    "p7time": 51.46,
+    "grid": 7,
+    "gridPlus1ms": 8
+   },
+   {
+    "level": 3,
+    "par": 49,
+    "p7time": 60.76,
+    "grid": 7,
+    "gridPlus1ms": 8
+   },
+   {
+    "level": 4,
+    "par": 52,
+    "p7time": 64.48,
+    "grid": 7,
+    "gridPlus1ms": 8
+   },
+   {
+    "level": 5,
+    "par": 57,
+    "p7time": 70.68,
+    "grid": 7,
+    "gridPlus1ms": 8
+   }
+  ],
+  "freshLevelCards": [
+   {
+    "locked": false,
+    "text": "1 | Sunset Coast | ★☆☆☆☆ | Palm-lined coast road. Gentle curves, wide margins. | Lap --:--.--"
+   },
+   {
+    "locked": true,
+    "text": "2 | LOCKED | ★★☆☆☆ | Finish the previous race to unlock"
+   },
+   {
+    "locked": true,
+    "text": "3 | LOCKED | ★★★☆☆ | Finish the previous race to unlock"
+   },
+   {
+    "locked": true,
+    "text": "4 | LOCKED | ★★★★☆ | Finish the previous race to unlock"
+   },
+   {
+    "locked": true,
+    "text": "5 | LOCKED | ★★★★★ | Finish the previous race to unlock"
+   }
+  ],
+  "level1": {
+   "level": 1,
+   "name": "LEVEL 1 · Sunset Coast ★☆☆☆☆",
+   "trial": {
+    "time": 38.66666666666559,
+    "grid": 1,
+    "dnq": false
+   },
+   "cp1": {
+    "timeLeft": 33.6,
+    "msg": "CHECKPOINT"
+   },
+   "crash": {
+    "kind": "palm",
+    "offset": -1.58,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   },
+   "recovered": true,
+   "race": {
+    "finished": true,
+    "pos": 1,
+    "raceTime": 115.8,
+    "crashes": 1,
+    "score": 35714,
+    "passes": 3
+   },
+   "unlockedAfter": 2,
+   "nextBtnVisible": true
+  },
+  "resultsText": "YOU WIN!\nLEVEL 1 · Sunset Coast\n35,714 pts NEW HIGH SCORE\nRace time 1:55.83 · started P1 · 3 passes · 1 crash\nLap 1: 0:42.03\nLap 2: 0:36.92\nLap 3: 0:36.88\nBest lap 0:36.88 NEW RECORD\nLEVEL 2 UNLOCKED: Glimmer Bay\nNEXT LEVEL ▶\nRACE AGAIN\nLEVELS\nMENU",
+  "afterNext": {
+   "screen": "play",
+   "level": 2
+  },
+  "savePersist": {
+   "ok": true,
+   "unlocked": 2,
+   "levelsKeys": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  "cardsAfter": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "creditsText": "Credits\n\nCheckpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n\nSound and music (recorded, third-party):\n\nMusic \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.\nEngine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.\nCrash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.\nInterface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.\nTyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n\nThird-party software in this build:\n\nNone in this build.\n\nFull license texts ship next to the game files (see LICENSES.txt).\n\nBack",
+  "docTitle": "Checkpoint Speedway",
+  "h1": "CHECKPOINTSPEEDWAY",
+  "audio": {
+   "loadState": "ready",
+   "loadFormat": "ogg",
+   "loadReason": null,
+   "ctxState": "running",
+   "buffers": 12,
+   "loops": []
+  },
+  "oscillatorsCreated": 0,
+  "errors": [],
+  "warnings": [
+   "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio",
+   "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio"
+  ],
+  "external": []
+ },
+ "v1_migration": {
+  "v": 2,
+  "unlocked": 2,
+  "l1": {
+   "bestLap": 61.25,
+   "bestQual": 44.4,
+   "highScore": 12345,
+   "bestPos": 3
+  },
+  "music": false,
+  "gears": true,
+  "unlockedCount": 2
+ },
+ "unlockall": 5,
+ "levels": [
+  {
+   "level": 1,
+   "name": "LEVEL 1 · Sunset Coast ★☆☆☆☆",
+   "trial": {
+    "time": 38.66666666666559,
+    "grid": 1,
+    "dnq": false
+   },
+   "cp1": {
+    "timeLeft": 33.6,
+    "msg": "CHECKPOINT"
+   },
+   "crash": {
+    "kind": "palm",
+    "offset": -1.58,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   },
+   "recovered": true,
+   "race": {
+    "finished": true,
+    "pos": 1,
+    "raceTime": 115.8,
+    "crashes": 1,
+    "score": 35714,
+    "passes": 3
+   },
+   "unlockedAfter": 2,
+   "nextBtnVisible": true,
+   "wallSec": 32
+  },
+  {
+   "level": 2,
+   "name": "LEVEL 2 · Glimmer Bay ★★☆☆☆",
+   "trial": {
+    "time": 39.13333333333223,
+    "grid": 1,
+    "dnq": false
+   },
+   "cp1": {
+    "timeLeft": 32.1,
+    "msg": "CHECKPOINT"
+   },
+   "crash": {
+    "kind": "bb_neon",
+    "offset": -1.5,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   },
+   "recovered": true,
+   "race": {
+    "finished": true,
+    "pos": 3,
+    "raceTime": 117.9,
+    "crashes": 1,
+    "score": 28208,
+    "passes": 2
+   },
+   "unlockedAfter": 3,
+   "nextBtnVisible": true,
+   "wallSec": 32
+  },
+  {
+   "level": 3,
+   "name": "LEVEL 3 · Rustwind Mesa ★★★☆☆",
+   "trial": {
+    "time": 46.34999999999849,
+    "grid": 1,
+    "dnq": false
+   },
+   "cp1": {
+    "timeLeft": 31.3,
+    "msg": "CHECKPOINT"
+   },
+   "crash": {
+    "kind": "bb_tours",
+    "offset": -1.4,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   },
+   "recovered": true,
+   "race": {
+    "finished": true,
+    "pos": 7,
+    "raceTime": 141.3,
+    "crashes": 1,
+    "score": 24668,
+    "passes": 1
+   },
+   "unlockedAfter": 4,
+   "nextBtnVisible": true,
+   "wallSec": 36
+  },
+  {
+   "level": 4,
+   "name": "LEVEL 4 · Whitepine Pass ★★★★☆",
+   "trial": {
+    "time": 49.26666666666499,
+    "grid": 1,
+    "dnq": false
+   },
+   "cp1": {
+    "timeLeft": 27.2,
+    "msg": "CHECKPOINT"
+   },
+   "crash": {
+    "kind": "pine",
+    "offset": 1.18,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   },
+   "recovered": true,
+   "race": {
+    "finished": true,
+    "pos": 8,
+    "raceTime": 147.1,
+    "crashes": 1,
+    "score": 22390,
+    "passes": 1
+   },
+   "unlockedAfter": 5,
+   "nextBtnVisible": true,
+   "wallSec": 37
+  },
+  {
+   "level": 5,
+   "name": "LEVEL 5 · Cinder Crown ★★★★★",
+   "trial": {
+    "time": 53.7333333333314,
+    "grid": 1,
+    "dnq": false
+   },
+   "cp1": {
+    "timeLeft": 26.4,
+    "msg": "CHECKPOINT"
+   },
+   "crash": {
+    "kind": "crystal",
+    "offset": -1.16,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   },
+   "recovered": true,
+   "race": {
+    "finished": true,
+    "pos": 8,
+    "raceTime": 160.2,
+    "crashes": 1,
+    "score": 21979,
+    "passes": 0
+   },
+   "unlockedAfter": 5,
+   "nextBtnVisible": false,
+   "wallSec": 39
+  }
+ ],
+ "levelsErrors": [],
+ "levelsExternal": [],
+ "chromium_mobile": {
+  "device": "Chromium emulating iPhone 13 landscape",
+  "touchVisible": true,
+  "buttons": {
+   "left": {
+    "x": 14,
+    "y": 223,
+    "w": 128,
+    "h": 103,
+    "inView": true
+   },
+   "right": {
+    "x": 154,
+    "y": 223,
+    "w": 128,
+    "h": 103,
+    "inView": true
+   },
+   "gas": {
+    "x": 594,
+    "y": 210,
+    "w": 143,
+    "h": 116,
+    "inView": true
+   },
+   "brake": {
+    "x": 477,
+    "y": 251,
+    "w": 105,
+    "h": 75,
+    "inView": true
+   }
+  },
+  "touchOk": true,
+  "pauseBtnInView": true,
+  "errors": [],
+  "external": [],
+  "portraitRotateHint": true
+ },
+ "playgama": {
+  "platform": "playgama",
+  "bridge": {
+   "ok": true,
+   "platform": "mock",
+   "version": "2.5.0",
+   "deviceType": "desktop"
+  },
+  "escPlay": "play",
+  "trialDone": true,
+  "race": {
+   "finished": true,
+   "pos": 1,
+   "unlocked": 2
+  },
+  "nextLevel": 2,
+  "credits": "\n    \n      Credits\n      Checkpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n      Sound and music (recorded, third-party):\n      Music \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.Engine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.Crash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.Interface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.Tyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n      Third-party software in this build:\n      Playgama Bridge SDK (@playgama/bridge 2.5.0): © Playgama, GNU LGPL-3.0-or-later, shipped unmodified as playgama-bridge.js. Source: github.com/Playgama/bridge. License texts: LGPL-3.0.txt, GPL-3.0.txt, NOTICE.txt.\n      Full license texts ship next to the game files (see LICENSES.txt).\n      Back\n    \n  ",
+  "audio": {
+   "loadState": "ready",
+   "loadFormat": "ogg",
+   "loadReason": null,
+   "ctxState": "running",
+   "buffers": 12,
+   "loops": []
+  },
+  "oscillatorsCreated": 0,
+  "errors": [],
+  "warnings": [
+   "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio"
+  ],
+  "external": []
+ },
+ "crazygames": {
+  "platform": "crazygames",
+  "cg": {
+   "sdk": true,
+   "env": "local"
+  },
+  "escPlay": "play",
+  "trialDone": true,
+  "race": {
+   "finished": true,
+   "pos": 1,
+   "unlocked": 2
+  },
+  "nextLevel": 2,
+  "credits": "\n    \n      Credits\n      Checkpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n      Sound and music (recorded, third-party):\n      Music \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.Engine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.Crash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.Interface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.Tyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n      Third-party software in this build:\n      CrazyGames HTML5 SDK v3: loaded from CrazyGames at runtime under the CrazyGames developer terms (not bundled with the game).\n      Full license texts ship next to the game files (see LICENSES.txt).\n      Back\n    \n  ",
+  "audio": {
+   "loadState": "ready",
+   "loadFormat": "ogg",
+   "loadReason": null,
+   "ctxState": "running",
+   "buffers": 12,
+   "loops": []
+  },
+  "oscillatorsCreated": 0,
+  "errors": [],
+  "warnings": [],
+  "external": [
+   "https://sdk.crazygames.com/crazygames-sdk-v3.js"
+  ]
+ },
+ "playgama_touch_gating": {
+  "desktop_mouse": {
+   "deviceType": "desktop",
+   "touchUiVisible": false
+  },
+  "desktop_with_touchscreen": {
+   "deviceType": "desktop",
+   "touchUiVisible": false
+  },
+  "iphone_landscape": {
+   "deviceType": "mobile",
+   "touchUiVisible": true
+  },
+  "forced_mobile": {
+   "deviceType": "mobile",
+   "touchUiVisible": true
+  },
+  "forced_tablet": {
+   "deviceType": "tablet",
+   "touchUiVisible": true
+  },
+  "forced_tv": {
+   "deviceType": "tv",
+   "touchUiVisible": false
+  }
+ },
+ "pages_preview": {
+  "badge": true,
+  "badgeText": "PREVIEW",
+  "title": "Checkpoint Speedway (PREVIEW)",
+  "platform": "web",
+  "hasNojekyll": true,
+  "boots": true,
+  "errors": [],
+  "external": []
+ },
+ "firefox": {
+  "drove": true,
+  "kmh": 178,
+  "fps": 60,
+  "audio": {
+   "loadState": "ready",
+   "loadFormat": "ogg",
+   "loadReason": null,
+   "ctxState": "running",
+   "buffers": 12,
+   "loops": [
+    "engine",
+    "skid",
+    "gravel"
+   ]
+  },
+  "errors": [],
+  "external": []
+ },
+ "webkit": {
+  "drove": true,
+  "kmh": 178,
+  "fps": 60.1,
+  "audio": {
+   "loadState": "silent",
+   "loadFormat": null,
+   "loadReason": "context-not-running",
+   "ctxState": "interrupted",
+   "buffers": 0,
+   "loops": []
+  },
+  "errors": [],
+  "external": []
+ },
+ "checks": [
+  {
+   "name": "Esc at title keeps title",
+   "ok": true
+  },
+  {
+   "name": "how-to does not mention Esc",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "Esc in how-to does nothing",
+   "ok": true
+  },
+  {
+   "name": "Esc in play does not pause",
+   "ok": true
+  },
+  {
+   "name": "P pauses",
+   "ok": true
+  },
+  {
+   "name": "Esc while paused does not resume",
+   "ok": true
+  },
+  {
+   "name": "P resumes",
+   "ok": true
+  },
+  {
+   "name": "II button pauses",
+   "ok": true,
+   "detail": "paused"
+  },
+  {
+   "name": "accelerate + steer",
+   "ok": true
+  },
+  {
+   "name": "P7 at exactly 50.84 s",
+   "ok": true,
+   "detail": {
+    "at50_84": 7,
+    "at50_839": 7,
+    "at50_841": 8,
+    "at41": 1,
+    "at41_001": 2,
+    "slow": 8,
+    "none": 8
+   }
+  },
+  {
+   "name": "50.839 -> P7, 50.841 -> P8",
+   "ok": true
+  },
+  {
+   "name": "41.000 -> P1, 41.001 -> P2",
+   "ok": true
+  },
+  {
+   "name": "P7 edge on all levels",
+   "ok": true,
+   "detail": [
+    {
+     "level": 1,
+     "par": 41,
+     "p7time": 50.84,
+     "grid": 7,
+     "gridPlus1ms": 8
+    },
+    {
+     "level": 2,
+     "par": 41.5,
+     "p7time": 51.46,
+     "grid": 7,
+     "gridPlus1ms": 8
+    },
+    {
+     "level": 3,
+     "par": 49,
+     "p7time": 60.76,
+     "grid": 7,
+     "gridPlus1ms": 8
+    },
+    {
+     "level": 4,
+     "par": 52,
+     "p7time": 64.48,
+     "grid": 7,
+     "gridPlus1ms": 8
+    },
+    {
+     "level": 5,
+     "par": 57,
+     "p7time": 70.68,
+     "grid": 7,
+     "gridPlus1ms": 8
+    }
+   ]
+  },
+  {
+   "name": "fresh save: 1 unlocked, 4 locked",
+   "ok": true,
+   "detail": [
+    {
+     "locked": false,
+     "text": "1 | Sunset Coast | ★☆☆☆☆ | Palm-lined coast road. Gentle curves, wide margins. | Lap --:--.--"
+    },
+    {
+     "locked": true,
+     "text": "2 | LOCKED | ★★☆☆☆ | Finish the previous race to unlock"
+    },
+    {
+     "locked": true,
+     "text": "3 | LOCKED | ★★★☆☆ | Finish the previous race to unlock"
+    },
+    {
+     "locked": true,
+     "text": "4 | LOCKED | ★★★★☆ | Finish the previous race to unlock"
+    },
+    {
+     "locked": true,
+     "text": "5 | LOCKED | ★★★★★ | Finish the previous race to unlock"
+    }
+   ]
+  },
+  {
+   "name": "L1 race finished",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 1,
+    "raceTime": 115.8,
+    "crashes": 1,
+    "score": 35714,
+    "passes": 3
+   }
+  },
+  {
+   "name": "L1 finish unlocks L2",
+   "ok": true,
+   "detail": {
+    "unlocked": 2,
+    "next": true
+   }
+  },
+  {
+   "name": "results shows unlock line",
+   "ok": true
+  },
+  {
+   "name": "NEXT LEVEL goes to level 2",
+   "ok": true,
+   "detail": {
+    "screen": "play",
+    "level": 2
+   }
+  },
+  {
+   "name": "save persists across reload",
+   "ok": true
+  },
+  {
+   "name": "after L1: L1+L2 open, rest locked",
+   "ok": true,
+   "detail": [
+    false,
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "credits lists every audio asset",
+   "ok": true,
+   "detail": "Credits\n\nCheckpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n\nSound and music (recorded, third-party):\n\nMusic \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.\nEngine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.\nCrash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.\nInterface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.\nTyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n\nThird-party software in this build:\n\nNone in this build.\n\nFull license texts ship next to the game files (see LICENSES.txt).\n\nBack"
+  },
+  {
+   "name": "credits do not require CC BY tyre squeal",
+   "ok": true,
+   "detail": "Credits\n\nCheckpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n\nSound and music (recorded, third-party):\n\nMusic \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.\nEngine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.\nCrash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.\nInterface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.\nTyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n\nThird-party software in this build:\n\nNone in this build.\n\nFull license texts ship next to the game files (see LICENSES.txt).\n\nBack"
+  },
+  {
+   "name": "credits and title screen use GAME_TITLE",
+   "ok": true,
+   "detail": {
+    "docTitle": "Checkpoint Speedway",
+    "h1": "CHECKPOINTSPEEDWAY",
+    "gameTitle": "Checkpoint Speedway"
+   }
+  },
+  {
+   "name": "level 5 is Cinder Crown",
+   "ok": true,
+   "detail": [
+    "Sunset Coast",
+    "Glimmer Bay",
+    "Rustwind Mesa",
+    "Whitepine Pass",
+    "Cinder Crown"
+   ]
+  },
+  {
+   "name": "no leftover in-world Comet Ridge / Cola / Cup names",
+   "ok": true,
+   "detail": {
+    "levelNames": [
+     "Sunset Coast",
+     "Glimmer Bay",
+     "Rustwind Mesa",
+     "Whitepine Pass",
+     "Cinder Crown"
+    ],
+    "credits": "Credits\n\nCheckpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n\nSound and music (recorded, third-party):\n\nMusic \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.\nEngine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.\nCrash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.\nInterface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.\nTyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n\nThird-party software in this build:\n\nNone in this build.\n\nFull license texts ship next to the game files (see LICENSES.txt).\n\nBack"
+   }
+  },
+  {
+   "name": "no oscillators created at runtime",
+   "ok": true
+  },
+  {
+   "name": "audio decoded (ready)",
+   "ok": true,
+   "detail": {
+    "loadState": "ready",
+    "loadFormat": "ogg",
+    "loadReason": null,
+    "ctxState": "running",
+    "buffers": 12,
+    "loops": []
+   }
+  },
+  {
+   "name": "web: no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "web: no external requests",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "v1 save migrates into level 1 stats",
+   "ok": true,
+   "detail": {
+    "v": 2,
+    "unlocked": 2,
+    "l1": {
+     "bestLap": 61.25,
+     "bestQual": 44.4,
+     "highScore": 12345,
+     "bestPos": 3
+    },
+    "music": false,
+    "gears": true,
+    "unlockedCount": 2
+   }
+  },
+  {
+   "name": "v1 save with a finished race unlocks L2",
+   "ok": true,
+   "detail": {
+    "v": 2,
+    "unlocked": 2,
+    "l1": {
+     "bestLap": 61.25,
+     "bestQual": 44.4,
+     "highScore": 12345,
+     "bestPos": 3
+    },
+    "music": false,
+    "gears": true,
+    "unlockedCount": 2
+   }
+  },
+  {
+   "name": "?unlockall=1 opens all 5 levels",
+   "ok": true
+  },
+  {
+   "name": "L1: trial lap completes",
+   "ok": true,
+   "detail": {
+    "time": 38.66666666666559,
+    "grid": 1,
+    "dnq": false
+   }
+  },
+  {
+   "name": "L1: race starts, checkpoint reached",
+   "ok": true,
+   "detail": {
+    "timeLeft": 33.6,
+    "msg": "CHECKPOINT"
+   }
+  },
+  {
+   "name": "L1: forced crash registers + recovers",
+   "ok": true,
+   "detail": {
+    "kind": "palm",
+    "offset": -1.58,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   }
+  },
+  {
+   "name": "L1: autopilot finishes the race",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 1,
+    "raceTime": 115.8,
+    "crashes": 1,
+    "score": 35714,
+    "passes": 3
+   }
+  },
+  {
+   "name": "L2: trial lap completes",
+   "ok": true,
+   "detail": {
+    "time": 39.13333333333223,
+    "grid": 1,
+    "dnq": false
+   }
+  },
+  {
+   "name": "L2: race starts, checkpoint reached",
+   "ok": true,
+   "detail": {
+    "timeLeft": 32.1,
+    "msg": "CHECKPOINT"
+   }
+  },
+  {
+   "name": "L2: forced crash registers + recovers",
+   "ok": true,
+   "detail": {
+    "kind": "bb_neon",
+    "offset": -1.5,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   }
+  },
+  {
+   "name": "L2: autopilot finishes the race",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 3,
+    "raceTime": 117.9,
+    "crashes": 1,
+    "score": 28208,
+    "passes": 2
+   }
+  },
+  {
+   "name": "L3: trial lap completes",
+   "ok": true,
+   "detail": {
+    "time": 46.34999999999849,
+    "grid": 1,
+    "dnq": false
+   }
+  },
+  {
+   "name": "L3: race starts, checkpoint reached",
+   "ok": true,
+   "detail": {
+    "timeLeft": 31.3,
+    "msg": "CHECKPOINT"
+   }
+  },
+  {
+   "name": "L3: forced crash registers + recovers",
+   "ok": true,
+   "detail": {
+    "kind": "bb_tours",
+    "offset": -1.4,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   }
+  },
+  {
+   "name": "L3: autopilot finishes the race",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 7,
+    "raceTime": 141.3,
+    "crashes": 1,
+    "score": 24668,
+    "passes": 1
+   }
+  },
+  {
+   "name": "L4: trial lap completes",
+   "ok": true,
+   "detail": {
+    "time": 49.26666666666499,
+    "grid": 1,
+    "dnq": false
+   }
+  },
+  {
+   "name": "L4: race starts, checkpoint reached",
+   "ok": true,
+   "detail": {
+    "timeLeft": 27.2,
+    "msg": "CHECKPOINT"
+   }
+  },
+  {
+   "name": "L4: forced crash registers + recovers",
+   "ok": true,
+   "detail": {
+    "kind": "pine",
+    "offset": 1.18,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   }
+  },
+  {
+   "name": "L4: autopilot finishes the race",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 8,
+    "raceTime": 147.1,
+    "crashes": 1,
+    "score": 22390,
+    "passes": 1
+   }
+  },
+  {
+   "name": "L5: trial lap completes",
+   "ok": true,
+   "detail": {
+    "time": 53.7333333333314,
+    "grid": 1,
+    "dnq": false
+   }
+  },
+  {
+   "name": "L5: race starts, checkpoint reached",
+   "ok": true,
+   "detail": {
+    "timeLeft": 26.4,
+    "msg": "CHECKPOINT"
+   }
+  },
+  {
+   "name": "L5: forced crash registers + recovers",
+   "ok": true,
+   "detail": {
+    "kind": "crystal",
+    "offset": -1.16,
+    "before": 0,
+    "crashesNow": 1,
+    "ok": true
+   }
+  },
+  {
+   "name": "L5: autopilot finishes the race",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 8,
+    "raceTime": 160.2,
+    "crashes": 1,
+    "score": 21979,
+    "passes": 0
+   }
+  },
+  {
+   "name": "levels: no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "web touch: gas + steer",
+   "ok": true
+  },
+  {
+   "name": "web touch: buttons in view",
+   "ok": true,
+   "detail": {
+    "left": {
+     "x": 14,
+     "y": 223,
+     "w": 128,
+     "h": 103,
+     "inView": true
+    },
+    "right": {
+     "x": 154,
+     "y": 223,
+     "w": 128,
+     "h": 103,
+     "inView": true
+    },
+    "gas": {
+     "x": 594,
+     "y": 210,
+     "w": 143,
+     "h": 116,
+     "inView": true
+    },
+    "brake": {
+     "x": 477,
+     "y": 251,
+     "w": 105,
+     "h": 75,
+     "inView": true
+    }
+   }
+  },
+  {
+   "name": "playgama: Esc does not pause",
+   "ok": true
+  },
+  {
+   "name": "playgama: L1 race finishes, L2 unlocked",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 1,
+    "unlocked": 2
+   }
+  },
+  {
+   "name": "playgama: NEXT LEVEL -> L2",
+   "ok": true,
+   "detail": 2
+  },
+  {
+   "name": "playgama: credits list audio + SDK",
+   "ok": true,
+   "detail": "\n    \n      Credits\n      Checkpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n      Sound and music (recorded, third-party):\n      Music \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.Engine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.Crash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.Interface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.Tyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n      Third-party software in this build:\n      Playgama Bridge SDK (@playgama/bridge 2.5.0): © Playgama, GNU LGPL-3.0-or-later, shipped unmodified as playgama-bridge.js. Source: github.com/Playgama/bridge. License texts: LGPL-3.0.txt, GPL-3.0.txt, NOTICE.txt.\n      Full license texts ship next to the game files (see LICENSES.txt).\n      Back\n    \n  "
+  },
+  {
+   "name": "playgama: no oscillators",
+   "ok": true
+  },
+  {
+   "name": "playgama: no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "playgama: no external requests",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "crazygames: Esc does not pause",
+   "ok": true
+  },
+  {
+   "name": "crazygames: L1 race finishes, L2 unlocked",
+   "ok": true,
+   "detail": {
+    "finished": true,
+    "pos": 1,
+    "unlocked": 2
+   }
+  },
+  {
+   "name": "crazygames: NEXT LEVEL -> L2",
+   "ok": true,
+   "detail": 2
+  },
+  {
+   "name": "crazygames: credits list audio + SDK",
+   "ok": true,
+   "detail": "\n    \n      Credits\n      Checkpoint Speedway by fecklesspleb. Code and art are original, made for this game (drawn in code). Car, track and sponsor names are fictional.\n      Sound and music (recorded, third-party):\n      Music \"Pure Raceway\" by MintoDog (OpenGameArt.org): CC0 1.0.Engine loop from \"racing car engine sound loops\" by domasx2 (OpenGameArt.org): CC0 1.0. The off-road rumble is made from the same recording.Crash sound from \"Crash Collision\" by qubodup (OpenGameArt.org): CC0 1.0.Interface Sounds, Music Jingles (Steel) and RPG Audio by Kenney (kenney.nl): CC0 1.0. Used for click, countdown, GO, checkpoint, finish, time-up and bump sounds.Tyre squeal loop: \"Screeching Tires #1\" by Dorian CLAIR, via BigSoundBank.com (sound 2368), licensed CC0 1.0. Changes: sustained body extracted, mildly level-flattened, resampled, peak-normalised, loop point smoothed.\n      Third-party software in this build:\n      CrazyGames HTML5 SDK v3: loaded from CrazyGames at runtime under the CrazyGames developer terms (not bundled with the game).\n      Full license texts ship next to the game files (see LICENSES.txt).\n      Back\n    \n  "
+  },
+  {
+   "name": "crazygames: no oscillators",
+   "ok": true
+  },
+  {
+   "name": "crazygames: no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "playgama: desktop mouse -> no touch UI",
+   "ok": true,
+   "detail": {
+    "deviceType": "desktop",
+    "touchUiVisible": false
+   }
+  },
+  {
+   "name": "playgama: desktop type + touchscreen -> no touch UI (gated by device.type)",
+   "ok": true,
+   "detail": {
+    "deviceType": "desktop",
+    "touchUiVisible": false
+   }
+  },
+  {
+   "name": "playgama: mobile/tablet device.type -> touch UI",
+   "ok": true,
+   "detail": {
+    "desktop_mouse": {
+     "deviceType": "desktop",
+     "touchUiVisible": false
+    },
+    "desktop_with_touchscreen": {
+     "deviceType": "desktop",
+     "touchUiVisible": false
+    },
+    "iphone_landscape": {
+     "deviceType": "mobile",
+     "touchUiVisible": true
+    },
+    "forced_mobile": {
+     "deviceType": "mobile",
+     "touchUiVisible": true
+    },
+    "forced_tablet": {
+     "deviceType": "tablet",
+     "touchUiVisible": true
+    },
+    "forced_tv": {
+     "deviceType": "tv",
+     "touchUiVisible": false
+    }
+   }
+  },
+  {
+   "name": "playgama: tv device.type -> no touch UI",
+   "ok": true,
+   "detail": {
+    "deviceType": "tv",
+    "touchUiVisible": false
+   }
+  },
+  {
+   "name": "pages-preview: PREVIEW label visible on title",
+   "ok": true,
+   "detail": {
+    "badge": true,
+    "badgeText": "PREVIEW",
+    "title": "Checkpoint Speedway (PREVIEW)",
+    "platform": "web",
+    "hasNojekyll": true,
+    "boots": true,
+    "errors": [],
+    "external": []
+   }
+  },
+  {
+   "name": "pages-preview: document title is GAME_TITLE (PREVIEW)",
+   "ok": true,
+   "detail": "Checkpoint Speedway (PREVIEW)"
+  },
+  {
+   "name": "pages-preview: web platform (no SDK)",
+   "ok": true
+  },
+  {
+   "name": "pages-preview: no errors / external requests",
+   "ok": true,
+   "detail": {
+    "errors": [],
+    "external": []
+   }
+  },
+  {
+   "name": "firefox: level 3 loads and drives",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "webkit: level 3 loads and drives",
+   "ok": true,
+   "detail": []
+  }
+ ],
+ "summary": {
+  "total": 78,
+  "passed": 78,
+  "failed": []
+ }
+}
